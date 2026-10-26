@@ -43,3 +43,10 @@ Use observable outcomes and warnings to improve subsequent decisions within the 
 
 ## Efficiency
 Keep notes concise. Avoid repeatedly retrieving unchanged handbook information or lengthy logs when the current observation is sufficient.
+
+## Ongoing commitments and resource resilience
+- Evaluate foreseeable follow-on workload, stress, financial costs and obligations, not only immediate statistical gains.
+- When Health is low or deteriorating, avoid taking on unnecessary commitments that may further reduce capacity. Prefer sustainable alternatives when available.
+- When Wealth is negative or declining, avoid discretionary expenditure without a compelling long-term benefit.
+- Do not pursue gains in already-strong, capped statistics at the expense of an urgently vulnerable dimension.
+- Use current-state feedback to reassess these trade-offs after consequences become visible.
