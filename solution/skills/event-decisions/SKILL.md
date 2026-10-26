@@ -26,17 +26,20 @@ Select a valid event choice that supports survival and the strongest sustainable
 3. **Prioritise survival.**
    Avoid options with serious foreseeable downside to an already vulnerable area when safer alternatives exist. Give extra weight to persistent warnings and potentially irreversible consequences.
 
-4. **Consider long-term growth.**
+4. **Protect professional integrity.**
+   Treat deliberate deception, misrepresentation, concealment of important risks, misuse of confidential information, and mistreatment of colleagues as serious long-term hazards, even when they appear to offer short-term gains. Prefer honest, proportionate, policy-respecting responses; recognise when discretion or constructive escalation is appropriate.
+
+5. **Consider long-term growth.**
    When survival risks are controlled, favour choices that sustainably improve Skill, Output, and Network. Consider the responsibilities of the current career level and upcoming performance reviews.
 
-5. **Compare trade-offs.**
+6. **Compare trade-offs.**
    Evaluate all options rather than automatically choosing the one with the largest immediate gain. Consider benefits, costs, uncertainty, reversibility, and the possibility of longer-term consequences.
 
-6. **Handle unavoidable losses.**
+7. **Handle unavoidable losses.**
    If every available option has a downside, choose the option with the most manageable overall consequences. Do not refuse to act merely because no perfect option exists.
 
-7. **Make the decision.**
-   Select only a choice actually offered by the current observation. Give a brief English note explaining the principal trade-off.
+8. **Make the decision.**
+   Select only a choice actually offered by the current observation. Give a brief English note explaining the principal trade-off; include one relevant warning or trend only when it could inform later decisions.
 
 ## Adaptation
 Use observable outcomes and warnings to improve subsequent decisions within the same run. Do not memorise event names, assume unpublished thresholds, or use fixed event-to-answer mappings.

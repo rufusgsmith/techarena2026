@@ -58,6 +58,8 @@ Choose one available main action based on current needs:
 - Repair a key relationship: develop Network and Dignity.
 - Lay low and reduce risk: support Health.
 
+Treat a useful main action as the default quarterly choice: it is a separate opportunity from Energy spending. Select no main action only if the available actions have no justified benefit or present meaningful downside in the current context; do not skip it merely because another area also needs attention.
+
 Consider each action's potential long-term consequences, not only its published immediate statistical benefits.
 
 Prefer actions supporting broad career progression when conditions are stable. Prioritise repair or recovery when risks threaten survival.
@@ -74,6 +76,7 @@ Before a review:
 
 After a review:
 - Use the grade, promotion outcome and recent trends as feedback.
+- After a C (weak) or D (very weak) review, prioritise sustainable performance recovery using visible feedback and trends. Identify whether Output, Skill, Network, or recognition of work needs attention, while still protecting survival.
 - Correct persistent weaknesses suggested by poor outcomes.
 - If promoted, reassess the balance of Skill, Output and Network against increased responsibilities.
 - Do not assume unpublished promotion thresholds or exact performance formulas.
