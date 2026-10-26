@@ -3,7 +3,7 @@
 ## Task understanding
 The agent plays a new engineer in a product R&D organisation for 48 simulated months. Each month brings up to three story events with choices. At each quarter end the agent spends 3 Energy on energy actions and picks one main action or none. Every 6 months there is a performance review with a bonus and a promotion window. The goal is to reach month 48 with the highest final score, which depends on career level, wealth, health and dignity, skill, risk control and workplace network.
 
-The handbook lists several ways a run can end early: health giving out, dignity staying empty for months, a second risk blow-up, two weak half-year reviews, isolation, running out of money, and skill falling behind the role. Promotion thresholds, performance formulas and hidden risk rules are not published, so the agent must infer progress from stats, logs, warnings and review outcomes.
+The handbook lists several ways a run can end early: health giving out, dignity staying empty for months, accumulated risk turning into serious organisational consequences, repeated weak performance, isolation, running out of money, and skill falling behind the role. Promotion thresholds, performance formulas and hidden risk rules are not published, so the agent must infer progress from stats, logs, warnings and review outcomes.
 
 ## Planned Skills
 1. **career-strategy** decides quarterly energy actions and the main action. It is responsible for long-term balance across the 48 months: protecting health and dignity, growing skill, network and output for reviews and promotion, and spending energy on defusing legacy risk when feedback suggests risk is building.
