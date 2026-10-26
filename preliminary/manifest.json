@@ -1,0 +1,6 @@
+{
+  "team": "fins house",
+  "name": "career-agent-v0",
+  "mode": "agent",
+  "instruction": "Play one full 48-month career game using the career-emulator-engine MCP tools. Use the event-decisions skill for every monthly story event and the career-strategy skill for every quarterly energy and main action phase. Aim to survive all 48 months with balanced, growing stats."
+}
