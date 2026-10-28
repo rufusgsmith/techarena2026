@@ -23,7 +23,7 @@ Observed development results:
 
 Runs differ in workplace events and conditions; no single comparison proves one version superior.
 
-V4.1 is our strongest completed local baseline. V4.2 adds a published Energy-cost affordability check and shortens existing no-narration wording. All underlying career, event, risk and financial strategy stays unchanged. **V4.2 has not been simulation-tested.**
+V4.1 is our strongest completed local baseline. V4.2 checks published Energy costs, connects manager feedback to concrete delivery and evidence, and tightens tool-loop narration. It preserves the proven financial, wellbeing, trust and event approach and does not force action variety. **V4.2 is not simulation-tested yet.**
 
 ## Testing and submission
 

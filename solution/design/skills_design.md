@@ -35,7 +35,7 @@ Quarterly decisions first identify the likely *bottleneck*: insufficient deliver
 
 ## Token discipline and limitations
 
-Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months. A short run cannot establish full-horizon token efficiency, and the precise role of accumulated conversation context has not been isolated.
+Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months, while V4.1 used about 42.28M. Input context dominates token consumption, so eliminating narration alone may yield only modest gains.
 
 The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4 and V4.1 are completed-run benchmarks; V4.2 remains an untested refinement.
 
@@ -45,8 +45,8 @@ V4 completed 48 months at **L5** and scored **66.02/100**, with Wealth 33.4, Ski
 
 V4.1 does **not** replace the successful overall strategy. It improves the affordability check for small discretionary costs; recognises that advanced roles also need relationships and collaboration; and explicitly compares another career action before habitually adding a project. Network maintenance costs 1 Energy under the public rules and may usefully complement delivery. No fixed action frequency, score trigger or event-specific answer is prescribed.
 
-The Skills favour direct tool calls over repeated narration. The completed V4.1 run informs V4.2's small reliability refinement.
+The Skills favour direct tool calls over repeated narration. The completed V4.1 run informs V4.2's reliability and review-to-delivery refinements.
 
 ## V4.1 results and V4.2 adjustment
 
-V4.1 completed 48 months at L5 with a local quantitative score of **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health and Dignity 10/10, and about 42.28M tokens. A 2-Energy quarterly action was rejected with only 1 Energy left; the agent recovered. V4.2 checks each offered Energy action's published cost against the latest observed budget. It also condenses redundant narration wording. No event-specific response, hidden threshold, or fixed action schedule is introduced. V4.2 is untested.
+V4.1 completed 48 months at L5 with a local quantitative score of **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health and Dignity 10/10, and about 42.28M tokens. A 2-Energy quarterly action was rejected with only 1 Energy left; the agent recovered. V4.2 checks each offered Energy action's published cost against the latest observed budget. It also focuses review feedback on completed impact and timely evidence, without forcing different quarterly choices or adding more technical learning by default. The core and manifest discourage unnecessary narration and repeated observations. No event-specific answer, unpublished threshold or fixed action schedule is introduced. V4.2 is untested.

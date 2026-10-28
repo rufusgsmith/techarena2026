@@ -41,8 +41,8 @@ V4.1 retains V4's broad decisions and adds a clearer affordability check; strong
 
 ## Completed V4.1 evidence and V4.2 test plan
 
-V4.1 completed 48/48 months at L5 with **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health/Dignity 10/10, risk contribution 10/10, and about 42.28M tokens. One 2-Energy action was rejected after only 1 Energy remained. V4.2 adds a general check of published action cost versus observed Energy, and condenses the narration instruction. It does not encode a named scenario, predetermined response, unpublished trigger, or hidden formula.
+V4.1 completed 48/48 months at L5 with **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health/Dignity 10/10, risk contribution 10/10, and about 42.28M tokens. One 2-Energy action was rejected after only 1 Energy remained. V4.2 checks published Energy costs, turns review criticism into a feasible delivered outcome, and distinguishes accepting projects from completing work. It also restricts redundant narration and repeated observations. These changes are general workplace and tool-use principles, not named scenarios, predetermined responses, unpublished thresholds or inferred formulas.
 
-Test V4.2 through month 48 and check for rejected Energy actions. Compare the full outcomes to preserved V4.1; different runs do not prove causality.
+Test V4.2 through month 48. Track rejected Energy actions, review grades, promotion timing, sustained delivery, final wellbeing and risk, Wealth, Network and tokens. Compare with preserved V4.1; one run cannot prove causality.
 
 The final submission still requires a genuine English video describing the system and evidence; the placeholder in the development branch is not a valid presentation.
