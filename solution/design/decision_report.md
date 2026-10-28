@@ -1,4 +1,4 @@
-# V4.4 development decision report — fins house
+# V4.5 development decision report — fins house
 
 ## Evidence reviewed
 
@@ -37,7 +37,7 @@ V4 completed all **48 months** with **quantitative_score 66.02**, L5, Wealth 33.
 
 Quarterly actions included **15 key-project main actions in 16 quarters**, ten High-intensity work choices and eleven report-material choices. An early discretionary personal expense with Wealth 1 preceded Wealth falling to zero. These observations suggest opportunities to improve affordability judgement, Network development and choice among plausible career investments; they do not prove causality.
 
-V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. V4.1 has since completed a full run with 72.00/100; V4.4's selected changes remain untested.
+V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. V4.1 completed a full run with 72.00/100. V4.4 was subsequently tested and eliminated at month 48 with 57.39/100. V4.5 is untested.
 
 ## V4.4 decision and test plan
 
@@ -48,3 +48,13 @@ V4.4 begins with V4.1's established strategy, adds V4.3's verified startup-loadi
 Before an extended test, confirm all three Skills load. Run the candidate through month 48 using the official interfaces; compare survival, promotions, reviews, Wealth, Network, risk, wellbeing, and reported total tokens with V4.1. The official token-efficiency formula evaluates tokens per survived month, so compare full runs rather than estimating V4.3's missing token total.
 
 The final submission still requires a genuine English video describing the system and evidence; the placeholder in the development branch is not a valid presentation.
+
+## V4.4 completed run: catastrophic failure and recovery plan
+
+Observed ending: eliminated after 48 survival months with a trust crisis described as a second major blow-up; quantitative score 57.39, L5, Wealth 34.9, Skill 120, Network 49, Health/Dignity 7/7, risk-control contribution 0/10. Total tokens 39,543,278 (39,490,711 input and 52,567 output), approximately 6.47% below V4.1's 42,277,925. Both reports record 48 survival months, but V4.4 did not complete successfully.
+
+The V4.4 agent's quarterly choices included 13 High-intensity work actions and zero Defuse legacy risk actions; V4.1's completed run included 2 and 13. The repeated V4.4 rationale relied on raising Output while Health appeared adequate. It did not consistently make unresolved organisational exposure a reason to redirect later quarterly choices. These observed patterns motivate a qualitative control improvement, not assumptions about unpublished risk counters or deterministic outcome causes.
+
+V4.5 introduces a mandatory pre-Energy risk review, preserves unresolved serious concerns across quarters, normally gives risk mitigation precedence when serious exposure persists, and avoids defaulting to High-intensity work without a concrete deliverable and manageable risk. The priority is conditional and proportional: urgent wellbeing or solvency problems can override it, and the agent should not defuse by fixed schedule. Monthly event decisions support actual repair, honesty and escalation rather than declaring problems closed after one choice.
+
+Validation plan: verify three Skill loads before gameplay, published Energy affordability, no repeated invalid choices, early quarterly judgement under both stable and concerning conditions, then complete three independent 48-month runs if budget permits. Track completion, risk control, level, reviews, finances, Health/Dignity, Skill, Network, and official token reports. Avoid reading engine source, hidden state, packaged events or reverse-engineering any thresholds. The expected safety improvement is a hypothesis pending live tests.

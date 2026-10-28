@@ -1,4 +1,4 @@
-# V4.4 Skills design — fins house
+# V4.5 Skills design — fins house
 
 ## Objective and architecture
 
@@ -37,7 +37,7 @@ Quarterly decisions first identify the likely *bottleneck*: insufficient deliver
 
 Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months. A short run cannot establish full-horizon token efficiency, and the precise role of accumulated conversation context has not been isolated.
 
-The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4.1 is our strongest completed-run benchmark; V4.3 is an interrupted-run comparison and V4.4 is untested.
+The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4.1 is our strongest completed success; V4.3 was interrupted and V4.4 ended in elimination. V4.5 remains untested.
 
 ## Completed V4 evidence and V4.1 refinements
 
@@ -54,3 +54,13 @@ V4.1 completed all 48 months at L5 with **72.00/100**, Wealth 34.5, Skill 119, N
 V4.3 was interrupted in month 41 at L4, Health 9, Dignity 10, Skill 95, Network 36, Output 26 and Wealth 22. V4.1 at its month-41 snapshot was L4, Health 9, Dignity 10, Skill 98, Network 35, Output 26 and Wealth 24. Its three Skills were all loaded at startup and the partial run recorded no rejected game action. V4.3's transcript was approximately 234,646 characters / 37,963 words, whereas V4.1's *complete* transcript was about 142,914 characters / 23,182 words. The interrupted V4.3 ZIP has no official token-usage total, so its actual token spending and final score cannot be asserted.
 
 The two runs had different circumstances and varied energy allocations; action counts do not prove optimal choices or causal effects. V4.4 therefore retains V4.1's contextual trade-offs rather than prescribing action quotas, while adopting V4.3's mandatory one-time Skill loading and universal published Energy-cost check. It turns specific review feedback into sustained delivered work and discourages unproductive narration. The three agent Skills remain compact and include no named-event answers, unpublished score thresholds, memorised outcomes or fixed action sequences.
+
+## V4.4 postmortem and V4.5 reliability design
+
+The official V4.4 score report from a team-owned run recorded 57.39/100, eliminated at month 48 for a trust crisis; Level L5, Wealth 34.9, Skill 120, Network 49 and final Health/Dignity 7/7. Risk control contributed 0/10. The agent repeatedly chose High-intensity work (13 times) and never selected Defuse legacy risk. The successful V4.1 run selected High-intensity work twice and Defuse legacy risk 13 times. This is a difference in observed decisions, not proof of underlying causal mechanics or a universal optimal action count. Different game runs may offer different circumstances.
+
+The central fix is a **risk gate before spending the quarter's Energy**. Serious unresolved HR warnings, major workplace fallout, continuing professional exposure and risk from unsustainable commitments remain salient across quarters independent of visible wellbeing. With significant outstanding risk, the agent should ordinarily prioritise the published 2-Energy Defuse action over additional high-intensity work, preserving enough Energy to afford it. It must still respond proportionately to more urgent solvency, health and safety needs. A temporary positive update or one prudent story choice does not prove full risk resolution; likewise, the agent must not repeat Defuse blindly when concerns have genuinely subsided.
+
+Health recovery and Lay low and reduce risk have publicly stated wellbeing effects and are not documented substitutes for Defuse legacy risk. High-intensity work remains available when there is a specific deliverable and adequate managed capacity; good Health or a desire for Output alone do not justify it. Ordinary growth, managerial feedback, financial discipline and collaboration remain essential in stable periods. No named-event matching, numerical hidden threshold, fixed quarterly schedule or predetermined action quota is imposed.
+
+V4.4 used 39,543,278 total tokens (39,490,711 input and 52,567 output) against V4.1's 42,277,925; the published token-efficiency formula yields roughly 87.05 and 84.77 respectively for these individual runs. The instructions retain concise tool narration but cannot guarantee a lower future token count. V4.5 has not been tested.

@@ -1,4 +1,4 @@
-# Career Survival Agent — fins house | V4.4 candidate
+# Career Survival Agent — fins house | V4.5 risk-hardened candidate
 
 Single JiuwenSwarm 0.2.4b3 agent using the organiser-designated model, the official game tools and three short Skills:
 
@@ -21,11 +21,12 @@ Observed development results:
 | **V4** | **Completed 48/48: 66.02/100**, L5, Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, 48.93M tokens |
 | **V4.1** | **Completed 48/48: 72.00/100**, L5, Wealth 34.5, Skill 119, Network 51, Health/Dignity 10/10, 42.28M tokens |
 | **V4.3** | **Interrupted in month 41**, L4, Health/Dignity 9/10, Skill 95, Network 36, Output 26, Wealth 22; no final token report |
+| **V4.4** | **Month-48 elimination, 57.39/100**, L5, Wealth 34.9, Skill 120, Network 49, risk-control score 0/10; 39.54M tokens |
 
 Runs differ in workplace events and conditions; no single comparison proves one version superior.
 
-V4.1 is our strongest completed local baseline. V4.3 successfully preloaded all three Skills and had no rejected action through month 41, but its career progression started more slowly and its transcript was much longer despite the interrupted run. V4.4 starts from **V4.1**, retains its balanced professional, financial and risk strategy, and selectively adds V4.3's reliable startup loading, the published Energy-cost guard and a concise feedback-to-delivery check. It also requires a quieter observe/action loop. **V4.4 has not been tested.**
+V4.1 remains the strongest successful completed run (72.00/100). V4.4 loaded all three Skills and used 6.47% fewer tokens than V4.1, but was eliminated at month 48 following a trust crisis (57.39/100). It chose High-intensity work 13 times and Defuse legacy risk zero times, while V4.1 chose them 2 and 13 times respectively. These counts are observational, **not** a required action ratio or evidence of hidden rules. V4.5 preserves V4.1's career safeguards and V4.4's lean startup/tool loop while adding a qualitative risk-first quarterly gate, durable concern tracking and careful post-setback decisions. **V4.5 is untested.**
 
 ## Testing and submission
 
-First verify all three Skills are loaded at startup. Then test V4.4 through month 48, recording official score and token usage. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.
+First verify all three Skills are loaded at startup. Then test V4.5 through month 48, recording official score and token usage. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.
