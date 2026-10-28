@@ -1,4 +1,4 @@
-# V4.1 Skills design — fins house
+# V4.4 Skills design — fins house
 
 ## Objective and architecture
 
@@ -37,7 +37,7 @@ Quarterly decisions first identify the likely *bottleneck*: insufficient deliver
 
 Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months. A short run cannot establish full-horizon token efficiency, and the precise role of accumulated conversation context has not been isolated.
 
-The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4 is a completed-run benchmark; V4.1 remains an untested design hypothesis.
+The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4.1 is our strongest completed-run benchmark; V4.3 is an interrupted-run comparison and V4.4 is untested.
 
 ## Completed V4 evidence and V4.1 refinements
 
@@ -45,4 +45,12 @@ V4 completed 48 months at **L5** and scored **66.02/100**, with Wealth 33.4, Ski
 
 V4.1 does **not** replace the successful overall strategy. It improves the affordability check for small discretionary costs; recognises that advanced roles also need relationships and collaboration; and explicitly compares another career action before habitually adding a project. Network maintenance costs 1 Energy under the public rules and may usefully complement delivery. No fixed action frequency, score trigger or event-specific answer is prescribed.
 
-The Skills also favour direct tool calls over repeated narrative commentary. V4.1 requires a new full run to judge survival, career progress, Network gains and token savings.
+V4.4 loads all three Skills before gameplay and keeps event and quarterly guidance phase-specific. It uses the completed V4.1 run as its main benchmark and the partial V4.3 run as evidence about startup reliability and verbosity, not as a source of fixed game responses.
+
+## Completed-run evidence and V4.4 synthesis
+
+V4.1 completed all 48 months at L5 with **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health/Dignity 10/10 and full risk-control credit. It used **42,277,925 tokens** (42,209,368 input; 68,557 output), or about **880,790 per month**. Under the published token-efficiency formula, that would earn approximately **84.77/100** for this individual completed run. Most consumption was input context, so a short Skill alone cannot guarantee savings.
+
+V4.3 was interrupted in month 41 at L4, Health 9, Dignity 10, Skill 95, Network 36, Output 26 and Wealth 22. V4.1 at its month-41 snapshot was L4, Health 9, Dignity 10, Skill 98, Network 35, Output 26 and Wealth 24. Its three Skills were all loaded at startup and the partial run recorded no rejected game action. V4.3's transcript was approximately 234,646 characters / 37,963 words, whereas V4.1's *complete* transcript was about 142,914 characters / 23,182 words. The interrupted V4.3 ZIP has no official token-usage total, so its actual token spending and final score cannot be asserted.
+
+The two runs had different circumstances and varied energy allocations; action counts do not prove optimal choices or causal effects. V4.4 therefore retains V4.1's contextual trade-offs rather than prescribing action quotas, while adopting V4.3's mandatory one-time Skill loading and universal published Energy-cost check. It turns specific review feedback into sustained delivered work and discourages unproductive narration. The three agent Skills remain compact and include no named-event answers, unpublished score thresholds, memorised outcomes or fixed action sequences.

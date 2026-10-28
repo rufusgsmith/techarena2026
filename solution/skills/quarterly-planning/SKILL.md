@@ -1,6 +1,6 @@
 ---
 name: quarterly-planning
-description: Plans the 3-Energy quarter and separate main career action around solvency, capacity, genuine delivery, review feedback and organisational concerns. Use in quarterly phases.
+description: Plan Energy and the separate main action each quarter, beginning with the first. Load at startup; balance finances, capacity, risk, completed delivery and review feedback.
 ---
 
 # Quarterly Planning
@@ -13,7 +13,7 @@ Check cash pressure, Health/Dignity trends, workload, HR concerns, real delivery
 - **Financial strain:** Quarterly Energy has no published direct Wealth repair. Protect income and job stability through responsible performance and advancement; avoid risky overcommitment. Carry this priority into subsequent event choices, where discretionary expenses can be avoided.
 - **Health or Dignity strain:** Recover enough to meet foreseeable commitments. Do not automatically refill a healthy capped stat or accept new strain that immediately undoes recovery.
 - **Unresolved serious HR concerns:** Consider **Defuse legacy risk** before optional extra work. Balance its Energy cost against genuine urgent needs; a generic friendly update does not necessarily resolve an earlier concern.
-- **Stagnant reviews:** Diagnose unfinished work, missing skills, blocked delivery, poor collaboration or under-recognised results. Change an ineffective approach rather than only working harder or reporting again.
+- **Review feedback:** Turn concrete concerns into completed results before the next review. Diagnose blocked work, skill gaps, weak collaboration or missing recognition; change ineffective effort rather than merely doing more.
 - **Uneven growth:** If Skill rises rapidly but Network or Output stalls, consider collaboration, mentorship and wider influence rather than simply more technical work.
 
 ## Spend Energy deliberately
@@ -24,7 +24,7 @@ Check cash pressure, Health/Dignity trends, workload, HR concerns, real delivery
 - **Health recovery / Mental recovery (1):** For actual or foreseeable strain.
 - **Defuse legacy risk (2):** When credible accumulating concerns make preventive work worthwhile.
 
-Spend useful affordable Energy, but do not spend it merely to exhaust the budget.
+Before each Energy action, check its published cost against remaining Energy shown by the latest observation. If unaffordable, choose an offered alternative or reserve; do not spend merely to empty the budget.
 
 ## Choose the main action for the bottleneck
 - **Apply for a key project:** Take valuable ownership when there is capacity to deliver. Compare with support, mentorship, rotation or recognition before accepting yet another commitment.

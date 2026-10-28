@@ -1,4 +1,4 @@
-# V4.1 development decision report — fins house
+# V4.4 development decision report — fins house
 
 ## Evidence reviewed
 
@@ -37,10 +37,14 @@ V4 completed all **48 months** with **quantitative_score 66.02**, L5, Wealth 33.
 
 Quarterly actions included **15 key-project main actions in 16 quarters**, ten High-intensity work choices and eleven report-material choices. An early discretionary personal expense with Wealth 1 preceded Wealth falling to zero. These observations suggest opportunities to improve affordability judgement, Network development and choice among plausible career investments; they do not prove causality.
 
-V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. We have not yet measured these modifications in a new run.
+V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. V4.1 has since completed a full run with 72.00/100; V4.4's selected changes remain untested.
 
-## Test plan
+## V4.4 decision and test plan
 
-Test V4.1 through months 12 and 24, watching early Wealth, reviews, commitments and actual relationship growth, then obtain a full month-48 score if stable. Compare with preserved V4 baseline of **66.02/100, L5 and 48.93M tokens**. Prefer multiple full runs if time permits and avoid concluding improvement from differing event sequences alone.
+V4.1 completed all 48 months at **72.00/100**, L5, Wealth 34.5, Skill 119, Network 51, final Health/Dignity 10/10, with 42,277,925 tokens. It achieved full risk-control credit but once attempted an unaffordable Energy action and corrected course. V4.3 reached month 41 at L4, Skill 95, Network 36, Output 26, Wealth 22, Health 9 and Dignity 10; it correctly loaded all three Skills before the game and had no rejected action in its partial log. Its output transcript was substantially longer than V4.1's complete transcript, but the partial ZIP contains no official token total.
+
+V4.4 begins with V4.1's established strategy, adds V4.3's verified startup-loading instruction, checks the published Energy cost before each Energy action, and modestly strengthens feedback-led completed work and lean tool narration. We do **not** infer event responses, scoring formulas, promotion thresholds or ideal action frequencies from the development runs. Differences in event sequences and available opportunities limit causal claims.
+
+Before an extended test, confirm all three Skills load. Run the candidate through month 48 using the official interfaces; compare survival, promotions, reviews, Wealth, Network, risk, wellbeing, and reported total tokens with V4.1. The official token-efficiency formula evaluates tokens per survived month, so compare full runs rather than estimating V4.3's missing token total.
 
 The final submission still requires a genuine English video describing the system and evidence; the placeholder in the development branch is not a valid presentation.
