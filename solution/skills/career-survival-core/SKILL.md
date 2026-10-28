@@ -22,4 +22,4 @@ description: Runs one 48-month career and maintains financial safety, capacity, 
 **Decision order:** Prevent serious foreseeable loss of employment, solvency, wellbeing or trust; then choose the most useful sustainable career gain. Manageable costs are acceptable when the work is worthwhile and the remaining capacity is credible. Compare Skill, Network and Output by trends and feedback, not their raw numerical sizes.
 
 ## Minimal context, minimal narration
-Carry only current financial/capacity concerns, unresolved warnings, latest review, unfinished commitments and material progress. After `observe`, make the next tool call directly without interim chat messages, repeated events, status summaries or runtime commentary. Use one concise `take_action` reason.
+Carry current financial/capacity concerns, warnings, review feedback and unfinished work. Between observations and actions, call tools directly without status narration. Keep `take_action` reasons brief.

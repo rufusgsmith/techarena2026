@@ -1,4 +1,4 @@
-# V4.1 development decision report — fins house
+# V4.2 development decision report — fins house
 
 ## Evidence reviewed
 
@@ -37,10 +37,12 @@ V4 completed all **48 months** with **quantitative_score 66.02**, L5, Wealth 33.
 
 Quarterly actions included **15 key-project main actions in 16 quarters**, ten High-intensity work choices and eleven report-material choices. An early discretionary personal expense with Wealth 1 preceded Wealth falling to zero. These observations suggest opportunities to improve affordability judgement, Network development and choice among plausible career investments; they do not prove causality.
 
-V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. We have not yet measured these modifications in a new run.
+V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. V4.1 has since been tested through a full 48-month run.
 
-## Test plan
+## Completed V4.1 evidence and V4.2 test plan
 
-Test V4.1 through months 12 and 24, watching early Wealth, reviews, commitments and actual relationship growth, then obtain a full month-48 score if stable. Compare with preserved V4 baseline of **66.02/100, L5 and 48.93M tokens**. Prefer multiple full runs if time permits and avoid concluding improvement from differing event sequences alone.
+V4.1 completed 48/48 months at L5 with **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health/Dignity 10/10, risk contribution 10/10, and about 42.28M tokens. One 2-Energy action was rejected after only 1 Energy remained. V4.2 adds a general check of published action cost versus observed Energy, and condenses the narration instruction. It does not encode a named scenario, predetermined response, unpublished trigger, or hidden formula.
+
+Test V4.2 through month 48 and check for rejected Energy actions. Compare the full outcomes to preserved V4.1; different runs do not prove causality.
 
 The final submission still requires a genuine English video describing the system and evidence; the placeholder in the development branch is not a valid presentation.

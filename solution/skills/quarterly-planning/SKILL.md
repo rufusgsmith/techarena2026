@@ -24,7 +24,7 @@ Check cash pressure, Health/Dignity trends, workload, HR concerns, real delivery
 - **Health recovery / Mental recovery (1):** For actual or foreseeable strain.
 - **Defuse legacy risk (2):** When credible accumulating concerns make preventive work worthwhile.
 
-Spend useful affordable Energy, but do not spend it merely to exhaust the budget.
+Before each Energy action, check its published cost against currently observed Energy. If unaffordable, choose another offered action or reserve Energy; never spend just to use it.
 
 ## Choose the main action for the bottleneck
 - **Apply for a key project:** Take valuable ownership when there is capacity to deliver. Compare with support, mentorship, rotation or recognition before accepting yet another commitment.
