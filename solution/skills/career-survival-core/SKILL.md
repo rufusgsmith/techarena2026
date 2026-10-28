@@ -8,8 +8,8 @@ description: Runs one 48-month career and maintains financial safety, capacity, 
 **Goal:** Finish the career with strong reviews, advancement, wealth, capability and relationships while remaining healthy and professionally trusted.
 
 ## Run the game
-1. Read `show_employee_handbook` once if needed. Call `new_game` once; retain the session ID.
-2. `observe` the current state and offered choices. Apply `event-decision` to stories or `quarterly-planning` to quarterly actions. Load each Skill once when needed.
+1. Before `new_game`, load `event-decision` and `quarterly-planning` alongside this Skill. If either is unavailable, stop instead of playing without it. Read `show_employee_handbook` once if needed; start one game.
+2. `observe` current choices; apply the loaded `event-decision` to stories and `quarterly-planning` to every Energy or main-action choice.
 3. Call `take_action` on an offered choice with a brief reason; `observe` each new decision once unless clarification is needed. Continue to the ending.
 4. Use `check_latest_logs` only to clarify a consequential warning, review or unclear result.
 

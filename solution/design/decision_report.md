@@ -1,4 +1,4 @@
-# V4.2 development decision report — fins house
+# V4.3 development decision report — fins house
 
 ## Evidence reviewed
 
@@ -43,6 +43,12 @@ V4.1 retains V4's broad decisions and adds a clearer affordability check; strong
 
 V4.1 completed 48/48 months at L5 with **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health/Dignity 10/10, risk contribution 10/10, and about 42.28M tokens. One 2-Energy action was rejected after only 1 Energy remained. V4.2 checks published Energy costs, turns review criticism into a feasible delivered outcome, and distinguishes accepting projects from completing work. It also restricts redundant narration and repeated observations. These changes are general workplace and tool-use principles, not named scenarios, predetermined responses, unpublished thresholds or inferred formulas.
 
-Test V4.2 through month 48. Track rejected Energy actions, review grades, promotion timing, sustained delivery, final wellbeing and risk, Wealth, Network and tokens. Compare with preserved V4.1; one run cannot prove causality.
+Check V4.3's startup Skill-loading trace before a long test, then run to month 48 only if all three Skills are read. Track Energy validity, reviews, promotion timing, wellbeing, Wealth, Network and tokens. Compare with preserved V4.1; one run cannot prove causality.
 
 The final submission still requires a genuine English video describing the system and evidence; the placeholder in the development branch is not a valid presentation.
+
+## V4.2 interrupted test and V4.3 reliability fix
+
+The team's partial V4.2 log reached month 18 at L1 with C/C/D reviews, low Health and weak professional statistics. The agent loaded Core and Event Decision but did not load Quarterly Planning; it is not established whether omission arose from Skill discovery, local installation or agent behaviour. Missing quarterly guidance is a plausible reliability problem, not a verified cause of the low score.
+
+V4.3 preserves the strategy, adds explicit one-time startup loading of the three named Skills, and fails early if one is unavailable. Core and manifest reinforce the same requirement without adding event-specific rules; quarterly frontmatter makes its trigger unambiguous. No closed game data, engine files or unpublished scoring thresholds were consulted. A startup-loading check is necessary before another costly full run.

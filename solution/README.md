@@ -1,4 +1,4 @@
-# Career Survival Agent — fins house | V4.2 development
+# Career Survival Agent — fins house | V4.3 development
 
 Single JiuwenSwarm 0.2.4b3 agent using the organiser-designated model, the official game tools and three short Skills:
 
@@ -6,7 +6,7 @@ Single JiuwenSwarm 0.2.4b3 agent using the organiser-designated model, the offic
 - `event-decision`: assess workplace choices and their immediate and ongoing costs.
 - `quarterly-planning`: plan Energy and the separate main career action by the actual bottleneck.
 
-## Why V4.2
+## Why V4.3
 
 V4 combines lessons from all accessible Josh and Rufus versions: early versions offered clear survival checks but sometimes rigidly classified stats or chose actions by raw-number comparisons; v2 added flexible survival and resource management; v3 produced promising early promotions; v3.1 completed 48 months but repeatedly worked hard and reported results without strong review grades; v3.2 condensed instructions but overlooked financial vulnerability in a short run.
 
@@ -23,8 +23,8 @@ Observed development results:
 
 Runs differ in workplace events and conditions; no single comparison proves one version superior.
 
-V4.1 is our strongest completed local baseline. V4.2 checks published Energy costs, connects manager feedback to concrete delivery and evidence, and tightens tool-loop narration. It preserves the proven financial, wellbeing, trust and event approach and does not force action variety. **V4.2 is not simulation-tested yet.**
+V4.1 is our strongest completed local baseline. V4.2 retained its broad strategy but an interrupted run (month 18, L1, reviews C/C/D) showed that Quarterly Planning had not been loaded. This does not establish whether missing guidance caused the regression. V4.3 explicitly loads all three Skills before game actions and stops early if one is unavailable. It retains V4.2's published Energy check, review-to-delivery logic and other strategic guidance. **V4.3 is untested.**
 
 ## Testing and submission
 
-Test V4.2 with the official runner, recording full 48-month outcomes and tokens. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.
+First verify that V4.3 loads all three Skills at startup; stop early if not. Then test with the official runner, recording full 48-month outcomes and tokens. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.

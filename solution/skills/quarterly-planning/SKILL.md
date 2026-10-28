@@ -1,6 +1,6 @@
 ---
 name: quarterly-planning
-description: Plans the 3-Energy quarter and separate main career action around solvency, capacity, genuine delivery, review feedback and organisational concerns. Use in quarterly phases.
+description: Use for every quarterly Energy allocation and main career action, starting at the first quarter. Load at startup; plan around capacity, genuine delivery, review feedback and risks.
 ---
 
 # Quarterly Planning

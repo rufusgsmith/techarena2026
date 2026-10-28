@@ -1,4 +1,4 @@
-# V4.2 Skills design — fins house
+# V4.3 Skills design — fins house
 
 ## Objective and architecture
 
@@ -37,7 +37,7 @@ Quarterly decisions first identify the likely *bottleneck*: insufficient deliver
 
 Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months, while V4.1 used about 42.28M. Input context dominates token consumption, so eliminating narration alone may yield only modest gains.
 
-The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4 and V4.1 are completed-run benchmarks; V4.2 remains an untested refinement.
+The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4 and V4.1 are completed-run benchmarks; V4.2 was tested in an interrupted run and V4.3 is untested.
 
 ## Completed V4 evidence and V4.1 refinements
 
@@ -49,4 +49,10 @@ The Skills favour direct tool calls over repeated narration. The completed V4.1 
 
 ## V4.1 results and V4.2 adjustment
 
-V4.1 completed 48 months at L5 with a local quantitative score of **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health and Dignity 10/10, and about 42.28M tokens. A 2-Energy quarterly action was rejected with only 1 Energy left; the agent recovered. V4.2 checks each offered Energy action's published cost against the latest observed budget. It also focuses review feedback on completed impact and timely evidence, without forcing different quarterly choices or adding more technical learning by default. The core and manifest discourage unnecessary narration and repeated observations. No event-specific answer, unpublished threshold or fixed action schedule is introduced. V4.2 is untested.
+V4.1 completed 48 months at L5 with a local quantitative score of **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health and Dignity 10/10, and about 42.28M tokens. A 2-Energy quarterly action was rejected with only 1 Energy left; the agent recovered. V4.2 checks each offered Energy action's published cost against the latest observed budget. It also focuses review feedback on completed impact and timely evidence, without forcing different quarterly choices or adding more technical learning by default. The core and manifest discourage unnecessary narration and repeated observations. No event-specific answer, unpublished threshold or fixed action schedule is introduced. V4.2 was tested in an interrupted run; V4.3 is untested.
+
+## V4.3: load the complete Skill set before play
+
+An interrupted V4.2 development run reached month 18 at L1 with C/C/D reviews and an incomplete Skill-loading trace: Core and Event Decision were read but Quarterly Planning was not. This is an observed process failure, not proof that omitting the Skill alone caused the career outcome or that V4.2's strategy is worse. 
+
+V4.3 makes the existing three-Skill architecture explicit in the manifest and Core: load every Skill once before playing, stop and report a missing Skill instead of improvising, and use Quarterly Planning for every Energy and main-action phase from the first quarter. The quarterly Skill's description now states that trigger directly. This adds a small startup cost but avoids repeating instructions each turn; the career and event strategy is otherwise preserved. Testing must verify actual Skill loading before drawing performance conclusions.

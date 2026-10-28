@@ -2,5 +2,5 @@
   "team": "fins house",
   "name": "submission-1",
   "mode": "agent",
-  "instruction": "Run one 48-month game with the five official MCP tools and three phase Skills. Observe each live decision, act on an offered choice with a brief reason and observe the next decision once. No interim narration or repetitive log checks. Protect finances, capacity and professional trust. Turn review feedback into sustained completed work and credible evidence; balance delivery, capability, relationships and career progress. Compare quarterly main actions by actual needs and verify published Energy costs. Continue to the official ending."
+  "instruction": "Before any game action, load all three Skills once: career-survival-core, event-decision and quarterly-planning. If any cannot be loaded, report that and stop rather than play without it. Use event-decision for monthly choices and quarterly-planning for every Energy and main-action phase. Run one 48-month game with the five official MCP tools: observe each offered decision, call take_action with a brief reason and move directly to the next choice. Avoid repetitive narration or unnecessary logs. Protect finances, capacity and trust; use review feedback, sustained delivery, relationships and published Energy costs to guide career progress. Continue until the official ending."
 }
