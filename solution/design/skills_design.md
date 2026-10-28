@@ -1,35 +1,37 @@
-# Skills design
+# Skills design — fins house v3
 
-## Design problem and objective
+## Goal and constraints
 
-The task is a 48-month engineering career simulation with monthly narrative events, quarterly resource allocation and six-month performance reviews. We aim for strong career progress and financial outcomes while avoiding premature termination from deteriorating wellbeing, relationships, performance, solvency or organisational risks.
+Our one JiuwenSwarm 0.2.4b3 agent plays a 48-month engineering career using the five official MCP tools. It seeks a strong ending across career progress, Wealth, Health, Dignity, professional Skill, Network and risk control. Monthly stories present uncertain trade-offs; quarterly spending creates longer-term effects; six-month reviews provide direct evidence about career performance. All decisions must come from the published rules and the current run's observations, not hidden simulator data.
 
-We use the organiser-designated model with a single JiuwenSwarm 0.2.4b3 agent and only the five public MCP tools. The Skills supply reusable instructions, not a second simulator, a multi-agent workflow or access to private game information.
+## Reasoning behind the architecture
 
-## Why three Skills
+We divided the problem into **three Skills within one agent**, rather than asking a single long instruction to handle each phase:
 
-**career-survival-core** supplies the common operating loop: create or retain one session, inspect the live state, triage warnings and trends, apply priorities, choose the appropriate specialised Skill and maintain concise tool notes. Its Act / Watch / Stable labels are qualitative planning aids, not assertions about hidden failure thresholds.
+**`career-survival-core`** owns the tool loop and priorities. The v3 core runs two parallel checks: (1) safety/capacity and (2) unresolved performance feedback. This replaces v2's single Act/Watch/Stable label, which was too easy to interpret as 'everything is fine' after stats recovered even when a weak formal review still needed action. The core carries only the latest manager concern, active commitments, meaningful trends and warnings.
 
-**event-decision** handles monthly workplace story choices. It distinguishes explicit statements from uncertain consequences, compares immediate and delayed impacts, protects professional integrity and supports sustainable development when risk is controlled. It does not associate event identifiers with fixed responses.
+**`event-decision`** assesses each monthly workplace choice for delivery value, professional obligations, relationships, Health/Dignity cost and continuing workload. It distinguishes stated effects from plausible but uncertain consequences. It does not veto all costly opportunities: bounded responsibility is preferable to either reckless overcommitment or unproductive avoidance when the agent is capable of taking a manageable risk.
 
-**quarterly-planning** handles the published three-Energy budget and the separate main career action. It coordinates recovery and investment, avoids unaffordable or needlessly harmful spending, and uses review and promotion feedback to adjust priorities. It does not compare Skill, Network and Output by raw value because their scales differ.
+**`quarterly-planning`** selects valid Energy expenditures and a separate main career action. It compares observed changes after each action with the intended purpose and re-plans instead of automatically repeating a preselected sequence. It uses the manager's *specific* feedback to distinguish missing delivery from missing visibility. A stronger project, reporting, resource-seeking, relationship repair or recovery action can each be appropriate in context; no action is tied to an event title or memorised scenario.
 
-The core Skill establishes shared principles without making both specialised Skills repeat a long strategy. Each specialised Skill makes decisions only in its assigned phase. The manifest points the single agent to all three.
+## Information and authorised tools
 
-## Information and tool flow
+The official loop is `show_employee_handbook` once if needed, `new_game` once, then `observe` → valid `take_action` → `observe` until an official ending. `check_latest_logs` is reserved for relevant warnings, review follow-up or unclear material outcomes, rather than routinely reading unchanged history. The agent reads the current offered actions and uses the core and relevant phase Skill to choose. It never accesses internal packages, private event lists, databases, hidden states, or guessed scoring formulas.
 
-The agent uses `new_game`, `observe`, `take_action`, `check_latest_logs` and `show_employee_handbook` through the official MCP interface. It starts one session, reads the current observation, identifies the offered phase and applies the relevant Skill. After selecting a valid choice it records a short note, then observes the next state. It consults recent official logs selectively when warnings or review feedback make them useful.
+The agent monitors each visible statistic against its own trajectory and the current responsibility level. Health and Dignity are published as capped; Skill, Network and Output cannot be ranked as weak merely by comparing raw numbers. Current-run reactions inform judgment, but a single unexpected stat change or zero visible gain is not a discovered rule. Explicit warnings warrant response without fabricating hidden-risk thresholds.
 
-All estimated outcomes of narrative choices are treated as uncertain unless explicitly stated. The agent may adapt to feedback from its own current run but does not claim knowledge of internal scoring formulas, event probabilities or hidden counters.
+## Balancing progression and survival
 
-## Reasoning priorities
+The public handbook identifies early failure directions including poor Health, sustained low Dignity, repeated weak performance, organisational risk, persistent Network/Wealth weakness and insufficient Skill. This does not imply that an agent should always choose the safest-looking option. V3 protects against credible failure while permitting finite, reversible investments when capacity is robust. It prioritises completed, visible work after weak reviews, not social compliance or stat collection as ends in themselves.
 
-The shared principles are: obey the interface and professional obligations; prevent credible major losses; repair persistent weaknesses; and pursue long-term Skill, Network, Output, promotion and Wealth growth when sustainable. These priorities are not absolute rules forbidding any sacrifice in a weak dimension. The agent weighs severity, reversibility, alternatives and future obligations.
+Quarterly Energy actions have public costs and directional effects; the current observation remains authoritative. Energy does not roll over, so useful spending is preferred, but harmful or unsupported spending can be skipped. The separate main action is normally used for career progress, with its purpose selected from current need and realistic workload. Late-game policy still permits sensible advancement while avoiding reckless loss of accumulated gains.
 
-Quarterly planning uses the published action effects, including known Health and Dignity costs of high-intensity work and the Health cost of learning. It spends Energy for a useful purpose rather than automatically exhausting the budget. It normally selects a beneficial main action independently of Energy.
+## Efficiency and implementation choices
 
-## Scripts, references and robustness
+No scripts or supporting reference files are required. The official runner handles tool interaction and the handbook supplies published mechanics; adding custom executable code would not improve these narrative judgements and would introduce unnecessary risk. We removed the v2 quarterly action tables because the live `observe` response already supplies the offered menu and its descriptions. We preserved explicit decision criteria and tool requirements.
 
-We use no custom scripts or reference files. The official runner already supplies tool connectivity, structured choices and the public handbook; our main task is contextual judgement rather than numerical computation. Avoiding extra code reduces unnecessary complexity and risks of unsupported access.
+The model should load Skills once per phase as needed, record brief action notes, and avoid lengthy narrated comparisons, repeated state dumps and redundant handbook/log retrievals. Fewer words should reduce waste, but decision quality takes precedence. Token-efficiency improvements require measurement on completed runs, not assumptions based on transcript length alone.
 
-The Skills aim to generalise across changed wording, ordering and settings because they act on current observations, visible trends and published rules instead of hard-coded event answers or guessed thresholds. They cannot guarantee optimal actions: story effects and delayed outcomes can remain uncertain. Their value lies in making the model's decisions more consistent and auditable without removing needed flexibility.
+## Generalisation and limitations
+
+The procedures use current observations, published mechanics, reviews, warning messages and actually offered actions. They should remain useful with changed event wording or order, but they cannot guarantee a high score: story effects and delayed risks remain uncertain. After testing, any further revisions should address repeated or consequential reasoning problems rather than encode particular event outcomes.
