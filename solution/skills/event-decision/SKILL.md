@@ -1,16 +1,16 @@
 ---
 name: event-decision
-description: Chooses among live workplace-event options based on genuine delivery, constructive conduct, current commitments and long-term career growth. Use during monthly story events.
+description: Selects live workplace-story choices while protecting money, wellbeing and trust and pursuing real professional results. Use for monthly events.
 ---
 
 # Event Decision
 
-Choose the offered response with the strongest sustainable professional outcome:
+Read the event and **all offered options**; then make one practical comparison:
 
-1. **Protect trust.** Be candid about risks and mistakes; respect privacy, safety, fair credit and appropriate escalation. Prefer constructive resolution over concealment or unnecessary conflict.
-2. **Create value.** Prioritise completing meaningful work, resolving blockers, improving quality or building useful capability. Respond to the latest manager feedback.
-3. **Count the full commitment.** Consider existing deadlines, Health trends, support and future workload. Negotiate scope or offer bounded help rather than silently absorbing unlimited work.
-4. **Take sensible opportunities.** Accept challenging responsibility when delivery is credible and costs are manageable; avoid both reckless overcommitment and reflexive avoidance.
-5. **Follow through.** Use subsequent feedback to reconsider ineffective approaches and honour previous commitments.
+1. **Professional obligations:** Prefer truthful, fair and constructive responses. Protect confidential data, credit, safety and appropriate escalation; avoid concealment or unnecessary hostility.
+2. **Financial exposure:** If Wealth is low, stalled or falling, avoid optional personal spending and expensive goodwill gestures when affordable alternatives exist. Consider continuing expenses, not only the immediate price.
+3. **Capacity and follow-through:** Compare Health, deadlines and accepted commitments with any new work. Seek realistic scope, delegation, support or a bounded contribution rather than promising what cannot be delivered.
+4. **Career contribution:** Favour useful completed work, technical quality, genuine ownership, relevant learning and constructive relationships. Respond to manager feedback with results, not mere activity or self-promotion.
+5. **Trade-off:** Take worthwhile opportunities when downside is manageable; do not hide from responsibility. When all choices have drawbacks, choose the most proportionate and sustainable one.
 
-Select a current option, give **one short reason** describing its main benefit and trade-off, and act without extra narration.
+Use later observations to adjust pending commitments and repair setbacks. Select one currently offered choice and give its decisive reason in **one short sentence**; make the tool call without additional narration.

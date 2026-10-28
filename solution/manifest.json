@@ -2,5 +2,5 @@
   "team": "fins house",
   "name": "submission-1",
   "mode": "agent",
-  "instruction": "Play one 48-month career with a single agent and the five official MCP tools. Load each Skill once. Observe, choose an offered option, act, and continue to the ending. Seek meaningful completed results and advancement; adapt to reviews, capacity and outstanding concerns. Use concise action reasons without narration or redundant log calls."
+  "instruction": "Run one complete 48-month game with the five official MCP tools and three phase Skills. Observe each live choice, consider Wealth and affordability, Health/Dignity and commitments, unresolved HR concerns, and the latest performance feedback. Prevent serious setbacks while building real delivery, capability, relationships, reviews and promotions. Reassess as outcomes change. Use one short take_action note and no conversational loop narration; continue to the official ending."
 }

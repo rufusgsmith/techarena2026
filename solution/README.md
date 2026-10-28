@@ -1,17 +1,28 @@
-# Career Survival Agent — fins house (v3.2 development)
+# Career Survival Agent — fins house | V4 development
 
-A single JiuwenSwarm 0.2.4b3 agent plays the published 48-month career simulation with the organiser-designated model and the five official MCP tools.
+Single JiuwenSwarm 0.2.4b3 agent using the organiser-designated model, the official game tools and three short Skills:
 
-## Three focused Skills
-- `career-survival-core`: tool loop, compact continuity, career and capacity priorities.
-- `event-decision`: sound, sustainable workplace-event choices.
-- `quarterly-planning`: outcome-led Energy and career-action decisions.
+- `career-survival-core`: loop and four priorities — money, capacity, trust, career.
+- `event-decision`: assess workplace choices and their immediate and ongoing costs.
+- `quarterly-planning`: plan Energy and the separate main career action by the actual bottleneck.
 
-The Skills contain no additional agents, scripts, custom simulation interfaces or scenario-specific answer tables.
+## Why V4
 
-## Evidence and v3.2 direction
-Our **completed v3.1 local development run** survived 48 months and scored **51.95/100**, finishing at L4, Skill 77, Network 36, Wealth 21.3, and Health/Dignity 10/10. Performance reviews were C, C, then six B grades. High-intensity work and reporting were selected repeatedly despite periods of limited career advancement; organisational warnings persisted. Usage was **61,349,680 tokens**. These are single-run observations, not guaranteed effects of particular actions.
+V4 combines lessons from all accessible Josh and Rufus versions: early versions offered clear survival checks but sometimes rigidly classified stats or chose actions by raw-number comparisons; v2 added flexible survival and resource management; v3 produced promising early promotions; v3.1 completed 48 months but repeatedly worked hard and reported results without strong review grades; v3.2 condensed instructions but overlooked financial vulnerability in a short run.
 
-V3.2 shortens all three Skills and prioritises tangible delivery, meaningful advancement, capacity-aware commitments and proportionate risk management. It also requests fewer narrated steps. **V3.2 has not been tested; neither better scores nor lower token usage is established.**
+Observed development results:
 
-See `design/skills_design.md` and `design/decision_report.md` for design reasoning and test evidence. A final submission still requires the team's real English presentation video and validation using the official runner.
+| Version | Available local evidence |
+| --- | --- |
+| V2 | Interrupted near month 13: L2, C/C reviews; Health temporarily reached 2 |
+| V3 | Interrupted near month 24: L4, reviews C/B/B/B; notable health and HR warnings |
+| V3.1 | Completed 48/48: **51.95/100**, L4, reviews C/C/B/B/B/B/B/B, Health/Dignity 10/10, 61.35M tokens |
+| V3.2 | Eliminated month 8: **21.68/100**; official message described empty-wallet financial failure; 3.29M tokens |
+
+Runs differ in workplace events and conditions; no single comparison proves one version superior.
+
+V4 addresses the combination of financial exposure, cumulative workload, repetitive quarterly investments, organisational warnings and inconsistent career advancement. It retains short, phase-specific instructions and stronger suppression of extraneous model narration. It is **not simulation-tested yet**.
+
+## Testing and submission
+
+Test with the official runner, recording full 48-month outcomes and tokens. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.

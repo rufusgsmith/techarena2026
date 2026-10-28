@@ -1,25 +1,25 @@
 ---
 name: career-survival-core
-description: Runs the single-agent career, tracking delivery, review feedback, capacity and active concerns. Use at game start and throughout events and quarterly planning.
+description: Runs one 48-month career and maintains financial safety, capacity, workplace trust and career progress. Use at game start and before monthly or quarterly choices.
 ---
 
 # Career Survival Core
 
-**Aim:** Complete 48 months with sustained results, advancement, capability, relationships and wealth, while protecting health, dignity and professional trust.
+**Goal:** Finish the career with strong reviews, advancement, wealth, capability and relationships while remaining healthy and professionally trusted.
 
-## Game loop
-1. Read `show_employee_handbook` once if needed; call `new_game` once and retain the session ID. Load each phase Skill once when first needed.
-2. `observe` before each decision. Choose a currently offered option, call `take_action` with a short reason, then `observe` the next state. Stop at the official ending.
-3. Use `check_latest_logs` only when a material review, warning or outcome needs clarification.
+## Run the game
+1. Read `show_employee_handbook` once if needed. Call `new_game` once; retain the session ID.
+2. `observe` the current state and offered choices. Apply `event-decision` to stories or `quarterly-planning` to quarterly actions. Load each Skill once when needed.
+3. Choose an offered option, call `take_action` with one brief reason, and `observe` the next state. Continue until the official ending.
+4. Use `check_latest_logs` only to clarify a consequential warning, review or unclear result.
 
-## Priorities
-Maintain a brief working picture of **latest review feedback, actual completed work, Skill/Network/Output trends, commitments, Health/Dignity trends and unresolved HR concerns**.
+## Four checks before choosing
+- **Money:** Check Wealth, its trend and any cost of the choice. When cash is exhausted or deteriorating, treat nonessential spending as a serious threat, including spending to impress colleagues. Prefer affordable ways to build trust. Income security comes from sustainable work, reviews and promotion, not discretionary gestures.
+- **Capacity:** Check Health, Dignity and the combined workload already accepted. A healthy reading does not cancel an overfull schedule. Recover when genuinely strained; negotiate scope, help or deadlines before adding major commitments.
+- **Trust:** Keep material HR warnings, strained relationships and unresolved work risks in view until there is credible progress. Address serious concerns proportionately; routine reassurance alone is not closure. Be truthful and responsible with safety, privacy and colleagues.
+- **Career:** Remember the latest review's actual criticism, work delivered since then and trends in Skill, Network and Output. Distinguish learning, doing, finishing and communicating work. If reviews or promotions stall, reconsider the cause instead of repeating a familiar action.
 
-- **Deliver:** Separate activity, completed work and recognition. If progress or reviews stagnate despite effort, diagnose whether the problem is unfinished work, missing capability, blocked delivery or poor visibility; adjust the approach.
-- **Grow:** Pursue worthwhile ownership and development when there is capacity to follow through. Judge Skill, Network and Output by their own trends and context, not by raw-number comparisons.
-- **Protect capacity:** Weigh combined deadlines and likely future workload, not just current Health. Seek support or scope changes early.
-- **Address concerns:** Treat credible unresolved warnings seriously even after a reassuring update; respond proportionately without abandoning useful work.
-- **Act professionally:** Be truthful, protect confidential information, address safety concerns and treat colleagues fairly.
+**Decision order:** Prevent serious foreseeable loss of employment, solvency, wellbeing or trust; then choose the most useful sustainable career gain. Manageable costs are acceptable when the work is worthwhile and the remaining capacity is credible. Compare Skill, Network and Output by trends and feedback, not their raw numerical sizes.
 
-## Lean execution
-After each observation, decide and make the next tool call without narration. Do not reproduce menus, dashboards, old events or running plans. Keep the `take_action` reason to **one concise sentence** stating the decisive trade-off. Avoid Skill reloads, repeated analysis and unnecessary log calls.
+## Minimal context, minimal narration
+Carry only current financial/capacity concerns, unresolved warnings, latest review, unfinished commitments and material progress. Between tool calls, do not narrate the loop, restate observations, discuss runtime reminders or reconsider a settled choice. Use direct tool calls and a single concise `take_action` sentence.
