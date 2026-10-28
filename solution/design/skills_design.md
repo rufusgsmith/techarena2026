@@ -1,4 +1,4 @@
-# Skills design — fins house v3
+# Skills design — fins house v3.1
 
 ## Goal and constraints
 
@@ -35,3 +35,7 @@ The model should load Skills once per phase as needed, record brief action notes
 ## Generalisation and limitations
 
 The procedures use current observations, published mechanics, reviews, warning messages and actually offered actions. They should remain useful with changed event wording or order, but they cannot guarantee a high score: story effects and delayed risks remain uncertain. After testing, any further revisions should address repeated or consequential reasoning problems rather than encode particular event outcomes.
+
+## V3.1 refinement from a subsequent local run
+
+An interrupted v3 run reached month 24 with three promotions and reviews C, B, B, B. This supported retaining its growth-oriented approach, but showed a Health dip, repeated risk warnings without using the published risk-mitigation action, and continued requests for clearer results despite Output investments. V3.1 makes these open priorities harder to lose between quarters, distinguishes production from communicating real completed results, and discourages redundant narrated deliberation. The guidance remains conditional on current-run warnings, workload and offered actions, not a calendar or unpublished thresholds. These refinements are not yet proven by a v3.1 run.

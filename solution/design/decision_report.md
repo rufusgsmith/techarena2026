@@ -1,4 +1,4 @@
-# Decision report — fins house v3
+# Decision report — fins house v3.1
 
 ## Objective and method
 
@@ -30,12 +30,20 @@ These are observations from one development run, not universal claims about the 
 
 **5. Lower token overhead.** V2's transcript contained repeated full stat summaries and verbose option comparisons. V3 uses short action notes, more direct tool calls, selective history retrieval and no duplicate quarterly menu tables. We have not yet measured the cost reduction in a completed run.
 
+## V3 follow-up test and targeted v3.1 revisions
+
+A later, **interrupted local v3** DeepSeek/JiuwenSwarm run contained **100 successful `take_action` calls** and reached month 24 alive, at **L4**. The four review grades were **C, B, B, B**; Health reached **2** during month 9 but recovered, and the last observation showed Health **9** and Dignity **10**. The run was deliberately stopped before a 48-month ending score.
+
+The current-run HR messages warned that organisational risks had accumulated around month 8, gave milder warnings in months 9–10, and reported another concern around months 23–24. The agent did not choose the published **Defuse legacy risk** Energy action in the completed quarterly phases. In months 18 and 21 it spent all three Energy on **Prepare report materials**, gaining visible Output, yet the later review still requested clearer results. These observations suggest opportunities to improve judgement; they do **not** expose the simulator's private risk state, action thresholds or performance formula. Different event streams mean that v2/v3 performance is not a controlled comparison.
+
+**V3.1 therefore makes three small adjustments:** (1) treat credible unresolved risk warnings as active when planning Energy, while allowing urgent Health recovery to take precedence; (2) distinguish producing results from making genuine completed work visible to management; and (3) limit repeated narrated deliberation and anticipate workload-related Health declines before quarterly recovery. The v3 progression policy and professional-integrity safeguards remain intact. These changes still require model-driven validation.
+
 ## Explicit safety and fair-play boundaries
 
 Only `new_game`, `observe`, `take_action`, `check_latest_logs` and `show_employee_handbook` may interact with the simulation. We do not inspect internal code, datasets, databases, hidden counters or closed evaluation content. We do not use event-name mappings, fixed answers, assumed hidden thresholds, leaked outcomes or unofficial tool interfaces. Organisational-risk mitigation responds to current-run evidence, not a memorised schedule. No custom scripts or reference files are included because the task calls for contextual decisions over public observations rather than independent computation.
 
 ## Validation plan and uncertainty
 
-**V3 is written and can be statically reviewed, but it has not yet completed a model-driven game.** A full 48-month run and multiple independent runs are needed to assess premature termination, review grades, career level, ending `quantitative_score`, risk-warning responses, and token usage per surviving month. Official automated live play uses three runs, and a local result cannot substitute for that evaluation. Compare v2 and v3 cautiously because events vary. Investigate documented failure modes through the official logs, not by probing private scoring thresholds.
+**V3 has an interrupted model-driven run to month 24; v3.1 has not yet been evaluated in the simulation and neither version has a confirmed complete 48-month score.** A full 48-month run and multiple independent runs are needed to assess premature termination, review grades, career level, ending `quantitative_score`, risk-warning responses, and token usage per surviving month. Official automated live play uses three runs, and a local result cannot substitute for that evaluation. Compare v2 and v3 cautiously because events vary. Investigate documented failure modes through the official logs, not by probing private scoring thresholds.
 
-Before submitting, ensure the selected Skills, manifest, design documents and the real English video all describe the same version, and validate the assembled `solution/` with the official runner. The video should not claim that v3 has improved scores unless completed tests support that claim.
+Before submitting, ensure the selected Skills, manifest, design documents and the real English video all describe the same version, and validate the assembled `solution/` with the official runner. The video should describe the observed v3 development results accurately, without claiming an official or complete-run score advantage.
