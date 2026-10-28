@@ -1,4 +1,4 @@
-# Career Survival Agent — fins house | V4 development
+# Career Survival Agent — fins house | V4.1 development
 
 Single JiuwenSwarm 0.2.4b3 agent using the organiser-designated model, the official game tools and three short Skills:
 
@@ -18,11 +18,12 @@ Observed development results:
 | V3 | Interrupted near month 24: L4, reviews C/B/B/B; notable health and HR warnings |
 | V3.1 | Completed 48/48: **51.95/100**, L4, reviews C/C/B/B/B/B/B/B, Health/Dignity 10/10, 61.35M tokens |
 | V3.2 | Eliminated month 8: **21.68/100**; official message described empty-wallet financial failure; 3.29M tokens |
+| **V4** | **Completed 48/48: 66.02/100**, L5, Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, 48.93M tokens |
 
 Runs differ in workplace events and conditions; no single comparison proves one version superior.
 
-V4 addresses the combination of financial exposure, cumulative workload, repetitive quarterly investments, organisational warnings and inconsistent career advancement. It retains short, phase-specific instructions and stronger suppression of extraneous model narration. It is **not simulation-tested yet**.
+V4 is our leading completed baseline. It chose a **key project in 15/16 quarters** and spent discretionary money with fragile reserves early on. V4.1 preserves its career/safety strengths but sharpens financial judgement, Network development and comparisons between quarterly main actions. **V4.1 is not yet simulation-tested**; improvements remain hypotheses.
 
 ## Testing and submission
 
-Test with the official runner, recording full 48-month outcomes and tokens. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.
+Test V4.1 with the official runner, recording full 48-month outcomes and tokens. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.

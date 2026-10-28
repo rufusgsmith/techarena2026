@@ -1,4 +1,4 @@
-# V4 development decision report — fins house
+# V4.1 development decision report — fins house
 
 ## Evidence reviewed
 
@@ -31,8 +31,16 @@ The V3.2 run started at L1 with Wealth 1. An early optional expense for team goo
 
 These improvements follow ordinary professional, financial and workload reasoning and observed game feedback. We did not inspect private event datasets, source code, hidden counters or evaluation logic; we did not set inferred numerical elimination triggers or prescribe outcomes for named events. Different runs have different scenarios, so observed differences do not establish causation.
 
+## Completed V4 evidence and V4.1 rationale
+
+V4 completed all **48 months** with **quantitative_score 66.02**, L5, Wealth 33.4, Skill 108, Network 37, final Health/Dignity 10/10 and 48,926,209 tokens. Reviews were C/B/B/B/B/B/A/A. Score contributions: Level 15/30, Wealth 8.35/20, Resilience 15/15, Skill 13.5/15, Risk 8/10 and Network 6.17/10.
+
+Quarterly actions included **15 key-project main actions in 16 quarters**, ten High-intensity work choices and eleven report-material choices. An early discretionary personal expense with Wealth 1 preceded Wealth falling to zero. These observations suggest opportunities to improve affordability judgement, Network development and choice among plausible career investments; they do not prove causality.
+
+V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. We have not yet measured these modifications in a new run.
+
 ## Test plan
 
-Run V4 on the official model/interface. First check survival, financial resilience, workload, review feedback and promotions through month 12 and then month 24. If stable, complete month 48 to obtain `quantitative_score` and total token usage. Compare against the completed V3.1 baseline, recording both successes and regressions. If time and credits permit, use multiple complete runs rather than selecting a version from a single favourable scenario. Do not claim V4 is better until it is tested.
+Test V4.1 through months 12 and 24, watching early Wealth, reviews, commitments and actual relationship growth, then obtain a full month-48 score if stable. Compare with preserved V4 baseline of **66.02/100, L5 and 48.93M tokens**. Prefer multiple full runs if time permits and avoid concluding improvement from differing event sequences alone.
 
 The final submission still requires a genuine English video describing the system and evidence; the placeholder in the development branch is not a valid presentation.

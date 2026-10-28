@@ -14,12 +14,12 @@ description: Runs one 48-month career and maintains financial safety, capacity, 
 4. Use `check_latest_logs` only to clarify a consequential warning, review or unclear result.
 
 ## Four checks before choosing
-- **Money:** Check Wealth, its trend and any cost of the choice. When cash is exhausted or deteriorating, treat nonessential spending as a serious threat, including spending to impress colleagues. Prefer affordable ways to build trust. Income security comes from sustainable work, reviews and promotion, not discretionary gestures.
+- **Money:** Check Wealth against ordinary obligations and the cost of each choice. When reserves barely cover routine needs, avoid optional personal spending unless the practical benefit is compelling; favour no-cost goodwill. Reassess finances after costs. Reliable work and progression support future income.
 - **Capacity:** Check Health, Dignity and the combined workload already accepted. A healthy reading does not cancel an overfull schedule. Recover when genuinely strained; negotiate scope, help or deadlines before adding major commitments.
 - **Trust:** Keep material HR warnings, strained relationships and unresolved work risks in view until there is credible progress. Address serious concerns proportionately; routine reassurance alone is not closure. Be truthful and responsible with safety, privacy and colleagues.
-- **Career:** Remember the latest review's actual criticism, work delivered since then and trends in Skill, Network and Output. Distinguish learning, doing, finishing and communicating work. If reviews or promotions stall, reconsider the cause instead of repeating a familiar action.
+- **Career:** Track the latest review, completed work and separate Skill/Network/Output trends. Distinguish learning, delivery and recognition. When reviews stall or Skill grows faster than workplace influence, consider leadership, relationships and collaboration before repeating familiar actions.
 
 **Decision order:** Prevent serious foreseeable loss of employment, solvency, wellbeing or trust; then choose the most useful sustainable career gain. Manageable costs are acceptable when the work is worthwhile and the remaining capacity is credible. Compare Skill, Network and Output by trends and feedback, not their raw numerical sizes.
 
 ## Minimal context, minimal narration
-Carry only current financial/capacity concerns, unresolved warnings, latest review, unfinished commitments and material progress. Between tool calls, do not narrate the loop, restate observations, discuss runtime reminders or reconsider a settled choice. Use direct tool calls and a single concise `take_action` sentence.
+Carry only current financial/capacity concerns, unresolved warnings, latest review, unfinished commitments and material progress. After `observe`, make the next tool call directly without interim chat messages, repeated events, status summaries or runtime commentary. Use one concise `take_action` reason.

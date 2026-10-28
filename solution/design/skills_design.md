@@ -1,4 +1,4 @@
-# V4 Skills design — fins house
+# V4.1 Skills design — fins house
 
 ## Objective and architecture
 
@@ -35,6 +35,14 @@ Quarterly decisions first identify the likely *bottleneck*: insufficient deliver
 
 ## Token discipline and limitations
 
-Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months. A short run cannot establish full-horizon token efficiency, and the precise role of accumulated conversation context has not been isolated.
+Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months. A short run cannot establish full-horizon token efficiency, and the precise role of accumulated conversation context has not been isolated.
 
-The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. This revision is a documented design hypothesis, not proof of a score increase.
+The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4 is a completed-run benchmark; V4.1 remains an untested design hypothesis.
+
+## Completed V4 evidence and V4.1 refinements
+
+V4 completed 48 months at **L5** and scored **66.02/100**, with Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, risk-control contribution 8/10 and **48,926,209 tokens**. Reviews were C/B/B/B/B/B/A/A. In this run it chose **Apply for a key project in 15/16 quarters** and High-intensity work in ten. Network earned 6.17/10 points while Skill earned 13.5/15. An early optional personal expense with Wealth 1 was followed by Wealth dropping to zero.
+
+V4.1 does **not** replace the successful overall strategy. It improves the affordability check for small discretionary costs; recognises that advanced roles also need relationships and collaboration; and explicitly compares another career action before habitually adding a project. Network maintenance costs 1 Energy under the public rules and may usefully complement delivery. No fixed action frequency, score trigger or event-specific answer is prescribed.
+
+The Skills also favour direct tool calls over repeated narrative commentary. V4.1 requires a new full run to judge survival, career progress, Network gains and token savings.
