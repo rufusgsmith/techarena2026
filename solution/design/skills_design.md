@@ -1,4 +1,4 @@
-# Skills design — fins house v3.1
+# Skills design — fins house v3.2
 
 ## Goal and constraints
 
@@ -39,3 +39,11 @@ The procedures use current observations, published mechanics, reviews, warning m
 ## V3.1 refinement from a subsequent local run
 
 An interrupted v3 run reached month 24 with three promotions and reviews C, B, B, B. This supported retaining its growth-oriented approach, but showed a Health dip, repeated risk warnings without using the published risk-mitigation action, and continued requests for clearer results despite Output investments. V3.1 makes these open priorities harder to lose between quarters, distinguishes production from communicating real completed results, and discourages redundant narrated deliberation. The guidance remains conditional on current-run warnings, workload and offered actions, not a calendar or unpublished thresholds. These refinements are not yet proven by a v3.1 run.
+
+## V3.2: outcome-led refinement
+
+The completed v3.1 run reached month 48 and scored 51.95/100. The agent survived, recovered Health/Dignity to 10/10 and grew Skill to 77, but finished L4 with two C and six B reviews. It repeatedly used High-intensity work and reporting/showcasing while experiencing prolonged periods of limited Output and promotion progress. Organisational warnings persisted despite occasional mitigation. Logged inference use totalled 61,349,680 tokens, dominated by input tokens.
+
+Rather than prescribe a more aggressive or conservative fixed sequence, v3.2 asks the agent to diagnose the current professional bottleneck: unfinished delivery, lack of skill, resource constraints, insufficient opportunity or poor recognition. It distinguishes new achievements from repeated reporting, makes high-intensity work a deliberate rather than routine choice, and preserves both current workload and unresolved warnings when considering new commitments. One-line action notes and no repeated conversational summaries aim to reduce unnecessary context; this alone may not materially reduce long-run input costs.
+
+We condensed the core, event and quarterly Skills to keep the instructions actionable and avoid repeating generic cautions. This revision has **not** been model-tested, and the single-run data do not establish causal effects or relative version quality.

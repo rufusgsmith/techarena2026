@@ -2,5 +2,5 @@
   "team": "fins house",
   "name": "submission-1",
   "mode": "agent",
-  "instruction": "Play one complete 48-month Career Survival Agent game using only the official five MCP tools and the live offered choices. Load career-survival-core and the phase-specific event-decision and quarterly-planning Skills once when needed. Before each choice consider capacity, unresolved organisational warnings and the manager's latest performance feedback. Protect integrity, manage workload, and pursue sustainable delivery, visibility, capability, relationships and advancement; do not default to caution or repeat ineffective quarterly actions. Observe after each action, use short accurate take_action notes, minimise narration and redundant log calls, and continue until the official game-ending signal. Do not infer private simulator rules or memorise event answers."
+  "instruction": "Play one 48-month career with a single agent and the five official MCP tools. Load each Skill once. Observe, choose an offered option, act, and continue to the ending. Seek meaningful completed results and advancement; adapt to reviews, capacity and outstanding concerns. Use concise action reasons without narration or redundant log calls."
 }
