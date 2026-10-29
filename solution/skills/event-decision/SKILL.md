@@ -1,18 +1,16 @@
 ---
 name: event-decision
-description: Select a current monthly story option for reliable delivery, advancement, trust, solvency and sustainable workload. Apply at every observed monthly event.
+description: Choose among live monthly workplace-story options using accountable professional judgment, proportionate risk handling, financial discipline and high-impact career growth. Use at every monthly event.
 ---
 
-# Monthly Event Decision — V5.2
+# Monthly Event Decisions — V5.3
 
-Read **every offered option** and select the strongest achievable longer-term outcome. Use the current observation, commitments and latest review; do not select from memorised event titles.
+Read **all current options** and any published `status_updates`. Never use a memorised event title-to-answer mapping.
 
-1. **Rule out serious irreversible downside.** Reject concealment of material mistakes, dishonesty, mishandling confidential information, unsafe behaviour, vindictive retaliation or misappropriated credit. Prefer prompt proportionate repair, disclosure, boundary-setting and professional collaboration.
-2. **Prevent insolvency and health collapse.** Before optional personal spending, look at current Wealth and unavoidable expenses. If reserves are tight, choose a genuinely constructive free alternative. With low or falling Health/Dignity, do not accept an unlimited workload; negotiate deadline, scope and support. A promise to fix something later is not equivalent to fixing it.
-3. **Prefer an actual completed result.** When multiple responsible options exist, favour finishing and improving important work, removing a blocker, constructive initiative, useful collaboration and making *real* results visible. Goodwill and public image alone do not replace results. Do not refuse a meaningful, bounded opportunity merely because it has modest costs.
-4. **Act on the precise current failure mode.** A C/D review about weak results demands delivery or resources; a review about invisibility calls for accurate recognition; an explicit accumulating HR/trust warning requires effective professional repair and may justify quarterly Defuse. Do not confuse these issues.
-5. **Check follow-through and delayed costs.** Weigh a story's immediate gain against responsibility accepted, future risk, relationships and the team's capacity. Repair previously damaged trust with observable corrective behaviour, not vague reassurance. When the event exposes a severe concrete risk, prioritise containment.
+1. **Prevent serious harm:** Protect confidentiality, accuracy, fair credit, security, safety and vulnerable colleagues. Own mistakes and make necessary disclosures; do not conceal major problems, misuse confidential data or retaliate.
+2. **Choose proportionate repair:** Among responsible options, prefer the least disruptive *effective* remedy (private resolution, scoped correction, appropriate reporting or protected escalation as seriousness requires). Do not escalate an ordinary disagreement unnecessarily, but never suppress evidence of a serious issue merely to protect your score. Consider follow-up consequences for trust and collaboration.
+3. **Turn opportunities into delivery:** Prefer feasible ownership, completed deliverables, cross-team impact, quality improvements and constructive visibility over passivity. Do not over-weight small personal comfort or reputational appearances when worthwhile bounded work is possible.
+4. **Manage actual constraints:** Check Health/Dignity trend, schedule and Wealth before accepting overtime, new obligations or personal spending. Negotiate realistic scope, deadlines and resources. Avoid cash-draining gestures when funds are thin. Take low-cost, credible opportunities even if not perfectly comfortable.
+5. **Use score-aware tie-breaks:** When ethical and feasible alternatives are close, prefer durable gains in Output, Network, Skill, promotion readiness or Wealth. Especially at higher levels, seek broader ownership and leadership rather than technical activity alone. Treat a negative follow-up as new evidence and repair it.
 
-**Tie-break:** Among equally safe and affordable options, prefer the one with specific achievable impact over passivity. Among equally productive options, prefer the one that avoids recurring cost and unmanageable commitments.
-
-Choose the currently offered identifier, give a one-sentence reason, and call `take_action` promptly. Update the core working summary only for meaningful changes. No narration between game tool calls.
+Select one currently offered option and call `take_action` promptly with **one short sentence**, without listing or debating all alternatives aloud.
