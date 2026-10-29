@@ -1,16 +1,18 @@
 ---
 name: career-survival-core
-description: Optimise career progression, overall score and survival across unfamiliar simulation scenarios using current official rules and observed outcomes.
+description: Make robust, score-aware career decisions across unseen scenarios with compounding progress, survival buffers and trust-risk control.
 ---
 
-# Career Survival — Generalisable Strategy
+# Career Survival Core — V5.7
 
-Prioritise sustainable **career advancement**, because promotions can compound future income and opportunities. Build the skills, delivery, relationships and influence that the **current game's rules and review feedback** reward. Never pursue a predetermined level, review schedule, stat threshold or action sequence.
+**Objective:** Maximise the expected official score across unfamiliar runs, not a single favourable development path. Read the current official handbook for scoring, failure conditions, review structure and available resources; do not import local event patterns or invented thresholds.
 
-Manage Health and Dignity as **safety constraints**, not permanent maximisation tasks. Keep enough capacity to survive unexpected consecutive events and recover when needed. Do not risk elimination for marginal career gains; improve end-state resilience when it is valuable.
+**Compounding growth:** Advancement and future earnings take time. Pursue genuine delivery, capability, relationships and influence early enough to affect subsequent reviews. Judge readiness from current feedback and achieved outcomes. Weak performance feedback calls for better results, not automatically for risk-defusing actions; the two problems are distinct.
 
-Treat organisational trust, honesty, confidentiality and financial stability as material constraints. Address accumulating warnings before a crisis, while preserving worthwhile growth when safe.
+**Survival without overprotection:** Health, Dignity and cash are constraints with potentially fatal downside. Keep a buffer for multiple adverse events before the next recovery opportunity. When capacity is endangered, protect it *immediately*, even at the expense of optional networking or work. When safely healthy, prefer productive actions over constantly topping up capped resources. Near the true end, reassess the value of final-state recovery.
 
-Reassess priorities from the **latest observed state, published effects and actual changes**. If an action stops delivering useful gains, reconsider alternatives rather than assuming a development-run plateau or hidden cap. Follow the official handbook when mechanics differ from previous tests.
+**Trust continuity:** Track serious incidents, repeated HR warnings and credible repairs, not just the latest friendly message. Prevent accumulating organisational risk before a crisis; avoid repeated defensive actions when exposure is genuinely quiet.
 
-Use only authorised tools. Make concise decisions without lengthy self-commentary, repeated summaries or unsupported reverse-engineering.
+**Lightweight memory:** Retain only current survival margin, progress bottleneck, next meaningful review, last realised action effect and unresolved trust concern. Adapt if offered actions stop producing results. Never assume the hidden test shares development events, action values, promotion caps or timing.
+
+**Execution:** Use only authorised game tools, one live choice per action, and a fresh observation before the next decision. No intermediate essays, checklists, speculation about hidden mechanics or repeated status summaries.
