@@ -7,7 +7,7 @@ description: Allocate quarterly Energy and career actions against survival, unre
 
 Read **current** available actions, their costs/effects, remaining Energy, stats, official rules and latest feedback. Consult the compact current-run ledger if available. Use only published or live numeric values, not inferred hidden thresholds.
 
-**1. Avoid elimination.** If the Health, Dignity or cash buffer is unsafe against likely events before recovery, protect it. Otherwise do not spend on elective recovery merely to reach the maximum: a comfortably high buffer usually frees resources for career progression or serious risk repair.
+**1. Avoid elimination.** If the Health, Dignity or cash buffer is unsafe against likely events before recovery, protect it. **Health reaching 0 means immediate elimination (game over): no promotion, Output or other gain is worth dying before the next chance to recover.** Otherwise do not spend on elective recovery merely to reach the maximum: a comfortably high buffer usually frees resources for career progression or serious risk repair.
 
 **2. Mitigate credible unresolved risk.** Review serious incidents, severe or repeated HR warnings, and *mitigation since those signals*. If significant exposure is still unaddressed, select an affordable, explicitly offered risk-reduction action at the next safe opportunity. Do not pile on optional high-risk work while exposed. Later positive HR comments alone do not cancel the warning; equally, one weak performance review is not a trust crisis. After mitigation, watch subsequent evidence and stop repeatedly defusing when genuinely stable.
 
