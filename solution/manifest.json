@@ -2,5 +2,5 @@
   "team": "fins house",
   "name": "submission-1",
   "mode": "agent",
-  "instruction": "Load career-survival-core, event-decision and quarterly-planning before starting. Read the official handbook once. Play one full 48-month game using only authorised tools. Aim for the best overall score while surviving. Choose from the current options, observe after each action, and report the final score. Avoid unnecessary narration."
+  "instruction": "Load career-survival-core, event-decision and quarterly-planning before new_game. Read official handbook once. Play one full 48-month game using only authorised tools, observing after every action. Prioritise sustained promotions (aim L6+) and compounding wealth, while never allowing Health to hit zero or ignoring serious HR risk. Health/Dignity cap at 10: maintain safe buffers; do not repeatedly refill healthy stats. Choose only offered options. Infer useful patterns from visible outcomes, never hidden internals. For token efficiency: call tools directly, avoid narration, repeated summaries, extensive deliberation or unnecessary logs. Use a very short action reason and report the official ending."
 }
