@@ -1,42 +1,54 @@
-# V5.1 Skills design — fins house
+# Skills Design — fins house | V5.7 Generalisation Candidate
 
-## Objective and constraints
-A single JiuwenSwarm 0.2.4b3 agent navigates 48 months using only `new_game`, `observe`, `take_action`, `check_latest_logs`, and `show_employee_handbook`. The central design objective is to **avoid catastrophic employment or trust failure** while continuing sustainable performance and promotions. A completed run matters more than spectacular short-lived progress; however, repeated weak performance and financial decline can also cause early termination.
+## Purpose
 
-Published information includes visible stats, 3 Energy per quarter, available actions and their general effects, six-month reviews, possible failure directions and the fact that promotion depends on sustained capability, contribution and relationships. The exact internal risk and promotion thresholds remain unpublished. This design never claims to know them.
+We built a single JiuwenSwarm agent for the official career-survival challenge. It uses three complementary, small text Skills and the official game MCP interface. The objective is a **strong, reliable evaluation across unseen scenarios**, not the highest score from a single development run. Our submission prioritises durable career progress, survival, financial stability and organisational trust, adapting to live official feedback.
 
-## Three Skills, one coherent decision loop
-1. **Career Survival Core:** starts and operates the game; remembers unresolved material trust concerns, financial/capacity constraints, tangible delivery and the latest manager objective. It distinguishes a risk-related note from the official hidden-risk state: the agent maintains only a compact, qualitative *concern record* using information actually observed.
-2. **Event Decision:** compares all currently offered story options, filters avoidable harm, considers affordability and commitments, and seeks constructive, deliverable career opportunities. Importantly, event choices can create or address concerns that remain relevant in later quarters.
-3. **Quarterly Planning:** executes the same crisis-evaluation procedure **before the first Energy expenditure** and revisits it when observations materially change. It compares active serious exposure, developing exposure and credible quiet conditions; reserves 2 Energy for Defuse when strongly warranted; then spends remaining Energy and picks a separate main action addressing the career bottleneck.
+The competition's hidden evaluation may use different events and scenarios from the local development set. Accordingly, the runtime policy contains **no predetermined event answers, promotion levels, numeric stat cutoffs, assumed review dates, unseen risk formulas or development-path-dependent plans**. The live handbook and currently offered actions take priority.
 
-The manifest explicitly requests startup loading of all three Skills and the quarterly risk check. This mitigates an observed earlier failure where a quarterly Skill did not load correctly. Each Skill supplies complementary criteria, not competing schedules. The current offered `status_updates` are consulted for transparent marginal effects, not treated as access to the hidden risk total.
+## Architecture and responsibilities
 
-## Compact in-context decision log
+The manifest instructs the agent to load these Skills before starting, consult the handbook and use only authorised game tools.
 
-The Core Skill maintains four compact internal fields: **RISK** (latest significant observed concern, month, whether still open, mitigation attempts and credible closure), **SAFETY** (cash, Health/Dignity direction, existing commitments), **RESULT** (finished impact versus promised work), and **REVIEW** (specific manager objective). It updates only after material events, mitigation, major setbacks or reviews, and rechecks the log at each quarter before choosing Energy. Monthly Event Decision updates relevant fields; Quarterly Planning consults and refreshes them. This is a reasoning aid within ordinary context, **not guaranteed durable memory**, an external data file or a tool invocation. If old detail is no longer present, it uses currently available official information rather than fabricating it. The assistant does not emit the log as interim narration.
+| Skill | Role | What it does *not* do |
+| --- | --- | --- |
+| `career-survival-core` | Maintains a tiny picture of career progression, survival margin, review feedback and unresolved trust concerns. | Does not prescribe development-run thresholds, levels or fixed outcomes. |
+| `event-decision` | Evaluates unfamiliar story choices, preventing severe harm while favouring bounded, constructive growth. | Does not memorise event titles, story branches or private outcomes. |
+| `quarterly-planning` | Allocates current resources using observed marginal returns, credible organisational risk and upcoming advancement opportunities. | Does not assume a fixed action menu, spend order, or review calendar. |
 
-## Qualitative risk evaluator
-- **Evidence:** current official observations, HR messages, setbacks, incident consequences, existing obligations, visible Health/Dignity, real corrective follow-through, and the previous review. No external data or simulator internals.
-- **SERIOUS / UNRESOLVED:** major setbacks, serious recurring HR warnings or harmful continuing exposure. Strongly default to the offered 2-Energy Defuse **first**; avoid optional high-intensity work. When exposure is acute, consider the separate Lay low main action if the current official choice explicitly shows additional HiddenRisk reduction. Dual containment trades away a productive main action and must not become permanent.
-- **DEVELOPING / WARNING:** emerging concern, repeated mild HR cautions or unresolved obligations. Prefer **early** Defuse where meaningful, not merely after severe fallout; normally pair it with a productive main career action.
-- **STABLE / CREDIBLY REPAIRED:** no material active concern and convincing follow-through; invest in sustainable learning, networking, recovery or reporting, without automatic Defuse.
+The phase separation avoids scattering a lengthy decision tree across every turn. Each Skill adds a distinct responsibility instead of duplicating all the rules.
 
-This is a repeatable decision rubric, **not** a numerical hidden-risk estimator. The static public rules show coarse action summaries; team-owned official `observe` outputs also exposed `HiddenRisk -1` on Defuse and on the Lay low main action, and `HiddenRisk +1` on High-intensity work. These are permitted **observed marginal choice effects** and may differ in future scenarios; they do not reveal total hidden risk or termination conditions. HR reassurance, high Health or an isolated Defuse selection do not automatically erase existing concerns; nor should the agent maintain a fictitious crisis after persuasive resolution. It must reassess evidence rather than force fixed quotas.
+## Decision policy
 
-**Decision trade-off:** Prevention has high expected strategic value because a second trust crisis ended several observed runs. This does not establish the probability of avoiding failure with Defuse or any hidden threshold. The evaluator must not interpret risk so broadly that it continuously neglects career progress. In our officially observed quarterly choices, applying for a key project gives `Output +2, Skill +1, Network +1` without Energy expenditure; paired with risk-reducing Defuse Energy it can improve safety and progress at once. Only in an acute crisis should the agent seriously consider exchanging that main-action opportunity for further risk reduction through Lay low.
+1. **Read current authoritative state.** The official handbook defines game rules. The current observation defines offered choices, available resources, recent feedback and constraints; game data wins over any local-development assumption.
+2. **Avoid elimination and irreversible harm.** A temporary sacrifice in output or networking is appropriate when current Health, Dignity, finances or professional integrity are endangered. Capacity should include resilience to consecutive events before the next possible recovery.
+3. **Pursue compounding advancement.** Promotions affect future earnings and opportunities; readiness must be built early enough for the next meaningful review. Prioritise actual delivery, capabilities and relationships rather than performative visibility or endless resource maintenance.
+4. **Control accumulated organisational risk.** HR warnings, unresolved incidents and follow-through matter even when hidden risk totals are not shown. Prevention is valuable, but weak performance alone does not justify spending every quarter on trust repair.
+5. **Use the actual action menu efficiently.** Compare realised marginal progress, opportunity cost and remaining resources. If the game offers both planning Energy and a distinct career action, combine justified protection with productive main actions where safe. Avoid repeating capped or demonstrably ineffective visible-stat actions.
+6. **Respect the end of the horizon.** Once promotion opportunities are exhausted, the marginal value of directly scored final status, resilience and risk mitigation can exceed short-term Output.
 
-## Why no runtime script
-The submission format allows optional `script/` resources, but the published simulation interface restricts game interaction to five official MCP tools and does not establish that Skills may execute arbitrary Python during evaluation. A script that cannot reliably execute cannot enforce decisions. This V5 candidate therefore implements crisis evaluation directly as an actionable Skill procedure with no executable files or unverified dependencies. Team-owned log analysis scripts may be used **offline** for development and must never access engine internals or manipulate run artifacts.
+These are **adaptable priorities**, not a fixed ranking of action names. The agent chooses from the live game options and responds to changed circumstances.
 
-## V5 partial-run postmortem and V5.1 modification
-The team's current-run transcript ZIP reached an observation in month 15. The model chose a key project at the first four quarterly main-action phases, but remained L1; months 6 and 12 yielded C reviews. It also spent 6 of its 12 quarterly Energy points on three Defuse actions. Month 9's explicitly accumulating HR risk was a strong reason for mitigation, whereas an early isolated relationship strain and later poor-performance feedback should not automatically be treated as proof of accumulated hidden organisational risk.
+## Compact state and risk assessment
 
-A separate observation deserves attention: after early gains, Skill/Network/Output in the recorded visible status remained at or below 9/3/3 through the supplied run despite later options with advertised positive effects. Every submitted `take_action` succeeded, so the record does not establish a tool-call rejection. The reason for the non-increases is **not established** from permitted evidence; no unpublished stat cap or internal simulator behaviour is inferred. V5.1 therefore requires the agent to distinguish *advertised action effects* from *realised observed progress* and to change a repeatedly ineffective quarterly main action rather than simply claiming more projects guarantee advancement. It also distinguishes performance/capability failure from organisational/trust crisis when deciding whether Defuse is appropriate.
+The agent keeps only five lightweight concepts in ordinary context: (a) immediate safety/cash buffer, (b) active advancement bottleneck, (c) manager/review objective, (d) whether recent investment realised a gain, and (e) unresolved organisational concern and any credible repair. It does not create external files, maintain a fabricated numerical risk estimator, or print this record each turn.
 
-The partial transcript contains roughly 21,000 words over 15 months, with repeated narration and reconsideration. V5.1 reiterates direct tool calls and minimal text, without claiming it can eliminate model-generated deliberation. This is a targeted change in decision priorities and follow-through, not a memorised response to observed event titles.
+A serious or recurring HR warning is evidence for considering the game's risk-reduction options; it does not establish the hidden total or guarantee imminent elimination. Successful mitigation may reduce exposure, but a single reassuring comment is not evidence that earlier harm disappeared. Conversely, the agent should return to productive work once conditions are credibly stable.
 
-## Reliability and token design
-The agent loads all Skills once, observes after actions, checks cost against remaining Energy, makes no unsupported tool calls and uses one brief reason per action. It avoids repeatedly printing menus, explaining every choice and expanding a full run transcript during play. This targets unnecessary output but cannot guarantee lower input-context consumption. It completes the run unless the official simulation ends, rather than stopping at an arbitrary month.
+## Tool and token discipline
 
-All specific event and outcome observations are confined to development reports, not hard-coded as runtime answer tables. No team-mode agents, hidden-state access, external services, fixed event replies or unverified thresholds are introduced.
+Game interaction is limited to `new_game`, `observe`, `take_action`, `check_latest_logs` and `show_employee_handbook`. The agent loads each Skill and the handbook once where supported, performs one currently valid choice, and observes the resulting state before the next decision. It uses `check_latest_logs` only for a consequential uncertainty. It avoids speculative inspection of simulator files, code, hidden state or private evaluation content.
+
+The agent is instructed to avoid interim narration, repeated explanations, verbose tool reasons, unused task-list tools and duplicate context summaries. This is intended to limit output and repeated context growth; **it cannot guarantee a specific token count**. The compact Skills are descriptive instructions, not executable scripts with unverified runtime dependencies.
+
+## Generalisation and testing
+
+Local tests are **development evidence**, not estimates of an official hidden score. Our prior runs demonstrated three distinct failure modes: premature Health exhaustion, cumulative organisational/trust collapse, and safe but slow advancement. A very short, minimally instructed candidate also showed the first failure can occur even when each event choice appears superficially reasonable. A more aggressive candidate achieved excellent visible stats but poor end-of-run risk control.
+
+These observations justify the policy's *generic safeguards*, but not importing exact story answers, level-specific caps, fixed Defuse schedules or threshold guesses into runtime.
+
+We evaluate candidate changes using completed-run scores, completion rate, promotion timing, hidden-risk contribution, career and resilience stats, and total tokens. When possible, independent repeated runs should be preferred to a single high score. Details and limits of the available development evidence are recorded in `decision_report.md`.
+
+## Submission integrity
+
+The Skills and manifest are ordinary text files. The accompanying design report describes only official observations and legitimate local testing. No engine source, hidden evaluation scenarios, reverse-engineered game internals, private event mappings, or unauthorised services are used. The team's presentation and packaging must be checked separately before official submission.
