@@ -9,7 +9,7 @@ The quarter offers **up to 3 Energy** and **one separate, no-Energy main action*
 
 ## 1. Inspect live evidence and option effects
 
-Read current HR feedback, earlier unresolved warnings, major incidents, finances, Health, Dignity, recent commitments and review feedback. **Never infer organisational safety from healthy visible stats alone.**
+**Consult and refresh Core's internal four-field decision log first:** RISK (latest cue, month, open/mitigating/resolved, mitigation), SAFETY, RESULT, REVIEW. Reconcile it with current HR feedback, unresolved warnings, serious incidents, finances, Health, Dignity, current commitments and review feedback. If past details are no longer in context, do not invent them; use available official observations and only check logs selectively when consequential. **Never infer organisational safety from healthy visible stats alone.**
 
 Inspect currently offered `choices`, their `energy_cost` and `status_updates` when present. In previous team-owned official game outputs, High-intensity work exposed `HiddenRisk +1`, Defuse legacy risk exposed `HiddenRisk -1`, and the separate **Lay low and reduce risk** main action exposed `HiddenRisk -1` together with `Health +1`. These are *marginal effects disclosed by official choices*, not the total hidden-risk value, a guaranteed outcome or permanent rules: **use the current tool output if it differs**. The public rules summarise some effects less fully. Never inspect simulator internals.
 
@@ -52,6 +52,6 @@ After each six-month review, identify its *specific* obstacle to the next promot
 
 ## 5. Final decision audit
 
-Before `take_action`: **(a)** Was the current risk warning or past major setback honestly considered? **(b)** Does the currently offered option show a risk trade-off? **(c)** Is Defuse warranted and its two Energy reserved? **(d)** Is the separate main action productive unless severe risk requires otherwise? **(e)** Are finances, Health, Dignity and promised delivery sustainable?
+Before `take_action`: **First refresh the internal four-field decision log when this quarter adds consequential new evidence; never print it as extra narration.** **(a)** Was the current risk warning or past major setback honestly considered? **(b)** Does the currently offered option show a risk trade-off? **(c)** Is Defuse warranted and its two Energy reserved? **(d)** Is the separate main action productive unless severe risk requires otherwise? **(e)** Are finances, Health, Dignity and promised delivery sustainable?
 
 Choose only offered, affordable options. One short reason per action; no interim narration. Continue to the official ending.

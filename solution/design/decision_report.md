@@ -44,6 +44,10 @@ This pre-test revision is a reasoned hypothesis, not evidence that V5 is optimal
 
 V5 introduces **no executable scripts**: arbitrary skill-script execution is not confirmed in the permitted evaluation interfaces. Its small qualitative evaluator is directly embedded in the quarterly Skill, avoiding a fragile external dependency.
 
+## Final pre-test V5 update: compact mental continuity
+
+Added an explicit four-field **internal decision log** shared conceptually by the three Skills: RISK (latest observed concern and mitigation status), SAFETY (cash/Health/Dignity and commitments), RESULT (unfinished versus completed work), and REVIEW (specific managerial improvement). It is refreshed after material events, at reviews and before each quarter. An attempt to Defuse risk is not treated as verified closure. This is an in-context instruction, not a persistent data file or a guarantee that the model retains old context indefinitely; missing information is not invented. It requires no additional tool or token-heavy narration. It preserves the existing principle of combining warranted risk mitigation with a productive main career action.
+
 ## Validation plan — do not claim success before trials
 First ensure three Skills load, manifest is valid and every Energy expenditure is affordable. Perform at least three independent complete runs if feasible; log official completion, crisis/termination reasons, reviews, first promotion months, final level, Wealth, Health/Dignity, Skill, Network, Output, quantitative score, risk-control points and token usage. Audit risk warnings and whether the agent acted at the **next available opportunity**, while comparing against the original and rerun V4.1 and V4.5. For any poor result, inspect only the team's official game outputs to identify an avoidable general decision weakness, not a named-event answer or hidden numerical threshold. Do not automatically abandon an otherwise valid run at a weak review; incomplete runs conceal late failure modes and waste comparative evidence.
 

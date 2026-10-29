@@ -12,6 +12,10 @@ Published information includes visible stats, 3 Energy per quarter, available ac
 
 The manifest explicitly requests startup loading of all three Skills and the quarterly risk check. This mitigates an observed earlier failure where a quarterly Skill did not load correctly. Each Skill supplies complementary criteria, not competing schedules. The current offered `status_updates` are consulted for transparent marginal effects, not treated as access to the hidden risk total.
 
+## Compact in-context decision log
+
+The Core Skill maintains four compact internal fields: **RISK** (latest significant observed concern, month, whether still open, mitigation attempts and credible closure), **SAFETY** (cash, Health/Dignity direction, existing commitments), **RESULT** (finished impact versus promised work), and **REVIEW** (specific manager objective). It updates only after material events, mitigation, major setbacks or reviews, and rechecks the log at each quarter before choosing Energy. Monthly Event Decision updates relevant fields; Quarterly Planning consults and refreshes them. This is a reasoning aid within ordinary context, **not guaranteed durable memory**, an external data file or a tool invocation. If old detail is no longer present, it uses currently available official information rather than fabricating it. The assistant does not emit the log as interim narration.
+
 ## Qualitative risk evaluator
 - **Evidence:** current official observations, HR messages, setbacks, incident consequences, existing obligations, visible Health/Dignity, real corrective follow-through, and the previous review. No external data or simulator internals.
 - **SERIOUS / UNRESOLVED:** major setbacks, serious recurring HR warnings or harmful continuing exposure. Strongly default to the offered 2-Energy Defuse **first**; avoid optional high-intensity work. When exposure is acute, consider the separate Lay low main action if the current official choice explicitly shows additional HiddenRisk reduction. Dual containment trades away a productive main action and must not become permanent.

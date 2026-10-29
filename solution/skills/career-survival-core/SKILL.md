@@ -12,8 +12,17 @@ description: Run a 48-month single-agent career through official tools while tra
 2. `observe` the offered state and choices. Use Event Decision for each story, Quarterly Planning for each quarterly Energy choice and its separate main action. Choose only offered actions using `take_action`, then `observe` again until the official ending.
 3. Use `check_latest_logs` selectively to resolve consequential ambiguity in an observed warning, result or outcome. Never inspect simulator packages, files, hidden state or unapproved interfaces.
 
-## Mandatory continuity record (keep concise, update after observations)
-Carry these **four questions** across every event and quarter, including across promotion and apparently positive HR messages:
+## Mandatory in-context decision log
+Maintain a **tiny internal working summary within the agent's current context**, not a file, database, extra tool call or repeated message. Reconstruct it from official observations if earlier context is missing. Use four compact fields; record only material facts and outstanding work:
+
+- `RISK: issue + month of latest credible cue | open / mitigating / credibly resolved | latest mitigation + month`
+- `SAFETY: cash pressure; Health/Dignity trend; any unsustainable promise`
+- `RESULT: unfinished commitment vs demonstrably completed impact`
+- `REVIEW: latest manager's specific improvement objective`
+
+**Update immediately** after a meaningful new warning, major setback, mitigation action, credible resolution, costly commitment or formal review. Also **refresh and consult** this log at the start of *every* quarter and before an unusually consequential monthly story. Record a Defuse as **attempted mitigation**, not automatic resolution. When new evidence contradicts the log, update it; if uncertain, favour fresh `observe` feedback and selectively consult `check_latest_logs`. Do not manufacture missing history or claim that an internal note will survive context truncation.
+
+These **four questions** guide the log across events and quarters, including promotion and apparently positive HR messages:
 - **Trust exposure:** Is there an unresolved material warning, damaging choice, overloaded obligation, strained relationship, major setback or continuing organisational concern? What is the latest *credible* evidence of follow-through? Distinguish active serious concern, emerging concern and genuinely quiet conditions. This is a qualitative attention aid, **not** an inferred hidden-risk score.
 - **Viability:** Is Wealth adequate for ordinary commitments? Are Health and Dignity improving or eroding? Are commitments manageable?
 - **Delivery:** What meaningful result has been completed versus merely accepted, learned or presented?
@@ -30,4 +39,4 @@ Carry these **four questions** across every event and quarter, including across 
 Use feedback and trends to compare Output, Skill and Network; their numerical magnitudes are not directly interchangeable. A C/D review or stagnant delivery demands a substantive adjustment, not only defensive action.
 
 ## Tool and token discipline
-Between game calls do not narrate, reprint menus, re-summarise past events or restate a long plan. Use a one-sentence `take_action` reason grounded in the current choice. Retain only material unresolved issues and the latest concrete career objective. Continue until an actual official ending; do not stop early because progress is disappointing.
+Keep the four-field decision log **internal and minimal**; do not print or serialize it, write local files, or emit extra messages solely to maintain memory. Between game calls do not narrate, reprint menus, re-summarise past events or restate a long plan. Use a one-sentence `take_action` reason grounded in the current choice. Continue until an actual official ending; do not stop early because progress is disappointing.
