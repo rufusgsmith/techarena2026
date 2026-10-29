@@ -24,6 +24,10 @@ The supporting Python script is at skills/career-survival-core/script/run_memory
 
 The organisers clarified in Discord that Skill scripts can keep a data file between calls within one run. However the published game interface documents five MCP game tools and does not prove that the pinned agent has an authorised shell/Python executor. Script use is explicitly optional: use it only if such an executor and writable run workspace are actually provided. Otherwise maintain a minimal in-context ledger without extra tool calls. Never invent a command tool or depend on file memory for correct decisions.
 
+## V6.2 conservative health-runway adjustment
+
+A completed V6 local run survived 48 months, reached L5 and scored 70.50. A separate V6.1 local run was eliminated at Month 15 when Health fell to zero between quarterly recovery opportunities; different event sequences mean the failure cannot be causally attributed to V6.1's edits. V6.2 branches directly from V6, not V6.1, and changes just the quarterly-planning survival-margin instruction: compare the current buffer with plausible cumulative attrition before the next opportunity to recover. All career investment, HR continuity, event choices, tooling and run-memory instructions are unchanged. This is qualitative risk assessment from live information, not a fixed health cutoff or hidden-rule assumption. V6.2 is untested.
+
 ## Decision sequence
 
 1. Observe the current authorised game state and action menu.
