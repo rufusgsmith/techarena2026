@@ -19,12 +19,12 @@ Carry these **four questions** across every event and quarter, including across 
 - **Delivery:** What meaningful result has been completed versus merely accepted, learned or presented?
 - **Review objective:** What did the latest manager review say to improve, and what action would create evidence of improvement?
 
-**Risk memory rule:** Neither healthy visible stats, a friendly HR remark, one good event response, nor one Defuse action proves earlier organisational exposure has disappeared. Persist serious concerns until there is concrete mitigation and subsequent credible evidence of stability; reassess rather than automatically declaring permanent danger. Do not wait for a severe warning when milder signals indicate developing exposure.
+**Risk memory rule:** Neither healthy visible stats, a friendly HR remark, one good event response, nor one Defuse action proves earlier organisational exposure has disappeared. Persist serious concerns until concrete mitigation and subsequent credible stability; likewise, do not indefinitely assume crisis after sustained reassuring evidence. Do not wait for a severe warning when earlier material feedback indicates developing exposure. At each quarter, inspect offered `choices` and their `status_updates` if present: these are authorised, current-run marginal effects, including any explicitly shown `HiddenRisk` changes, **not** a revelation of total hidden risk.
 
 ## Decision precedence
 1. Avoid foreseeable termination or serious professional harm (concealment, confidentiality, unsafe conduct, unresolved trust warnings), insolvency and harmful overwork.
 2. Address the main active risk proportionately; quarterly planning must evaluate risk **before** spending Energy.
-3. Keep producing sustainable results, building ability and relationships, repairing weak reviews, and improving long-term pay and promotion prospects.
+3. Pair risk mitigation with meaningful career progress whenever possible: the quarterly main career action is separate from Energy spending. If credible capacity permits, favour an actual high-impact project over repeatedly reporting existing results; use other main actions when they better address specific feedback or a serious continuing crisis. Keep building ability and relationships, repairing weak reviews, and improving long-term pay and promotion prospects.
 4. Select for the current options and their consequences, never by memorised event names, fixed action counts, calendar schedules or unpublished thresholds.
 
 Use feedback and trends to compare Output, Skill and Network; their numerical magnitudes are not directly interchangeable. A C/D review or stagnant delivery demands a substantive adjustment, not only defensive action.

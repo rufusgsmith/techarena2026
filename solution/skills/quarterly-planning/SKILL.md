@@ -1,48 +1,57 @@
 ---
 name: quarterly-planning
-description: Evaluate organisational crisis exposure before EVERY quarterly Energy action, allocate up to 3 Energy and select a separate main career action without sacrificing solvency, health or sustainable career progress. Load at game start and apply each quarter.
+description: Before every quarterly Energy action, assess current and unresolved crisis risk using official observations and choice effects; plan up to 3 Energy plus a separate main career action to maintain survival, promotions and wealth. Load at game start and apply every quarter.
 ---
 
-# Quarterly Planning — V5
+# Quarterly Planning — V5 refined
 
-Quarterly decisions have **up to 3 Energy** and **one separate main action**. Unused Energy expires. Before spending the first point, and again after an observation changes circumstances, perform this compact **crisis evaluation**. No script or hidden state is needed.
+The quarter offers **up to 3 Energy** and **one separate, no-Energy main action**. Use the current observed options, not a memorised event response. **Do this assessment BEFORE spending the first Energy point and reconsider after material updates.** A fatal crisis is much more damaging than a small short-term Output gain, but weak reviews, underdevelopment and insolvency also threaten completion.
 
-## Step 1 — mandatory crisis evaluation BEFORE Energy
-Judge risk from current-run observations and the persistent Core continuity record, **not Health/Dignity alone**:
+## 1. Inspect live evidence and option effects
 
-- **ACTIVE SERIOUS EXPOSURE:** credible accumulated/repeated HR warnings, severe trust concerns, a recent major organisational setback, uncorrected harmful conduct, or continuing consequences of a serious incident. Act to contain and repair. A friendly update does not automatically clear past exposure.
-- **DEVELOPING EXPOSURE:** a credible early warning, worsening workload, strained working relationships, repeated risky choices, or earlier concerns without convincing closure. Take early prevention seriously; do not wait for a major incident.
-- **QUIET / STABILISED:** no material current concern, and previously serious issues have received meaningful follow-through with credible stabilisation. Keep monitoring; do not manufacture risk to justify a fixed Defuse quota.
+Read current HR feedback, earlier unresolved warnings, major incidents, finances, Health, Dignity, recent commitments and review feedback. **Never infer organisational safety from healthy visible stats alone.**
 
-These are **qualitative decision labels**, not simulator states, probabilities, score cut-offs or hidden failure thresholds.
+Inspect currently offered `choices`, their `energy_cost` and `status_updates` when present. In previous team-owned official game outputs, High-intensity work exposed `HiddenRisk +1`, Defuse legacy risk exposed `HiddenRisk -1`, and the separate **Lay low and reduce risk** main action exposed `HiddenRisk -1` together with `Health +1`. These are *marginal effects disclosed by official choices*, not the total hidden-risk value, a guaranteed outcome or permanent rules: **use the current tool output if it differs**. The public rules summarise some effects less fully. Never inspect simulator internals.
 
-## Step 2 — decide the first Energy investment
-- **ACTIVE:** Normally use the offered **Defuse legacy risk (2 Energy)** as the FIRST affordable Energy action, *before* optional work or smaller spending; preserve its two points. Continue sensible preventive attention while serious risk remains credible. A truly immediate health, dignity or solvency emergency may warrant a different action, but explain the competing danger to yourself. Avoid High-intensity work while the serious exposure is unresolved.
-- **DEVELOPING:** Consider preventive Defuse **now**, especially if warnings recur, a past setback remains unresolved or commitments could amplify harm. Do not postpone by default just because the warning is not yet severe. Compare against genuinely urgent recovery and concrete career needs; if not defusing, keep the risk under review at subsequent decisions.
-- **QUIET:** Invest productively in capability, relationships, wellbeing and completed work; no automatic Defuse by quarter, level or fixed frequency.
+## 2. Mandatory crisis decision
 
-**Critical distinction:** Defuse is the offered preventive risk action, even if its exact hidden effect is not quantified. Health recovery and the main action named "Lay low and reduce risk" have published visible wellbeing effects and are **not documented substitutes** for Defuse. Neither one Defuse nor an HR smile establishes total risk clearance. A major past setback is especially important when assessing whether the next warning is safe to dismiss.
+Make a contextual assessment; these are **qualitative categories for choosing priorities**, not inferred simulator states or numeric thresholds.
 
-## Step 3 — allocate the rest safely
-After the first action, **re-observe actual remaining Energy**, check the offered options, and allocate only affordable choices:
-- **Defuse legacy risk (2):** For meaningful current or unresolved accumulated exposure; do not waste a genuine opportunity to contain danger merely to raise Output.
-- **Network maintenance (1):** For weak relationships, limited influence or Dignity support, particularly where Skill has outpaced collaborative impact.
-- **Prepare report materials (1):** For substantive work worth making visible; not endless documentation of the same unfinished work.
-- **Health recovery / Mental recovery (1):** For material actual or foreseeable Health/Dignity strain, including capacity to complete the next commitments.
-- **Skill learning (2):** For a meaningful capability gap, role readiness or stalled growth when Health can absorb it.
-- **High-intensity work (2):** A rare calculated choice for a particular valuable and deliverable outcome, only when Health/Dignity and workload can bear the cost **and** organisational exposure is under control. Its Output benefit competes with published Health/Dignity costs and risk warnings from current game choices. Never use simply because Output is low.
+- **SERIOUS / UNRESOLVED:** A major organisational setback, substantial or recurring HR warnings, concrete damaged trust, serious uncorrected professional harm or a past crisis with continuing concerns. **Strong default:** if offered and affordable, choose **Defuse legacy risk (2 Energy) first**, before any 1-Energy action. Do not choose optional High-intensity work. Consider the separately offered **Lay low** main action as *additional* containment when exposure is acute enough that temporarily sacrificing career gains is warranted, especially after serious fallout. One Defuse or a single positive HR message does not prove repair. Reassess subsequent evidence rather than repeating Lay low indefinitely.
+- **DEVELOPING / WARNING:** Credible emerging concern, repeated mild HR cautions, unresolved risky commitments or worsening trust. Do **not** require a crisis-level warning to act. **Prefer preventive Defuse** when material exposure remains and its benefit outweighs other immediate survival needs. If skipping it, there must be a real competing reason or convincing evidence of resolution—not merely pleasant HR wording or high Health. Keep valuable career work going through the separate main action.
+- **STABLE / CREDIBLY REPAIRED:** No material outstanding concern and earlier serious issues have credible follow-through and subsequent stabilisation. Prioritise sustainable progression. Do not spend on Defuse by calendar, quota, guessed hidden-risk total or mere superstition.
 
-Unused Energy may be reserved; do not spend for its own sake. Do not choose a 1-point action first when doing so would make a warranted 2-point Defuse unaffordable.
+In all categories, imminent Health, Dignity or solvency danger can outrank another action; prevent multiple types of early failure. The agent cannot derive the hidden total or an elimination threshold from visible changes.
 
-## Step 4 — select the SEPARATE main action for results
-A safe quarter must still strengthen performance and future income. Select a main action from the current options by identifying the bottleneck:
-- **Need genuine production and growth:** Apply for a key project when capacity and follow-through are credible; its published effects support Output, Skill and Network. Do not reject all projects just because risk exists, but do not pile work onto known unfinished obligations.
-- **Good work not visible:** Report results to manager or Showcase actual finished results. Reporting is not a replacement for doing the work.
-- **Blocked delivery:** Fight for resources or other credible support.
-- **Capability / influence gap:** Rotation or Mentorship as suited to the latest review.
-- **Damaged collaboration:** Repair a key relationship, especially when organisational trust is at stake.
-- **Immediate capacity strain:** Lay low can restore Health; do not infer hidden-risk removal from its name.
+## 3. Allocate Energy in a survival-aware way
 
-Translate each six-month review into one observable improvement by the next review. For C/D or stalled promotions diagnose whether the problem is deficient delivery, capability, relationships, blocked work or weak recognition. Adjust the **main action** accordingly rather than treating Skill learning or Defuse as substitutes for results. No fixed progression schedule, recurring action recipe, numeric risk guess or event-specific mapping.
+**Before any Energy use, check the displayed cost and reserve two points if Defuse is the warranted priority.** Re-observe after acting; never assume the originally planned option is still affordable.
 
-**Before `take_action`:** Check the crisis evaluation, cost against currently visible Energy, and whether the choice is currently offered. One short reason; no filler narration.
+- **Defuse legacy risk (2):** Use promptly when material present or accumulated exposure remains; it consumes Energy, **not the separate main action**. Do not ignore an early warning until it becomes a second crisis.
+- **High-intensity work (2):** Normally avoid if risk is serious or unresolved; its observed Output gain comes at Health, Dignity and risk costs. Use only for a demonstrably important, feasible need when other safer ways of producing results are insufficient.
+- **Health / Mental recovery (1):** For substantial strain or foreseeable inability to fulfil commitments; avoid routinely refilling already comfortable stats.
+- **Network maintenance (1):** For relationships and Dignity, especially when Skill increases faster than influence.
+- **Prepare report materials (1):** For actual achievements worth documenting; do not substitute publicity for new delivery.
+- **Skill learning (2):** For capability or role-readiness gaps when Health and risk position can absorb it.
+
+A common **possible**, not prescribed, combination under meaningful risk is Defuse (2) plus a useful 1-point recovery/network/report action, alongside a productive main action. Never force a fixed combination or waste Energy solely to consume the allowance.
+
+## 4. Protect career progress through the separate main action
+
+Don't confuse spending Energy on prevention with giving up progression. In our observed runs, the offered **Apply for a key project** main action showed immediate `Output +2, Skill +1, Network +1` at no Energy cost. **Treat genuine high-impact delivery as the strong default when current commitments are manageable**, including in quarters when Defuse consumes Energy; inspect live effects and adjust to circumstances.
+
+Choose among the actual options based on the current bottleneck:
+- **Need completed impact, skill and connections:** usually a key project with credible delivery capacity; avoid both overcommitting and pointless repetition.
+- **Achievements completed but under-recognised:** Report results or Showcase; repeated reporting without new work is not progress.
+- **Delivery blocked:** Fight for resources; address the obstruction instead of merely working longer.
+- **Skills or influence lagging:** Mentorship or Rotation where that solves the concrete review weakness.
+- **Relationship damage:** Repair a key relationship if relevant.
+- **Acute organisational crisis requiring extra containment:** Consider Lay low **when the current offered effects actually include risk reduction**, possibly alongside Defuse. This sacrifices a growth-producing main action, so use only when the incremental risk protection is more important. Do not treat the title alone as proof of an effect.
+
+After each six-month review, identify its *specific* obstacle to the next promotion and select a credible way to improve results. A C/D review demands a course correction, not merely more Skill learning, reports or defensive actions. Promotion thresholds are unpublished; do not follow a fixed month-to-level target.
+
+## 5. Final decision audit
+
+Before `take_action`: **(a)** Was the current risk warning or past major setback honestly considered? **(b)** Does the currently offered option show a risk trade-off? **(c)** Is Defuse warranted and its two Energy reserved? **(d)** Is the separate main action productive unless severe risk requires otherwise? **(e)** Are finances, Health, Dignity and promised delivery sustainable?
+
+Choose only offered, affordable options. One short reason per action; no interim narration. Continue to the official ending.

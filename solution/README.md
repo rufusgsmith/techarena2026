@@ -7,7 +7,7 @@ One JiuwenSwarm 0.2.4b3 **single agent** using only the five official simulation
 - `quarterly-planning` — mandatory early crisis evaluation, up to 3 Energy, then a separate outcome-led main action.
 
 ## Core design
-**Survival first, without stagnation.** The agent assesses serious, developing and quiet organisational exposure from currently observed warnings and unresolved obligations. It prioritises preventive action when justified, especially after major setbacks, while continuing to earn reviews, real Output, Skill, Network and pay progression. Visible Health and cheerful HR remarks are not proof accumulated trust exposure has been cleared. Risk labels are qualitative attention aids, not hidden simulator states or guessed numerical thresholds.
+**Survival first, without stagnation.** The agent evaluates serious, developing and quiet organisational exposure using the current official observations and choice effects. Under material exposure it strongly favours timely Defuse; normally it **pairs Defuse Energy with the separate, growth-producing key-project main action** where commitments permit. When the official main-action choice explicitly shows risk reduction, Lay low can be combined with Defuse for an acute crisis, at the opportunity cost of that quarter's project. High Health or reassuring HR comments do not automatically erase prior risk. This is a contextual procedure, not a guessed hidden-risk threshold or fixed quota.
 
 The risk evaluator is a **written decision procedure**, not an executable script: submission instructions allow optional scripts, but the five approved MCP tools do not establish an authorised Python-execution route during evaluation. This avoids adding an uncallable dependency. No hard-coded named-event choices, unpublished thresholds or fixed Defuse schedules.
 
@@ -26,7 +26,7 @@ The risk evaluator is a **written decision procedure**, not an executable script
 | V4.4 | Eliminated month 48, **57.39/100**, L5, second trust crisis, risk-control 0/10, 39.54M tokens |
 | V4.5 | Eliminated month 27, **23.22/100**, L2, second trust crisis, risk-control 0/10, 15.30M tokens |
 
-These results reflect different runs and event circumstances; associations do not establish causation or optimal action frequencies. V5 is **untested**.
+These results reflect different runs and event circumstances; associations do not establish causation or optimal action frequencies. V5 is **untested**. **Pre-test review refinement:** our own official game observations disclose marginal `HiddenRisk -1` for both Defuse and the separately offered Lay low main action, and `HiddenRisk +1` for High-intensity work; the agent must trust each current choice's live `status_updates` and must not infer a hidden total or threshold.
 
 ## Testing and submission
 Verify all three Skills load, use only offered actions, and assess at least three complete independent runs when resources allow. The priority metrics are **completion rate and fatal crises**, then career level, review grades, quantitative score, risk-control contribution, Health/Dignity, Wealth, Skill, Network and token efficiency. A single high-scoring run is not sufficient evidence of robustness. See the two `design/` documents for architecture, evidence and a risk-focused test plan.
