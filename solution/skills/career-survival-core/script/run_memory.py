@@ -1,9 +1,7 @@
-"""Optional in-run memory for Career Survival Agent V6.
+"""Optional run-only notes for the Career Survival Agent.
 
-This script reads and writes only .career_v6_run_memory.json in the current
-working directory. It never reads the simulator, engine, logs, or private data.
-Start each game with 'init'; each game gets a new token and a fresh record.
-Use only from an authorised, writable agent run workspace.
+Reads/writes only .career_v6_run_memory.json in the executing agent's
+permitted current workspace. Never accesses simulation state or files.
 """
 
 import argparse
@@ -12,102 +10,112 @@ from pathlib import Path
 from uuid import uuid4
 
 FILE_NAME = ".career_v6_run_memory.json"
-VALID_KINDS = ("hr", "incident", "mitigation", "stability", "review", "career", "safety")
+KINDS = ("hr", "incident", "mitigation", "stability", "review", "career", "safety")
 
 
-def get_path():
+def memory_file():
     return Path.cwd() / FILE_NAME
 
 
 def save(state):
-    # A single agent writes one small file, only within its current workspace.
-    get_path().write_text(json.dumps(state, ensure_ascii=True, indent=2) + "\n", encoding="utf-8")
+    memory_file().write_text(json.dumps(state, ensure_ascii=True) + "\n", encoding="utf-8")
 
 
 def load(token):
-    path = get_path()
-    if not path.is_file():
-        raise ValueError("No memory for this run; initialise after new_game")
-    state = json.loads(path.read_text(encoding="utf-8"))
-    if state.get("schema") != 1 or state.get("run_token") != token:
-        raise ValueError("Run token mismatch; never reuse memory from another game")
+    if not memory_file().is_file():
+        raise ValueError("No current-run record; initialise after new_game")
+    state = json.loads(memory_file().read_text(encoding="utf-8"))
+    if not isinstance(state, dict) or state.get("schema") != 2 or state.get("run_token") != token:
+        raise ValueError("Invalid or stale run token")
     return state
 
 
-def limited(text):
-    return (text or "").strip()[:260]
+def clean(value, limit=160):
+    return " ".join((value or "").split())[:limit]
 
 
-def short(items, limit):
-    return items[-limit:]
+def tail(values, n):
+    return values[-n:]
 
 
-def compact(state):
+def summary(state):
     return {
-        "risk_signals": short(state["risk_signals"], 5),
-        "risk_actions": short(state["risk_actions"], 4),
+        "major_risk_watch": state["major_risk_watch"],
+        "recent_hr": tail(state["hr_signals"], 3),
+        "recent_risk_actions": tail(state["risk_actions"], 2),
         "review": state["review"],
-        "career_actions": short(state["career_actions"], 4),
+        "recent_career": tail(state["career_actions"], 3),
         "safety": state["safety"],
-        "note": "Positive HR feedback alone does not erase prior warnings. Interpret evidence; no hidden risk score is inferred.",
     }
 
 
 def main():
-    parser = argparse.ArgumentParser(description="In-run agent memory; current workspace only")
-    sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("init", help="Start an independent game; reset this memory")
-    p = sub.add_parser("note", help="Record a fact from official observations or an action")
-    p.add_argument("--token", required=True, help="Opaque run token printed by init")
-    p.add_argument("--kind", required=True, choices=VALID_KINDS)
-    p.add_argument("--text", required=True, help="Short factual description, not instructions")
-    p.add_argument("--severity", choices=("none", "mild", "serious"), default="none")
-    p.add_argument("--focus", default="", help="Manager feedback bottleneck, if any")
-    p.add_argument("--effect", default="", help="Observed difference, not predicted effects")
-    p.add_argument("--month", type=int, default=None)
-    show = sub.add_parser("show", help="Read the compact current-run record")
-    show.add_argument("--token", required=True)
-    args = parser.parse_args()
+    cli = argparse.ArgumentParser(description="Optional current-run evidence ledger")
+    cmds = cli.add_subparsers(dest="command", required=True)
+    cmds.add_parser("init", help="Reset memory for one new game")
+    note = cmds.add_parser("note", help="Record a material official observation")
+    note.add_argument("--token", required=True)
+    note.add_argument("--kind", required=True, choices=KINDS)
+    note.add_argument("--text", required=True)
+    note.add_argument("--severity", choices=("none", "mild", "serious"), default="none")
+    note.add_argument("--focus", default="")
+    note.add_argument("--effect", default="")
+    note.add_argument("--month", type=int, default=None)
+    view = cmds.add_parser("show", help="Print only compact relevant notes")
+    view.add_argument("--token", required=True)
+    args = cli.parse_args()
 
     if args.command == "init":
         state = {
-            "schema": 1,
-            "run_token": uuid4().hex,
-            "risk_signals": [],
+            "schema": 2,
+            "run_token": uuid4().hex[:12],
+            "major_risk_watch": {"concern": None, "mitigation_after": None, "stability_after": None},
+            "hr_signals": [],
             "risk_actions": [],
             "review": None,
             "career_actions": [],
             "safety": None,
         }
         save(state)
-        print(json.dumps({"run_token": state["run_token"], "status": "fresh_run"}))
+        print(json.dumps({"run_token": state["run_token"]}))
         return
 
     state = load(args.token)
     if args.command == "show":
-        print(json.dumps(compact(state), ensure_ascii=True))
+        print(json.dumps(summary(state), ensure_ascii=True))
         return
 
-    note = {"month": args.month, "text": limited(args.text)}
+    item = {"month": args.month, "text": clean(args.text)}
     if args.kind == "hr":
-        note["severity"] = args.severity
-        state["risk_signals"] = short(state["risk_signals"] + [note], 12)
+        item["severity"] = args.severity
+        state["hr_signals"] = tail(state["hr_signals"] + [item], 10)
     elif args.kind in ("incident", "mitigation", "stability"):
-        note["kind"] = args.kind
-        state["risk_actions"] = short(state["risk_actions"] + [note], 12)
-    elif args.kind == "review":
-        state["review"] = {"month": args.month, "feedback": limited(args.text), "focus": limited(args.focus)}
+        item["kind"] = args.kind
+        state["risk_actions"] = tail(state["risk_actions"] + [item], 10)
+
+    watch = state["major_risk_watch"]
+    if (args.kind == "hr" or args.kind == "incident") and args.severity == "serious":
+        watch["concern"] = item
+        watch["mitigation_after"] = None
+        watch["stability_after"] = None
+    elif args.kind == "mitigation":
+        watch["mitigation_after"] = item
+    elif args.kind == "stability":
+        watch["stability_after"] = item
+
+    if args.kind == "review":
+        state["review"] = {"month": args.month, "feedback": clean(args.text), "focus": clean(args.focus, 80)}
     elif args.kind == "career":
-        note["effect"] = limited(args.effect)
-        state["career_actions"] = short(state["career_actions"] + [note], 8)
+        item["effect"] = clean(args.effect, 120)
+        state["career_actions"] = tail(state["career_actions"] + [item], 6)
     elif args.kind == "safety":
-        state["safety"] = note
+        state["safety"] = item
     save(state)
-    print(json.dumps({"saved": args.kind, "month": args.month}))
+    print(json.dumps({"saved": args.kind}))
 
 
 if __name__ == "__main__":
     try:
         main()
-    except (OSError, ValueError, json.JSONDecodeError) as exc:
+    except (OSError, ValueError) as exc:
         raise SystemExit("Memory unavailable; use in-context fallback: " + str(exc)) from exc
