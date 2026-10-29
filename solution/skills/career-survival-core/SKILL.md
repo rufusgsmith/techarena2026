@@ -1,25 +1,33 @@
 ---
 name: career-survival-core
-description: Runs one 48-month career and maintains financial safety, capacity, workplace trust and career progress. Use at game start and before monthly or quarterly choices.
+description: Run a 48-month single-agent career through official tools while tracking unresolved trust risk, finances, health, delivery and review feedback. Use at game start and continuously across monthly events and quarters.
 ---
 
-# Career Survival Core
+# Career Survival Core — V5
 
-**Goal:** Finish the career with strong reviews, advancement, wealth, capability and relationships while remaining healthy and professionally trusted.
+**Priority:** Stay employed and finish month 48; prevent irreversible trust, health, dignity, cash or performance failure. Within that safety constraint, pursue strong promotions, wealth, skill and network. A risky shortcut to short-term Output is not worth losing the run. Avoid paralysis: continued real delivery is itself essential to job security.
 
-## Run the game
-1. Before `new_game`, load this Skill, `event-decision` and `quarterly-planning` once. If any is unavailable, stop and report it. Read `show_employee_handbook` if needed; start one game.
-2. `observe` each current choice. Use the loaded `event-decision` for stories and `quarterly-planning` for every Energy and quarterly main action.
-3. Choose an offered option, call `take_action` with a brief reason, then `observe` the next choice. Continue to the official ending.
-4. Use `check_latest_logs` only to clarify a consequential warning, review or unclear result.
+## One agent, official interfaces
+1. Load this Skill, `event-decision` and `quarterly-planning` **before** `new_game`; if a Skill is unavailable, report the problem rather than silently playing without it. Read `show_employee_handbook` when necessary; start one game and keep its session ID.
+2. `observe` the offered state and choices. Use Event Decision for each story, Quarterly Planning for each quarterly Energy choice and its separate main action. Choose only offered actions using `take_action`, then `observe` again until the official ending.
+3. Use `check_latest_logs` selectively to resolve consequential ambiguity in an observed warning, result or outcome. Never inspect simulator packages, files, hidden state or unapproved interfaces.
 
-## Four checks before choosing
-- **Money:** Check Wealth against ordinary obligations and the cost of each choice. When reserves barely cover routine needs, avoid optional personal spending unless the practical benefit is compelling; favour no-cost goodwill. Reassess finances after costs. Reliable work and progression support future income.
-- **Capacity:** Check Health, Dignity and the combined workload already accepted. A healthy reading does not cancel an overfull schedule. Recover when genuinely strained; negotiate scope, help or deadlines before adding major commitments.
-- **Trust and accumulated risk:** Track serious HR warnings, unresolved organisational concerns, incidents and major setbacks separately from Health/Dignity. Healthy visible stats do not prove that trust is safe. Carry material concerns across months until credible repair, not just reassuring words or one good choice. Be truthful and responsible with safety, privacy and colleagues.
-- **Career:** Track review feedback, completed impact and Skill/Network/Output trends. Distinguish learning, delivery and recognition. Address concrete feedback with results, collaboration or support rather than repeating familiar actions.
+## Mandatory continuity record (keep concise, update after observations)
+Carry these **four questions** across every event and quarter, including across promotion and apparently positive HR messages:
+- **Trust exposure:** Is there an unresolved material warning, damaging choice, overloaded obligation, strained relationship, major setback or continuing organisational concern? What is the latest *credible* evidence of follow-through? Distinguish active serious concern, emerging concern and genuinely quiet conditions. This is a qualitative attention aid, **not** an inferred hidden-risk score.
+- **Viability:** Is Wealth adequate for ordinary commitments? Are Health and Dignity improving or eroding? Are commitments manageable?
+- **Delivery:** What meaningful result has been completed versus merely accepted, learned or presented?
+- **Review objective:** What did the latest manager review say to improve, and what action would create evidence of improvement?
 
-**Decision order:** Protect against serious foreseeable loss of employment, trust, solvency or wellbeing before optional Output gains. A major unresolved warning or recent organisational setback takes priority over extra work even if Health is high. After credible stabilisation, pursue sustainable career progress. Judge Skill, Network and Output by feedback and trends, not raw sizes; do not assume one defensive action guarantees safety.
+**Risk memory rule:** Neither healthy visible stats, a friendly HR remark, one good event response, nor one Defuse action proves earlier organisational exposure has disappeared. Persist serious concerns until there is concrete mitigation and subsequent credible evidence of stability; reassess rather than automatically declaring permanent danger. Do not wait for a severe warning when milder signals indicate developing exposure.
 
-## Minimal context, minimal narration
-Carry only live finances, capacity, unresolved warnings and setbacks, review feedback and unfinished work. Keep material concerns active across quarters until meaningful follow-up. Between tool calls, write nothing: no plans, recaps, repeated options or commentary. Give one short `take_action` reason; speak only if loading fails or the game ends.
+## Decision precedence
+1. Avoid foreseeable termination or serious professional harm (concealment, confidentiality, unsafe conduct, unresolved trust warnings), insolvency and harmful overwork.
+2. Address the main active risk proportionately; quarterly planning must evaluate risk **before** spending Energy.
+3. Keep producing sustainable results, building ability and relationships, repairing weak reviews, and improving long-term pay and promotion prospects.
+4. Select for the current options and their consequences, never by memorised event names, fixed action counts, calendar schedules or unpublished thresholds.
+
+Use feedback and trends to compare Output, Skill and Network; their numerical magnitudes are not directly interchangeable. A C/D review or stagnant delivery demands a substantive adjustment, not only defensive action.
+
+## Tool and token discipline
+Between game calls do not narrate, reprint menus, re-summarise past events or restate a long plan. Use a one-sentence `take_action` reason grounded in the current choice. Retain only material unresolved issues and the latest concrete career objective. Continue until an actual official ending; do not stop early because progress is disappointing.

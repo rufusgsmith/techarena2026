@@ -1,60 +1,42 @@
-# V4.5 development decision report — fins house
+# V5 development decision report — fins house
 
-## Evidence reviewed
+## Method and primary objective
+The team compared publicly published rules and the **official outputs of its own local runs**. No source code or data from the simulator engine, installed packages, private events, internal databases or hidden state was inspected. The V5 objective is robust 48-month **completion**, followed by high sustained career score. This is motivated by the official scoring rule: Stage 1 uses the mean of three `quantitative_score` runs (80%), Skills design quality (10%), and token efficiency (10%). Early termination seriously damages career score and caps the token-efficiency term at 50, although the early-exit quantitative score is not necessarily zero.
 
-We reviewed accessible GitHub revisions (`main` original three-Skill v1; Josh's initial two-Skill history; `josh/strategy-v1` three-Skill v2; original v3 commit `5510d761`; v3.1 commit `cb44305a`; and v3.2 commit `02aa18d5`). We also reviewed local development transcripts and official score reports supplied by the team, not simulator implementation.
+### Source evidence table — observations, not causal proof
+| Version / run | Duration / ending | Score | Key observed issues |
+| --- | --- | ---: | --- |
+| V2 | Interrupted M13, L2 | — | C/C reviews, concerning Health dips |
+| V3 | Interrupted M24, L4 | — | Rapid progress alongside HR/workload concerns |
+| V3.1 | Completed M48, L4 | 51.95 | Stable ending but middling advancement; 61.35M tokens |
+| V3.2 | Eliminated M8, L1 | 21.68 | Empty-wallet failure; financial discipline missing |
+| V4 | Completed M48, L5 | 66.02 | 10 high-intensity and 15/16 key-project mains; risk score 8/10; 48.93M tokens |
+| V4.1 (first) | Completed M48, L5 | **72.00** | Risk score 10/10; 13 Defuse, 2 high-intensity; 42.28M tokens |
+| V4.1 (rerun) | Eliminated M32, L4 | 35.51 | Risk score 0/10, second trust crisis; 2 Defuse, 2 high-intensity; 28.78M tokens |
+| V4.2 | Interrupted M18 | — | Quarterly Skill loading issue |
+| V4.3 | Interrupted M41, L4 | — | Good observed progress but no verified ending |
+| V4.4 | Eliminated M48, L5 | 57.39 | Second trust crisis; 0 Defuse, 13 high-intensity; 39.54M tokens |
+| V4.5 | Eliminated M27, L2 | 23.22 | Second trust crisis; 3 Defuse; stalled career and 15.30M tokens |
 
-| Version | Observed result | Main lesson |
-| --- | --- | --- |
-| V2 | Interrupted at start of month 13, L2, C/C reviews, Health low of 2 | Recovery and sustained delivery both matter; do not repeat one project action blindly |
-| V3 | Interrupted around month 24, L4, C/B/B/B, Health dipped to 2 | Stronger early progression is possible, but workload and organisational risk require attention |
-| V3.1 | 48 months completed, **quantitative_score 51.95**, L4, two C and six B reviews | Excellent final wellbeing, but career growth, Wealth and risk control remained mediocre |
-| V3.2 | Eliminated at month 8, **quantitative_score 21.68**, explicit empty-wallet failure | Concision alone is not enough; cash vulnerability must survive every decision |
+The V4.1 two-run local score mean was **53.76**, but two non-identical simulated paths cannot establish the strategy's expected official score. V4.3 has no completed score. The final competition averages three official runs; version-specific local one-offs are development evidence only.
 
-The V3.1 ending included Wealth 21.3, Skill 77, Network 36 and final Health/Dignity 10/10. Category contributions in its official score report were Level 12/30, Wealth 5.33/20, Resilience 15/15, Skill 9.62/15, Risk control 4/10 and Network 6/10. Quarterly actions included ten High-intensity work selections and ten Prepare report materials selections, while main actions reported or showcased results eight times. Results and opportunities sometimes stagnated despite continued effort.
+## What the runs actually show
+1. **Trust failures are the most consequential repeated weakness.** V4.4 reached L5 with strong visible stats but suffered a second organisational blow-up and elimination at month 48. V4.1's rerun reached L4 yet was eliminated at M32; V4.5 failed at M27 even after several Defuse choices. Good Skill, Health or current Network are not evidence that accumulated workplace exposure is absent.
+2. **Late or isolated prevention may not be enough.** Team-owned observations include mild warnings, later stronger HR concern, major setbacks and, sometimes, subsequent reassuring messages. V4.5 encountered an explicit risk warning at M7, a major organisational setback at M15 and another trust crisis at M27. V4.1's rerun experienced a major setback at M21 before elimination at M32. Our working hypothesis is that better risk continuity and earlier preventive choices will be more robust. We **do not** claim the exact simulator mechanism, cost/benefit or that particular actions caused these results.
+3. **Excessive defensiveness also underperforms.** V4.5 stayed at L2 until elimination and earned weak reviews. Preventive Energy spending must not replace meaningful outcomes. The public quarterly **main action** is separate from Energy spending: credible key projects can improve Output, Skill and Network; resources, mentorship and relationships should respond to feedback.
+4. **Financial and physical survival remain real.** V3.2 illustrates the hazard of optional personal spending without reserves. Published failure directions also include low Health/Dignity, weak Network, performance lag and Skill lag. Risk management must cover all of them.
+5. **Skill startup and verbosity matter.** V4.2's quarterly Skill was not reliably loaded. V4.3 demonstrated correct loading but a verbose transcript. V4.1's rerun used more output tokens over 32 months than the first V4.1 used over 48 months. V5 uses early loading and short action reasons.
 
-The V3.2 run started at L1 with Wealth 1. An early optional expense for team goodwill preceded Wealth falling to 0; the agent continued with limited cash for several months and the game ended with the published empty-wallet message. At the same time, Health and workload came under pressure. That sequence suggests a serious planning gap, **not** a verified single-event cause or any unpublished failure rule.
+## V5 synthesis and non-goals
+- **Core:** maintain a compact continuing record of unresolved trust, financial strain, capacity and actual delivery, independent of HR tone. Persist prior major incidents until credible repair, not a one-off precaution.
+- **Monthly event choices:** strongly avoid foreseeable ethical/security/privacy violations, unmanaged commitments, risky concealment and discretionary personal expenses when short of cash; still select constructive growth opportunities.
+- **Quarterly risk gate:** classify serious/developing/quiet exposure from current observations. Under serious exposure normally spend the two-point Defuse action FIRST if feasible, and avoid unnecessary high-intensity work. For early credible concerns consider prevention promptly rather than waiting for crisis. Reassess after action; do not hardcode a Defuse frequency or assume instantaneous clearance.
+- **Career growth:** preserve separate main career action for genuine delivery, relationships, unblocking or recognition. Use six-month review feedback and Output/Skill/Network trajectories to avoid being busy but ineffective.
+- **Operational discipline:** observe, check offered options and current Energy, act with a short reason, repeat. Keep all three Skills loaded and run to an official ending. Use only published tools and data.
 
-## Main V4 changes
+V5 introduces **no executable scripts**: arbitrary skill-script execution is not confirmed in the permitted evaluation interfaces. Its small qualitative evaluator is directly embedded in the quarterly Skill, avoiding a fragile external dependency.
 
-**1. Financial continuity as a recurring decision priority.** Check cash, its direction and immediate/ongoing costs before discretionary spending. Money cannot be raised directly by a quarterly Energy action; sustain income by avoiding avoidable costs and pursuing results, stronger reviews and advancement. This restores the financial safeguards present in earlier strategy versions that were too faint in v3.2.
+## Validation plan — do not claim success before trials
+First ensure three Skills load, manifest is valid and every Energy expenditure is affordable. Perform at least three independent complete runs if feasible; log official completion, crisis/termination reasons, reviews, first promotion months, final level, Wealth, Health/Dignity, Skill, Network, Output, quantitative score, risk-control points and token usage. Audit risk warnings and whether the agent acted at the **next available opportunity**, while comparing against the original and rerun V4.1 and V4.5. For any poor result, inspect only the team's official game outputs to identify an avoidable general decision weakness, not a named-event answer or hidden numerical threshold. Do not automatically abandon an otherwise valid run at a weak review; incomplete runs conceal late failure modes and waste comparative evidence.
 
-**2. Capacity over isolated positive stats.** Evaluate current Health/Dignity *and* already accepted commitments before high-intensity work, learning or additional responsibilities. Seek resources, scope changes and bounded commitments when needed. Avoid repeating a work-hard/recover cycle by habit.
-
-**3. Meaningful career development.** Distinguish doing work, finishing work and reporting finished work. If review feedback repeatedly cites weak results, prioritise credible new achievements; if opportunities or capability are limiting, consider key projects, rotation, mentorship or support. If results are already delivered but under-recognised, report them. Adapt across review windows instead of repeating a quarterly formula.
-
-**4. Risk management without fixed schedules.** Carry material warnings forward, consider defusing credible accumulated problems before extra optional work, and avoid treating generic reassurance as proof of full resolution. Do not turn this into inflexible risk avoidance.
-
-**5. Leaner interaction.** Keep the three phase-specific Skills concise, require direct observe/action tool calls and a one-sentence action note, and suppress repeated conversational status narration. Most recorded v3.1 tokens were inputs, so gains remain uncertain until a full run.
-
-## Validation boundaries
-
-These improvements follow ordinary professional, financial and workload reasoning and observed game feedback. We did not inspect private event datasets, source code, hidden counters or evaluation logic; we did not set inferred numerical elimination triggers or prescribe outcomes for named events. Different runs have different scenarios, so observed differences do not establish causation.
-
-## Completed V4 evidence and V4.1 rationale
-
-V4 completed all **48 months** with **quantitative_score 66.02**, L5, Wealth 33.4, Skill 108, Network 37, final Health/Dignity 10/10 and 48,926,209 tokens. Reviews were C/B/B/B/B/B/A/A. Score contributions: Level 15/30, Wealth 8.35/20, Resilience 15/15, Skill 13.5/15, Risk 8/10 and Network 6.17/10.
-
-Quarterly actions included **15 key-project main actions in 16 quarters**, ten High-intensity work choices and eleven report-material choices. An early discretionary personal expense with Wealth 1 preceded Wealth falling to zero. These observations suggest opportunities to improve affordability judgement, Network development and choice among plausible career investments; they do not prove causality.
-
-V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. V4.1 completed a full run with 72.00/100. V4.4 was subsequently tested and eliminated at month 48 with 57.39/100. V4.5 is untested.
-
-## V4.4 decision and test plan
-
-V4.1 completed all 48 months at **72.00/100**, L5, Wealth 34.5, Skill 119, Network 51, final Health/Dignity 10/10, with 42,277,925 tokens. It achieved full risk-control credit but once attempted an unaffordable Energy action and corrected course. V4.3 reached month 41 at L4, Skill 95, Network 36, Output 26, Wealth 22, Health 9 and Dignity 10; it correctly loaded all three Skills before the game and had no rejected action in its partial log. Its output transcript was substantially longer than V4.1's complete transcript, but the partial ZIP contains no official token total.
-
-V4.4 begins with V4.1's established strategy, adds V4.3's verified startup-loading instruction, checks the published Energy cost before each Energy action, and modestly strengthens feedback-led completed work and lean tool narration. We do **not** infer event responses, scoring formulas, promotion thresholds or ideal action frequencies from the development runs. Differences in event sequences and available opportunities limit causal claims.
-
-Before an extended test, confirm all three Skills load. Run the candidate through month 48 using the official interfaces; compare survival, promotions, reviews, Wealth, Network, risk, wellbeing, and reported total tokens with V4.1. The official token-efficiency formula evaluates tokens per survived month, so compare full runs rather than estimating V4.3's missing token total.
-
-The final submission still requires a genuine English video describing the system and evidence; the placeholder in the development branch is not a valid presentation.
-
-## V4.4 completed run: catastrophic failure and recovery plan
-
-Observed ending: eliminated after 48 survival months with a trust crisis described as a second major blow-up; quantitative score 57.39, L5, Wealth 34.9, Skill 120, Network 49, Health/Dignity 7/7, risk-control contribution 0/10. Total tokens 39,543,278 (39,490,711 input and 52,567 output), approximately 6.47% below V4.1's 42,277,925. Both reports record 48 survival months, but V4.4 did not complete successfully.
-
-The V4.4 agent's quarterly choices included 13 High-intensity work actions and zero Defuse legacy risk actions; V4.1's completed run included 2 and 13. The repeated V4.4 rationale relied on raising Output while Health appeared adequate. It did not consistently make unresolved organisational exposure a reason to redirect later quarterly choices. These observed patterns motivate a qualitative control improvement, not assumptions about unpublished risk counters or deterministic outcome causes.
-
-V4.5 introduces a mandatory pre-Energy risk review, preserves unresolved serious concerns across quarters, normally gives risk mitigation precedence when serious exposure persists, and avoids defaulting to High-intensity work without a concrete deliverable and manageable risk. The priority is conditional and proportional: urgent wellbeing or solvency problems can override it, and the agent should not defuse by fixed schedule. Monthly event decisions support actual repair, honesty and escalation rather than declaring problems closed after one choice.
-
-Validation plan: verify three Skill loads before gameplay, published Energy affordability, no repeated invalid choices, early quarterly judgement under both stable and concerning conditions, then complete three independent 48-month runs if budget permits. Track completion, risk control, level, reviews, finances, Health/Dignity, Skill, Network, and official token reports. Avoid reading engine source, hidden state, packaged events or reverse-engineering any thresholds. The expected safety improvement is a hypothesis pending live tests.
+The broader objective is a **reliable three-run performance distribution**, not one lucky 72-point completion. The design is a hypothesis pending validation, not a guaranteed or mathematically optimal policy. Before final submission, include an authentic English `presentation.mp4` and validate `solution/` with the official command.

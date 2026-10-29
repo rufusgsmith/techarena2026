@@ -1,32 +1,34 @@
-# Career Survival Agent — fins house | V4.5 risk-hardened candidate
+# Career Survival Agent — fins house | V5 crisis-aware candidate
 
-Single JiuwenSwarm 0.2.4b3 agent using the organiser-designated model, the official game tools and three short Skills:
+One JiuwenSwarm 0.2.4b3 **single agent** using only the five official simulation MCP tools and three short, phase-specific Skills:
 
-- `career-survival-core`: loop and four priorities — money, capacity, trust, career.
-- `event-decision`: assess workplace choices and their immediate and ongoing costs.
-- `quarterly-planning`: plan Energy and the separate main career action by the actual bottleneck.
+- `career-survival-core` — official game loop, continuing trust/capacity/cash concerns and review objective.
+- `event-decision` — monthly judgement about professional integrity, expense, commitments, repair and deliverable outcomes.
+- `quarterly-planning` — mandatory early crisis evaluation, up to 3 Energy, then a separate outcome-led main action.
 
-## Evidence and design choice
+## Core design
+**Survival first, without stagnation.** The agent assesses serious, developing and quiet organisational exposure from currently observed warnings and unresolved obligations. It prioritises preventive action when justified, especially after major setbacks, while continuing to earn reviews, real Output, Skill, Network and pay progression. Visible Health and cheerful HR remarks are not proof accumulated trust exposure has been cleared. Risk labels are qualitative attention aids, not hidden simulator states or guessed numerical thresholds.
 
-V4 combines lessons from all accessible Josh and Rufus versions: early versions offered clear survival checks but sometimes rigidly classified stats or chose actions by raw-number comparisons; v2 added flexible survival and resource management; v3 produced promising early promotions; v3.1 completed 48 months but repeatedly worked hard and reported results without strong review grades; v3.2 condensed instructions but overlooked financial vulnerability in a short run.
+The risk evaluator is a **written decision procedure**, not an executable script: submission instructions allow optional scripts, but the five approved MCP tools do not establish an authorised Python-execution route during evaluation. This avoids adding an uncallable dependency. No hard-coded named-event choices, unpublished thresholds or fixed Defuse schedules.
 
-Observed development results:
-
-| Version | Available local evidence |
+## Evidence — local team-owned validation only
+| Candidate | Observed result |
 | --- | --- |
-| V2 | Interrupted near month 13: L2, C/C reviews; Health temporarily reached 2 |
-| V3 | Interrupted near month 24: L4, reviews C/B/B/B; notable health and HR warnings |
-| V3.1 | Completed 48/48: **51.95/100**, L4, reviews C/C/B/B/B/B/B/B, Health/Dignity 10/10, 61.35M tokens |
-| V3.2 | Eliminated month 8: **21.68/100**; official message described empty-wallet financial failure; 3.29M tokens |
-| **V4** | **Completed 48/48: 66.02/100**, L5, Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, 48.93M tokens |
-| **V4.1** | **Completed 48/48: 72.00/100**, L5, Wealth 34.5, Skill 119, Network 51, Health/Dignity 10/10, 42.28M tokens |
-| **V4.3** | **Interrupted in month 41**, L4, Health/Dignity 9/10, Skill 95, Network 36, Output 26, Wealth 22; no final token report |
-| **V4.4** | **Month-48 elimination, 57.39/100**, L5, Wealth 34.9, Skill 120, Network 49, risk-control score 0/10; 39.54M tokens |
+| V2 | Interrupted at month 13, L2; C/C reviews; low Health observed |
+| V3 | Interrupted at month 24, L4; C/B/B/B reviews and concerning workload/HR signals |
+| V3.1 | Completed 48 months; **51.95/100**, L4, 61.35M tokens |
+| V3.2 | Eliminated month 8, **21.68/100**, empty-wallet failure |
+| V4 | Completed 48 months, **66.02/100**, L5, risk-control 8/10, 48.93M tokens |
+| V4.1 original | Completed 48 months, **72.00/100**, L5, risk-control 10/10, 42.28M tokens |
+| V4.1 rerun | Eliminated month 32, **35.51/100**, L4, second trust crisis, risk-control 0/10, 28.78M tokens |
+| V4.2 | Interrupted month 18; quarterly Skill did not reliably load |
+| V4.3 | Interrupted month 41, L4; no official final score/token report |
+| V4.4 | Eliminated month 48, **57.39/100**, L5, second trust crisis, risk-control 0/10, 39.54M tokens |
+| V4.5 | Eliminated month 27, **23.22/100**, L2, second trust crisis, risk-control 0/10, 15.30M tokens |
 
-Runs differ in workplace events and conditions; no single comparison proves one version superior.
-
-V4.1 remains the strongest successful completed run (72.00/100). V4.4 loaded all three Skills and used 6.47% fewer tokens than V4.1, but was eliminated at month 48 following a trust crisis (57.39/100). It chose High-intensity work 13 times and Defuse legacy risk zero times, while V4.1 chose them 2 and 13 times respectively. These counts are observational, **not** a required action ratio or evidence of hidden rules. V4.5 preserves V4.1's career safeguards and V4.4's lean startup/tool loop while adding a qualitative risk-first quarterly gate, durable concern tracking and careful post-setback decisions. **V4.5 is untested.**
+These results reflect different runs and event circumstances; associations do not establish causation or optimal action frequencies. V5 is **untested**.
 
 ## Testing and submission
+Verify all three Skills load, use only offered actions, and assess at least three complete independent runs when resources allow. The priority metrics are **completion rate and fatal crises**, then career level, review grades, quantitative score, risk-control contribution, Health/Dignity, Wealth, Skill, Network and token efficiency. A single high-scoring run is not sufficient evidence of robustness. See the two `design/` documents for architecture, evidence and a risk-focused test plan.
 
-First verify all three Skills are loaded at startup. Then test V4.5 through month 48, recording official score and token usage. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.
+The current `presentation.mp4` carried forward from development is a **placeholder**, not the team's actual English presentation. The final submission needs a valid video; the official validator may reject the placeholder.

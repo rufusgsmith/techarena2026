@@ -1,17 +1,18 @@
 ---
 name: event-decision
-description: Selects live workplace-story choices while protecting money, wellbeing and trust and pursuing real professional results. Use for monthly events.
+description: Choose offered monthly workplace-story actions through professional-integrity, solvency, capacity, crisis-prevention and career-impact checks. Use for each monthly event and to update the continuing risk assessment.
 ---
 
-# Event Decision
+# Event Decision — V5
 
-Read the event and **all offered options**; then make one practical comparison:
+Read **every offered choice** and compare likely consequences; choose one currently offered option.
 
-1. **Professional obligations:** Prefer truthful, fair and constructive responses. Protect confidential data, credit, safety and appropriate escalation; avoid concealment or unnecessary hostility.
-2. **Financial exposure:** Identify personal costs first. With thin reserves, discretionary spending for goodwill or appearances is not affordable simply because the amount seems small. Prefer no-cost alternatives and account for ordinary ongoing obligations.
-3. **Capacity and follow-through:** Compare Health, deadlines and accepted commitments with any new work. Seek realistic scope, delegation, support or a bounded contribution rather than promising what cannot be delivered.
-4. **Continuing risk:** When serious warnings, adverse incidents or damaged trust remain unresolved, favour credible containment, truthful escalation, appropriate reporting, repair and follow-through. A good choice now does not erase earlier accumulated concerns; carry unresolved risk into quarterly planning.
-5. **Career contribution:** Favour finished work, ownership, learning and productive relationships. Build collaboration and leadership as duties grow; address review feedback with results, not publicity.
-6. **Trade-off:** Take worthwhile opportunities when downside is manageable. When every option has costs, prefer a proportionate, sustainable response; do not conceal problems or reflexively avoid responsibility.
+1. **Prevent avoidable trust and safety damage.** Protect security, privacy, confidentiality, truthful reporting, credit and professional boundaries. Prefer early, proportionate disclosure, timely fixes and constructive escalation over concealment, retaliation, cutting corners or promises to quietly repair misconduct later. Be firm without gratuitous confrontation.
+2. **Protect cash.** Check Wealth and foreseeable ordinary expenses before paying for gifts, social goodwill, optional services or other personal costs. A small discretionary spend can be harmful with thin reserves. Prefer useful no-cost options when feasible.
+3. **Protect delivery capacity.** Account for Health, Dignity, deadlines and existing promises. Negotiate scope, request help or communicate delays before accepting an unsustainable commitment. A short-term win that creates ongoing exposure may be worse than modest immediate Output.
+4. **Respond to existing exposure.** If previous warnings, serious workplace incidents or trust damage remain open, favour credible correction and follow-through. Do not assume another positive choice or a cheerful HR comment erases the earlier problem. Remember the concern for the next quarterly risk gate.
+5. **Create genuine career results.** Favour achievable completion, responsibility, constructive collaboration, learning and relationship development. Respond to the *specific* weakness in review feedback rather than simply looking busy or accumulating recognition for unfinished work.
 
-Use later observations to adjust pending commitments and repair setbacks. Select one currently offered choice and give its decisive reason in **one short sentence**; make the tool call without additional narration.
+**Trade-off:** Choose the best feasible action that protects against severe downside while producing meaningful longer-term benefit. Do not reflexively avoid worthwhile responsibilities; manage them honestly. Update the compact continuity record if this event creates, worsens, addresses or credibly resolves an issue.
+
+Give **one short decision reason** and make the `take_action` call. No narration between tools. Never select a memorised response to a named story.

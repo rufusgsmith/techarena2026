@@ -1,66 +1,31 @@
-# V4.5 Skills design — fins house
+# V5 Skills design — fins house
 
-## Objective and architecture
+## Objective and constraints
+A single JiuwenSwarm 0.2.4b3 agent navigates 48 months using only `new_game`, `observe`, `take_action`, `check_latest_logs`, and `show_employee_handbook`. The central design objective is to **avoid catastrophic employment or trust failure** while continuing sustainable performance and promotions. A completed run matters more than spectacular short-lived progress; however, repeated weak performance and financial decline can also cause early termination.
 
-One JiuwenSwarm agent navigates 48 months using the five designated game MCP tools: `new_game`, `observe`, `take_action`, `check_latest_logs`, `show_employee_handbook`. The model makes contextual decisions based on the handbook, current observed options, visible statistics, work obligations and review feedback.
+Published information includes visible stats, 3 Energy per quarter, available actions and their general effects, six-month reviews, possible failure directions and the fact that promotion depends on sustained capability, contribution and relationships. The exact internal risk and promotion thresholds remain unpublished. This design never claims to know them.
 
-The solution keeps **three complementary Skills**, rather than one long instruction or multiple agents:
+## Three Skills, one coherent decision loop
+1. **Career Survival Core:** starts and operates the game; remembers unresolved material trust concerns, financial/capacity constraints, tangible delivery and the latest manager objective. It distinguishes a risk-related note from the official hidden-risk state: the agent maintains only a compact, qualitative *concern record* using information actually observed.
+2. **Event Decision:** compares all currently offered story options, filters avoidable harm, considers affordability and commitments, and seeks constructive, deliverable career opportunities. Importantly, event choices can create or address concerns that remain relevant in later quarters.
+3. **Quarterly Planning:** executes the same crisis-evaluation procedure **before the first Energy expenditure** and revisits it when observations materially change. It compares active serious exposure, developing exposure and credible quiet conditions; reserves 2 Energy for Defuse when strongly warranted; then spends remaining Energy and picks a separate main action addressing the career bottleneck.
 
-1. **Core:** owns the tool loop and carries four compact concerns between decisions: money, capacity, trust and career progression.
-2. **Event decision:** applies professional judgement to specific workplace choices, including immediate affordability and continuing obligations.
-3. **Quarterly planning:** uses up to 3 Energy and a separate main action to resolve the most consequential current constraints and develop meaningful work.
+The manifest explicitly requests startup loading of all three Skills and the quarterly risk check. This mitigates an observed earlier failure where a quarterly Skill did not load correctly. Each Skill supplies complementary criteria, not competing schedules.
 
-This separation reduces repeated rules: event choices do not need the quarterly menu, and quarterly plans do not repeat routine event etiquette.
+## Qualitative risk evaluator
+- **Evidence:** current official observations, HR messages, setbacks, incident consequences, existing obligations, visible Health/Dignity, real corrective follow-through, and the previous review. No external data or simulator internals.
+- **ACTIVE:** serious credible organisational warnings, major setbacks, unresolved harmful conduct or continuing serious consequences. Normally choose the offered 2-Energy Defuse **first**, and avoid optional high-intensity work until credible stabilisation.
+- **DEVELOPING:** early/repeated concern, workload escalation or unresolved prior warnings. Prefer timely prevention where worthwhile, without waiting for catastrophe; compare against urgent health and financial needs.
+- **QUIET / STABILISED:** no material active concern and convincing follow-through; invest more Energy in sustainable learning, networking or useful reporting, without automatic Defuse.
 
-## Lessons inherited from GitHub versions
+This is a repeatable decision rubric, **not** a numerical hidden-risk estimator. HR reassurance, high Health or an isolated Defuse selection do not automatically erase existing concerns; nor should the agent maintain a fictitious crisis after persuasive resolution. It must reassess evidence rather than force fixed quotas.
 
-The accessible original Rufus v1 three-Skill version established a clear loop, but some strategies treated consecutive declines, raw Skill/Network/Output magnitudes or calendar-based risk mitigation too mechanically. Josh's early two-Skill revisions and v2 three-Skill branch improved contextual trade-offs, especially financial vulnerability, dynamic Energy allocation and recovery without refusing all opportunities.
+**Decision trade-off:** Prevention has high expected strategic value because a second trust crisis ended several observed runs. This does not establish a specific mathematical return on Defuse or its unpublished exact effect. The evaluator must not interpret risk so broadly that it continuously neglects career progress. The separate main action is used to build real Output, Skill and Network when practical, even when risk mitigation consumes Energy.
 
-V3 separated **performance feedback** from safety: a healthy employee can still be underperforming. It reached L4 by month 24 in an interrupted local test, but needed better handling of workload and HR warnings. V3.1 strengthened those concerns and completed the entire game. V3.2 shortened the Skills and focused on new achievements rather than repeated reporting. Its early elimination showed that the concise core dropped too much emphasis on financial continuity.
+## Why no runtime script
+The submission format allows optional `script/` resources, but the published simulation interface restricts game interaction to five official MCP tools and does not establish that Skills may execute arbitrary Python during evaluation. A script that cannot reliably execute cannot enforce decisions. This V5 candidate therefore implements crisis evaluation directly as an actionable Skill procedure with no executable files or unverified dependencies. Team-owned log analysis scripts may be used **offline** for development and must never access engine internals or manipulate run artifacts.
 
-V4 retains the compact structure and outcome-led thinking of v3.2 while restoring the full range of long-term viability checks and the performance-feedback continuity of v2/v3.
+## Reliability and token design
+The agent loads all Skills once, observes after actions, checks cost against remaining Energy, makes no unsupported tool calls and uses one brief reason per action. It avoids repeatedly printing menus, explaining every choice and expanding a full run transcript during play. This targets unnecessary output but cannot guarantee lower input-context consumption. It completes the run unless the official simulation ends, rather than stopping at an arbitrary month.
 
-## How decisions are selected
-
-For each offered choice, assess in order:
-
-1. Is there a serious immediate or accumulated threat to employment, solvency, wellbeing or professional trust?
-2. What are the expected continuing workload and expense consequences?
-3. What tangible contribution, technical capability or relationship improvement can realistically follow?
-4. Does this address actual current needs and formal manager feedback?
-
-Urgent vulnerabilities warrant proportionate intervention; temporary manageable costs are acceptable where the professional benefit is compelling. Wealth is explicitly monitored because quarterly actions do not directly repair it. Skill, Network and Output are evaluated by their separate trajectories and feedback, not compared by raw value.
-
-Quarterly decisions first identify the likely *bottleneck*: insufficient delivered results, lacking opportunity or capabilities, resource constraints, insufficient recognition, strained relationships or accumulated risk. Reporting actual achievements is different from creating them. High-intensity work has published Health and Dignity costs and is best reserved for situations where extra output serves a concrete delivery need.
-
-## Token discipline and limitations
-
-Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months. A short run cannot establish full-horizon token efficiency, and the precise role of accumulated conversation context has not been isolated.
-
-The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4.1 is our strongest completed success; V4.3 was interrupted and V4.4 ended in elimination. V4.5 remains untested.
-
-## Completed V4 evidence and V4.1 refinements
-
-V4 completed 48 months at **L5** and scored **66.02/100**, with Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, risk-control contribution 8/10 and **48,926,209 tokens**. Reviews were C/B/B/B/B/B/A/A. In this run it chose **Apply for a key project in 15/16 quarters** and High-intensity work in ten. Network earned 6.17/10 points while Skill earned 13.5/15. An early optional personal expense with Wealth 1 was followed by Wealth dropping to zero.
-
-V4.1 does **not** replace the successful overall strategy. It improves the affordability check for small discretionary costs; recognises that advanced roles also need relationships and collaboration; and explicitly compares another career action before habitually adding a project. Network maintenance costs 1 Energy under the public rules and may usefully complement delivery. No fixed action frequency, score trigger or event-specific answer is prescribed.
-
-V4.4 loads all three Skills before gameplay and keeps event and quarterly guidance phase-specific. It uses the completed V4.1 run as its main benchmark and the partial V4.3 run as evidence about startup reliability and verbosity, not as a source of fixed game responses.
-
-## Completed-run evidence and V4.4 synthesis
-
-V4.1 completed all 48 months at L5 with **72.00/100**, Wealth 34.5, Skill 119, Network 51, final Health/Dignity 10/10 and full risk-control credit. It used **42,277,925 tokens** (42,209,368 input; 68,557 output), or about **880,790 per month**. Under the published token-efficiency formula, that would earn approximately **84.77/100** for this individual completed run. Most consumption was input context, so a short Skill alone cannot guarantee savings.
-
-V4.3 was interrupted in month 41 at L4, Health 9, Dignity 10, Skill 95, Network 36, Output 26 and Wealth 22. V4.1 at its month-41 snapshot was L4, Health 9, Dignity 10, Skill 98, Network 35, Output 26 and Wealth 24. Its three Skills were all loaded at startup and the partial run recorded no rejected game action. V4.3's transcript was approximately 234,646 characters / 37,963 words, whereas V4.1's *complete* transcript was about 142,914 characters / 23,182 words. The interrupted V4.3 ZIP has no official token-usage total, so its actual token spending and final score cannot be asserted.
-
-The two runs had different circumstances and varied energy allocations; action counts do not prove optimal choices or causal effects. V4.4 therefore retains V4.1's contextual trade-offs rather than prescribing action quotas, while adopting V4.3's mandatory one-time Skill loading and universal published Energy-cost check. It turns specific review feedback into sustained delivered work and discourages unproductive narration. The three agent Skills remain compact and include no named-event answers, unpublished score thresholds, memorised outcomes or fixed action sequences.
-
-## V4.4 postmortem and V4.5 reliability design
-
-The official V4.4 score report from a team-owned run recorded 57.39/100, eliminated at month 48 for a trust crisis; Level L5, Wealth 34.9, Skill 120, Network 49 and final Health/Dignity 7/7. Risk control contributed 0/10. The agent repeatedly chose High-intensity work (13 times) and never selected Defuse legacy risk. The successful V4.1 run selected High-intensity work twice and Defuse legacy risk 13 times. This is a difference in observed decisions, not proof of underlying causal mechanics or a universal optimal action count. Different game runs may offer different circumstances.
-
-The central fix is a **risk gate before spending the quarter's Energy**. Serious unresolved HR warnings, major workplace fallout, continuing professional exposure and risk from unsustainable commitments remain salient across quarters independent of visible wellbeing. With significant outstanding risk, the agent should ordinarily prioritise the published 2-Energy Defuse action over additional high-intensity work, preserving enough Energy to afford it. It must still respond proportionately to more urgent solvency, health and safety needs. A temporary positive update or one prudent story choice does not prove full risk resolution; likewise, the agent must not repeat Defuse blindly when concerns have genuinely subsided.
-
-Health recovery and Lay low and reduce risk have publicly stated wellbeing effects and are not documented substitutes for Defuse legacy risk. High-intensity work remains available when there is a specific deliverable and adequate managed capacity; good Health or a desire for Output alone do not justify it. Ordinary growth, managerial feedback, financial discipline and collaboration remain essential in stable periods. No named-event matching, numerical hidden threshold, fixed quarterly schedule or predetermined action quota is imposed.
-
-V4.4 used 39,543,278 total tokens (39,490,711 input and 52,567 output) against V4.1's 42,277,925; the published token-efficiency formula yields roughly 87.05 and 84.77 respectively for these individual runs. The instructions retain concise tool narration but cannot guarantee a lower future token count. V4.5 has not been tested.
+All specific event and outcome observations are confined to development reports, not hard-coded as runtime answer tables. No team-mode agents, hidden-state access, external services, fixed event replies or unverified thresholds are introduced.
