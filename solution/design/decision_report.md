@@ -1,4 +1,4 @@
-# V5 development decision report — fins house
+# V5.1 development decision report — fins house
 
 ## Method and primary objective
 The team compared publicly published rules and the **official outputs of its own local runs**. No source code or data from the simulator engine, installed packages, private events, internal databases or hidden state was inspected. The V5 objective is robust 48-month **completion**, followed by high sustained career score. This is motivated by the official scoring rule: Stage 1 uses the mean of three `quantitative_score` runs (80%), Skills design quality (10%), and token efficiency (10%). Early termination seriously damages career score and caps the token-efficiency term at 50, although the early-exit quantitative score is not necessarily zero.
@@ -47,6 +47,25 @@ V5 introduces **no executable scripts**: arbitrary skill-script execution is not
 ## Final pre-test V5 update: compact mental continuity
 
 Added an explicit four-field **internal decision log** shared conceptually by the three Skills: RISK (latest observed concern and mitigation status), SAFETY (cash/Health/Dignity and commitments), RESULT (unfinished versus completed work), and REVIEW (specific managerial improvement). It is refreshed after material events, at reviews and before each quarter. An attempt to Defuse risk is not treated as verified closure. This is an in-context instruction, not a persistent data file or a guarantee that the model retains old context indefinitely; missing information is not invented. It requires no additional tool or token-heavy narration. It preserves the existing principle of combining warranted risk mitigation with a productive main career action.
+
+## V5 local partial run — findings and resulting V5.1 decision
+
+The supplied `techarena-v5-month13.zip` contains the team's own official `observe` and `take_action` outputs through an **unacted month-15 event**, rather than only month 13. We analyzed those outputs, not simulator files, hidden data, event collections or source code.
+
+| Quarter end | Quarterly Energy selections | Main action | Observed career situation |
+| --- | --- | --- | --- |
+| M3 | Defuse (2), Health recovery (1) | Apply for key project | L1, early Skill/Output gains |
+| M6 | Health recovery (1), Defuse (2) | Apply for key project | C review, L1, manager asks for clearer results |
+| M9 | Defuse (2), Prepare report materials (1) | Apply for key project | Explicit HR warning that organisational risks have piled up |
+| M12 | Health recovery (1), Prepare report materials (1), Network maintenance (1) | Apply for key project | Second C review, still L1, manager warns about effort without results |
+
+The uploaded event stream includes 56 submitted `take_action` results, all with `success=true`, and 57 official observations. Four productive key-project choices were made, but Skill, Network and Output became effectively flat at the observed values **9, 3, 3**, with occasional dips and rebounds, for many subsequent months. The same-moment `status_updates` promising positive changes were not consistently reflected in *later observed status*. The team has no grounds to claim why this happened: perhaps the system applied other consequences or an unreported mechanic, but none is established, and we must not infer hidden formulae or inspect packages. It is also insufficient evidence to say V5 simply lacked career-oriented main actions.
+
+The agent's decision log mixed **review C / capability underperformance** with **HiddenRisk / organisational exposure**. These are different published failure directions. The first quarter's Defuse was justified by a single strained relationship and no explicit HR warning; later Defuse at M9 followed a clear accumulated-risk warning. Choosing Defuse with Energy did not displace the separate key-project main actions, but it did consume **6/12 total quarterly Energy**, leaving fewer chances for learning, reporting or networking. The agent seldom questioned why repeated main actions weren't translating into visible progress. The run's transcript was ~21,191 words through month 15, far above the preferred concise tool-loop style.
+
+**V5.1 changes (general, not event-specific):** (1) Treat trust risks and weak performance reviews separately, so credible material organisational cues trigger timely Defuse while poor reviews drive targeted career repair; (2) audit expected vs observed Skill/Network/Output and review outcomes at each quarter and change approaches when a repeated action fails to improve them; (3) support productive, bounded initiative when organisational risk is genuinely quiet, with careful Health/Dignity safeguards; (4) reduce repeated commentary. The script-free in-context four-field log remains, now including actual outcomes of recent actions.
+
+**No claim of optimality:** This is a partial run and an untested strategy revision; do not optimise on one scenario. Compare multiple independent runs and measure both 48-month survival and progression. If advertised positive effects repeatedly fail to appear in observations across new runs, document the reproducible official-tool evidence and ask organisers for clarification, without reading engine internals or asserting a hidden stat cap.
 
 ## Validation plan — do not claim success before trials
 First ensure three Skills load, manifest is valid and every Energy expenditure is affordable. Perform at least three independent complete runs if feasible; log official completion, crisis/termination reasons, reviews, first promotion months, final level, Wealth, Health/Dignity, Skill, Network, Output, quantitative score, risk-control points and token usage. Audit risk warnings and whether the agent acted at the **next available opportunity**, while comparing against the original and rerun V4.1 and V4.5. For any poor result, inspect only the team's official game outputs to identify an avoidable general decision weakness, not a named-event answer or hidden numerical threshold. Do not automatically abandon an otherwise valid run at a weak review; incomplete runs conceal late failure modes and waste comparative evidence.

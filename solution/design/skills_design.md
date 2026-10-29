@@ -1,4 +1,4 @@
-# V5 Skills design — fins house
+# V5.1 Skills design — fins house
 
 ## Objective and constraints
 A single JiuwenSwarm 0.2.4b3 agent navigates 48 months using only `new_game`, `observe`, `take_action`, `check_latest_logs`, and `show_employee_handbook`. The central design objective is to **avoid catastrophic employment or trust failure** while continuing sustainable performance and promotions. A completed run matters more than spectacular short-lived progress; however, repeated weak performance and financial decline can also cause early termination.
@@ -28,6 +28,13 @@ This is a repeatable decision rubric, **not** a numerical hidden-risk estimator.
 
 ## Why no runtime script
 The submission format allows optional `script/` resources, but the published simulation interface restricts game interaction to five official MCP tools and does not establish that Skills may execute arbitrary Python during evaluation. A script that cannot reliably execute cannot enforce decisions. This V5 candidate therefore implements crisis evaluation directly as an actionable Skill procedure with no executable files or unverified dependencies. Team-owned log analysis scripts may be used **offline** for development and must never access engine internals or manipulate run artifacts.
+
+## V5 partial-run postmortem and V5.1 modification
+The team's current-run transcript ZIP reached an observation in month 15. The model chose a key project at the first four quarterly main-action phases, but remained L1; months 6 and 12 yielded C reviews. It also spent 6 of its 12 quarterly Energy points on three Defuse actions. Month 9's explicitly accumulating HR risk was a strong reason for mitigation, whereas an early isolated relationship strain and later poor-performance feedback should not automatically be treated as proof of accumulated hidden organisational risk.
+
+A separate observation deserves attention: after early gains, Skill/Network/Output in the recorded visible status remained at or below 9/3/3 through the supplied run despite later options with advertised positive effects. Every submitted `take_action` succeeded, so the record does not establish a tool-call rejection. The reason for the non-increases is **not established** from permitted evidence; no unpublished stat cap or internal simulator behaviour is inferred. V5.1 therefore requires the agent to distinguish *advertised action effects* from *realised observed progress* and to change a repeatedly ineffective quarterly main action rather than simply claiming more projects guarantee advancement. It also distinguishes performance/capability failure from organisational/trust crisis when deciding whether Defuse is appropriate.
+
+The partial transcript contains roughly 21,000 words over 15 months, with repeated narration and reconsideration. V5.1 reiterates direct tool calls and minimal text, without claiming it can eliminate model-generated deliberation. This is a targeted change in decision priorities and follow-through, not a memorised response to observed event titles.
 
 ## Reliability and token design
 The agent loads all Skills once, observes after actions, checks cost against remaining Energy, makes no unsupported tool calls and uses one brief reason per action. It avoids repeatedly printing menus, explaining every choice and expanding a full run transcript during play. This targets unnecessary output but cannot guarantee lower input-context consumption. It completes the run unless the official simulation ends, rather than stopping at an arbitrary month.
