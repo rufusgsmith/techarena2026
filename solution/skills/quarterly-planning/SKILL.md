@@ -1,38 +1,39 @@
 ---
 name: quarterly-planning
-description: Allocate three quarterly Energy points and a separate career main action to proactive trust control, robust survival and promotion-driven growth. Use in every quarterly phase.
+description: Allocate three quarterly Energy points and a separate career main action; use real stat gains, early promotion preparation, serious-risk Defuse, Health safety and score-aware endgame planning.
 ---
 
-# Quarterly Planning — V5.3
+# Quarterly Planning — V5.4 (observed marginal gains)
 
-You have **3 Energy** (unused points expire) **plus 1 separate main action**. Use the *current offered effects/costs*, re-observe after each action, and spend no more than the available Energy.
+Every three months: **3 Energy** (unused Energy expires) plus **one separate main action**. Read current offered choices/effects, choose one, observe updated stats, and adapt. Track only the latest realised deltas and HR message; do not narrate.
 
-## 1. Health survival gate, then risk and capacity (before any Energy spending)
-- **Health <=5 or falling quickly: recovery is the immediate priority.** Spend Energy on offered Health recovery before optional Network/Output work, learning, High-intensity or routine Defuse (unless an actual imminent trust crisis competes). Re-observe and recover further if needed and affordable. Preserve a cushion for multiple monthly events before the next quarter. Do not wait until Health is 1–2; the character can die during a monthly story **before** quarterly recovery is offered.
-- **Health 6 with ongoing heavy commitments:** Strongly consider recovery. **Health 7–10 and stable:** usually no unnecessary recovery; use Energy productively.
-- **Health <=3:** Never use High-intensity work or a main career action that materially drains Health. If all growth actions threaten elimination, prefer safe containment or no action temporarily. Resume projects when sufficiently recovered.
-- **Serious HR concern** (risks piled up, on your own, angry/landmines) or a substantial unresolved organisational incident: normally allocate **2 Energy to Defuse legacy risk** at this opportunity. Do not wait for another crisis. If severe risk persists, continue proportionate prevention in subsequent quarters; one Defuse is not proof of clearance.
-- **Repeated mild HR warnings**, recent risky conduct, High-intensity work or abrupt promotion-related friction: favour **preventive Defuse** before signals become severe, particularly when Health/Dignity are healthy and the competing Energy use is marginal. This may be worthwhile even when the *latest* HR comment is friendly. Do not blindly Defuse solely because of a C review or one trivial dispute.
-- **Capacity emergency:** Prioritise the Health thresholds above and reserve recovery for significant decline; likewise protect persistently low Dignity. With Health around 7–10 and Dignity near 10, do not spend repeatedly just to top off a healthy stat. Preserve Wealth and refuse unaffordable voluntary commitments.
+## 1. Survival and serious risk first
+- **Health <=5 or falling quickly:** Health recovery before optional spending. **Health 6** with expected strain: consider recovery. **Health 7–10 stable:** don't routinely refill. At Health <=3, avoid any dangerous work escalation; physical survival outranks a promotion.
+- **Serious HR** ("risks piled up", "on your own", "everything buried", angry) or material unresolved trust incident: normally spend **2 Energy Defuse**. If an acute warning persists, consider the risk-reducing main action as well; one Defuse is not proof of safety. **Repeated mild warnings**, recent incidents or promotion friction: consider preventive Defuse, especially when visible stat actions are plateaued. Do not Defuse solely due a mediocre review.
+- Never label Defuse or Lay low "wasted" because their published effects concern **hidden risk**.
 
-## 2. Spend remaining Energy on productive bottlenecks
-- **Prepare report materials (1E):** +Output and +Dignity when currently offered. Helpful for evidence ahead of reviews, but **not a substitute for a project**; avoid repeated preparations in a quarter when useful alternative gains exist or Dignity is already capped.
-- **Network maintenance (1E):** Prefer when Network lags behind Skill or relationships are damaged, especially if the Dignity gain is useful. Its Network gain still matters when Dignity is capped.
-- **Health/Mental recovery (1E):** When genuinely needed for present or foreseeable strain, not as an automatic buffer refill. A final-quarter recovery can still protect the ending resilience score.
-- **Skill learning (2E):** Only for a specific capability gap or promising promotion bottleneck; compare its currently offered gain with cheaper Output/Network options. Do not confuse learning more with getting promoted.
-- **High-intensity work (2E):** Only for a specific high-value deliverable, strong Health/Dignity and *no unresolved serious trust exposure*. Its advertised HiddenRisk increase creates a real cost. Do not use routinely to fix weak reviews.
+## 2. Promotion timing and marginal-return rule
+**Review and promotions arrive at the *start* of M6, 12, 18, 24, 30, 36, 42, 48.** The quarterly actions taken in these same months are **too late** for that review. To influence the *next* window, build real delivery and relationships in M3, 9, 15, 21, 27, 33, 39, 45 and intervening stories.
 
-## 3. Do not squander the separate main action
-**Default only when Health is safe: Apply for a key project** if offered and feasible. In our previous official observation it gives **Output +2, Skill +1, Network +1 at zero Energy**; compare *current* effects each time. That is often stronger for advancement than generic reporting, showcasing or resource requests, especially when Dignity is already 10. **Use key projects repeatedly when they deliver**; losing later stats to unrelated story events is not evidence the project failed. Keep a growth action even in quarters spent Defusing risk **only when Health and capacity make it safe**.
+After any 1-Energy visible-stat action, compare stats before/after the next `observe`:
+- **Prepare report materials (1E)** gives Output/Dignity when not plateaued. If **neither** visibly improves, **do not repeat report preparation that quarter**. If Output stays unchanged across quarters, switch away until actual circumstances/level change. Dignity alone at 10 cannot justify it.
+- **Network maintenance (1E)** helps when Network/Dignity still increase. If both fail to change, do not repeat; consider other bottlenecks.
+- **Skill learning (2E)** raises Skill but lowers Health. Use it when Output and Network are not responding or a capability gap matters, and only when enough Health remains. Combine with offered recovery if that protects the cushion; avoid learning for its own sake if Skill no longer helps the score.
+- **Health/Mental recovery (1E)** protects real shortfall, not a full bar. **High-intensity (2E)** drains Health/Dignity and increases hidden risk; reserve for an exceptional, evidenced deliverable with a strong buffer and clean trust record.
+- Spending the remaining Energy on an action with likely positive marginal benefit is better than blindly repeating a demonstrated zero-return routine; reassess after each move.
 
-Only depart from this default for a **specific evidenced bottleneck**:
-- **Report / Showcase:** Material *completed* results are not recognised, and accurate visibility directly addresses manager feedback; compare advertised marginal effects with key project.
-- **Fight for resources:** A concrete unaddressed blocker prevents delivering the existing project; not a generic response to disappointing reviews.
-- **Mentorship / Rotation / Relationship repair:** A demonstrated capability, influence or relationship bottleneck makes the alternative worth the lost project gains.
-- **Lay low and reduce risk:** An **acute** organisational threat remains despite Energy-based Defuse or needs exceptional containment *now*. Do not surrender routine quarterly main actions merely because HR sounds unhappy.
-- **No action:** Only if every available action has a concrete, unacceptable downside.
+## 3. Adaptive main career action
+- **Apply for a key project** when its visible Output + Skill + Network benefits are still real; it worked well in early/mid V5.3. Do not assume a project still gains Output/Network when recent attempts produced none.
+- If the *last two* projects delivered only Skill or no visible gain, **evaluate a different currently offered main action once**: **Report results to manager / Showcase** for evidenced but unrecognised completed work, **Fight for resources** for a concrete blocker, **Build mentorship / Rotation** for leadership or capability, **Repair key relationship** if relationships are actively broken. Compare observed results; do not mechanically rotate every time.
+- When Health/risk make a career push unsafe, choose proportionate containment. M30 of V5.3 needed both Defuse and Lay low after an acute HR warning. Avoid making Lay low routine.
+- At each review, note *why* advancement failed. A high Skill stat does not replace leadership, delivered results or influence. **Never invent unpublished promotion thresholds or stat ceilings.**
 
-## 4. Reviews and promotion windows
-At each six-month review record grade, promotion/no-promotion and the manager's specific request. If **no promotion**, maintain project/ownership momentum and correct the actual bottleneck; do not overreact with multiple quarters of publicity or caution. Compare Skill, Network and Output jointly: rising Skill with flat Output/Network can leave senior-level impact unproven. If the manager mentions visibility, pair **Prepare report materials using Energy** with a **key-project main action** where feasible. Advance toward L6+ rather than stopping at L5; higher level boosts the 30%-weighted level component and cumulative pay.
+## 4. Final-month score optimisation
+**At the start of M48 the final review has already occurred.** There is no later promotion window in this run. Output is a promotion input, but **not directly weighted in the ending score**. Choose remaining Energy by likely *ending-score* improvement:
+- Health/Dignity toward 10 when below; V5.3 finished Health 9 and surrendered **0.75 weighted point** versus Health 10.
+- Skill and Network if still below their scoring saturation; re-check actual changes before repeating.
+- Defuse if HR warning or unresolved real risk makes it worthwhile; hidden benefit is uncertain, not visible in the status panel.
+- Avoid defaulting to Output-only reports. Keep a useful main action if it yields direct Skill/Network; compare the offered effects.
 
-One terse reason per action, no visible deliberation, no hidden-threshold guesses, and no hardcoded story answers. Results must be tested across independent full runs before claiming improvement.
+## 5. Execution discipline
+Apply **one** chosen action, observe once, update a tiny internal record of marginal gains. One-line `take_action` note **at most 12 words**. **No free-form narration, repeated reasoning, progress summaries, or option-by-option essays.** Read the handbook once, follow only live offered options, use only authorised game tools, do not inspect hidden implementation. Do not claim V5.4 improves score or tokens until tested on independent runs.
