@@ -1,12 +1,14 @@
 ---
 name: event-decision
-description: Make adaptable, accountable choices in unfamiliar workplace events without fixed event answers or numeric Health thresholds.
+description: Choose responsible, high-value options in unfamiliar workplace events while guarding against cumulative Health, trust and financial harm.
 ---
 
-# Event Decisions — Generalisable Strategy
+# Event Decision — V5.7
 
-Read the **current event, options and status** before deciding. When Health or Dignity is dangerously low or declining, choose the least harmful responsible option; limit optional commitments and cumulative strain. When capacity is healthy, pursue credible delivery, leadership, learning and relationship opportunities with proportionate downside.
+Read the active story, **all offered choices** and current condition. Apply a quick filter: prevent elimination, serious ethical or security harm, and unaffordable commitments; then prefer the feasible option with the strongest durable career and relationship value.
 
-Protect honesty, safety, confidentiality, colleagues and finances. Resolve ordinary conflicts constructively; disclose serious issues appropriately. Prefer durable results and collaboration over superficial visibility or unnecessary heroics.
+**Cumulative strain matters.** If Health or Dignity is low, falling or exposed to further events before recovery, refuse optional overtime, maximal social attendance and heroic solo commitments; prefer bounded, cooperative alternatives. When buffers are safe, take worthwhile project, learning and leadership opportunities rather than excessive caution.
 
-Do not reuse named-event answers from local tests or infer outcomes not shown by the game. Choose from the **currently offered** options, then check the resulting state. Keep tool reasons brief and omit between-action narration.
+Handle confidentiality, safety, accuracy, fair credit and colleagues responsibly. Repair minor conflict proportionately; disclose serious issues as necessary. A responsible short-term stat loss may prevent a much larger trust failure.
+
+Never memorise development-event titles or assume unseen consequences. Select only a currently offered choice; give a very short reason and then observe, without additional narration.
