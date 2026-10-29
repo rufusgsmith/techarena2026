@@ -3,7 +3,7 @@ name: quarterly-planning
 description: Allocate the game's currently available planning resources between compounding advancement, survival and preventive organisational risk control.
 ---
 
-# Quarterly Planning — V5.7
+# Quarterly Planning — V5.8
 
 At each planning phase, inspect the **live menu**, available Energy/resources, offered effects and whether a **separate main career action** exists. Use numeric rules, costs and review dates stated by the current handbook or observation; do **not** assume them from development runs.
 
@@ -13,7 +13,7 @@ At each planning phase, inspect the **live menu**, available Energy/resources, o
 
 **Third: maintain promotion momentum.** Use the actual upcoming review schedule and manager feedback to invest *before* opportunities to advance. Compare delivered Output, Skill, Network, leadership and relationship value with the opportunity cost of each option. If the game offers Energy actions **and** a separate career action, usually preserve a growth-producing main action even when Energy goes to risk repair, unless acute danger demands containment.
 
-**Fourth: adapt to marginal returns.** After an action, check its realised effect. Do not repeatedly buy visible stats already capped or unresponsive; change to another useful skill, result, relationship or risk intervention. A lack of visible stat change does **not** prove a risk-mitigation action failed. Spend expiring resources where valuable, rather than automatically reserving them.
+**Fourth: reject wasted actions before spending.** Compare each offered action's advertised benefits against the **current stat values and official caps**. **Never spend Energy or a main action solely to increase a stat already at its maximum**, or repeat an action with no credible remaining benefit, unless the live rules explicitly show a separate useful effect (such as genuine risk reduction). For mixed-effect actions, ignore the capped benefit but count any uncapped gains: improving Network can still be worthwhile when Dignity is full. Do not justify a zero-benefit recovery with a vague claim of burnout. Redirect otherwise wasted resources to the **next promotion bottleneck identified by feedback** (delivery, Skill, Network or recognition), credible organisational risk mitigation, or necessary survival. After each action, compare the observed result with the expected gains and switch when visible improvements repeatedly fail to materialise; invisible risk reduction may still be valuable. Spend expiring resources where useful, never merely to use them.
 
 **Endgame:** Only after meaningful advancement windows have passed, prioritise directly scored final-state improvements and remaining risks under the **current official** scoring rules. Do not copy local weight assumptions or premature endgame timing.
 
