@@ -3,11 +3,11 @@ name: quarterly-planning
 description: Allocate quarterly Energy and career actions against survival, unresolved HR exposure, actual promotion bottlenecks and marginal gains.
 ---
 
-# Quarterly Planning — V6
+# Quarterly Planning — V6.2 (Runway-Aware)
 
 Read **current** available actions, their costs/effects, remaining Energy, stats, official rules and latest feedback. Consult the compact current-run ledger if available. Use only published or live numeric values, not inferred hidden thresholds.
 
-**1. Avoid elimination.** If the Health, Dignity or cash buffer is unsafe against likely events before recovery, protect it. Otherwise do not spend on elective recovery merely to reach the maximum: a comfortably high buffer usually frees resources for career progression or serious risk repair.
+**1. Avoid elimination.** Judge Health, Dignity and cash against the *runway to the next recovery opportunity*, not just the next event: several decisions may drain resources before quarterly Energy returns. Use recent observed losses and current commitments to judge whether a modest extra cushion is worth its opportunity cost. Recover if that runway looks unsafe, and avoid elective high-intensity work that would erase a needed cushion. Otherwise do not top up merely to reach the maximum: a comfortably high buffer frees resources for career progression or serious risk repair.
 
 **2. Mitigate credible unresolved risk.** Review serious incidents, severe or repeated HR warnings, and *mitigation since those signals*. If significant exposure is still unaddressed, select an affordable, explicitly offered risk-reduction action at the next safe opportunity. Do not pile on optional high-risk work while exposed. Later positive HR comments alone do not cancel the warning; equally, one weak performance review is not a trust crisis. After mitigation, watch subsequent evidence and stop repeatedly defusing when genuinely stable.
 
