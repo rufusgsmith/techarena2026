@@ -24,6 +24,10 @@ The supporting Python script is at skills/career-survival-core/script/run_memory
 
 The organisers clarified in Discord that Skill scripts can keep a data file between calls within one run. However the published game interface documents five MCP game tools and does not prove that the pinned agent has an authorised shell/Python executor. Script use is explicitly optional: use it only if such an executor and writable run workspace are actually provided. Otherwise maintain a minimal in-context ledger without extra tool calls. Never invent a command tool or depend on file memory for correct decisions.
 
+## V6.1 surgical refinement
+
+A completed V6 development run reached L5 and survived 48 months with quantitative score 70.50. It still repeated the key-project main action every quarter, occasionally invested in high-intensity Output after serious risk signals, and deferred material factual corrections in late workplace events. V6.1 preserves the V6 architecture and adds only tie-break guidance: compare repeated projects with recognition and relationship actions, recheck warning recurrence before elective intensity, and make timely, evidence-based factual corrections. It does not prescribe fixed choices for any named event.
+
 ## Decision sequence
 
 1. Observe the current authorised game state and action menu.
