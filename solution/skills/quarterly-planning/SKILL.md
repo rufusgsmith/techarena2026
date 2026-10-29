@@ -7,7 +7,7 @@ description: Allocate the game's currently available planning resources between 
 
 At each planning phase, inspect the **live menu**, available Energy/resources, offered effects and whether a **separate main career action** exists. Use numeric rules, costs and review dates stated by the current handbook or observation; do **not** assume them from development runs.
 
-**First: avoid irreversible failure.** Recover Health/Dignity or preserve cash when the current buffer is unsafe for likely upcoming events; otherwise stop topping up resources merely because they are below maximum. Several story choices may occur before the next recovery opportunity.
+**First: avoid irreversible failure, not all wear and tear.** Recover Health/Dignity or preserve cash when the buffer is unsafe for likely upcoming events; several story choices may occur before the next chance to recover. **When Health/Dignity are high or maxed, skip elective recovery** even if not entirely full, unless specific current evidence indicates a survival threat or another independent useful effect. Route that Energy toward career advancement or credible risk mitigation instead.
 
 **Second: act on credible organisational risk.** Serious incidents, repeated HR warnings or unresolved harmful behaviour call for timely mitigation. If serious warnings recur and an affordable risk-reduction option exists, use it at the next safe opportunity rather than indefinitely deferring for growth. One reassuring message or one mitigation action is not proof of clearance. Conversely, a weak performance review alone is not evidence of a trust crisis. Avoid needless high-risk work when risk is accumulating; resume productive investment when credible evidence shows stability.
 
