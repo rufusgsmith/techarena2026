@@ -1,20 +1,20 @@
 ---
 name: quarterly-planning
-description: Allocate available career-planning resources dynamically for advancement, survival and organisational risk control in any valid game scenario.
+description: Allocate the game's currently available planning resources between compounding advancement, survival and preventive organisational risk control.
 ---
 
-# Quarterly Planning — Generalisable Strategy
+# Quarterly Planning — V5.7
 
-Read the **current planning menu**, available Energy, any separate career actions, their advertised costs and effects. Do not assume fixed quantities, timings, effects or options from local runs.
+At each planning phase, inspect the **live menu**, available Energy/resources, offered effects and whether a **separate main career action** exists. Do not assume development-run quantities, costs, action labels, caps or review dates.
 
-**Safety first when threatened:** Restore Health or Dignity when the current buffer is inadequate for foreseeable events. Preserve resources for urgent recovery; avoid needless top-ups when already safe.
+**First: avoid irreversible failure.** Recover Health/Dignity or preserve cash when the current buffer is unsafe for likely upcoming events; otherwise stop topping up resources merely because they are below maximum. Several story choices may occur before the next recovery opportunity.
 
-**Reduce accumulating organisational risk:** Use available preventive or repairing actions when HR feedback or unresolved incidents indicate substantial exposure. Weigh these against career returns; avoid actions that add hidden risk without compelling benefit.
+**Second: act on credible organisational risk.** Serious incidents, repeated HR warnings or unresolved harmful behaviour merit a timely offered mitigation action, even when its benefit is not visible in ordinary stats. One reassuring message or one mitigation action is not proof of clearance. Conversely, a weak performance review alone is not evidence of a trust crisis. Avoid needless high-risk work when risk is already accumulating.
 
-**Build compounding advancement:** Ahead of upcoming reviews, invest in credible delivery, capability, influence and relationships. Choose the highest-value feasible career opportunities according to current feedback and **realised marginal gains**. If Output, Network or another stat stops improving, evaluate different options instead of repeating a familiar project or report action.
+**Third: maintain promotion momentum.** Use the actual upcoming review schedule and manager feedback to invest *before* opportunities to advance. Compare delivered Output, Skill, Network, leadership and relationship value with the opportunity cost of each option. If the game offers Energy actions **and** a separate career action, usually preserve a growth-producing main action even when Energy goes to risk repair, unless an acute danger demands containment.
 
-**Adapt spending:** After each action, compare the observed result with its cost. Avoid wasted resources on capped stats or repeated ineffective actions, but recognise that risk-reduction benefits may not be visible immediately.
+**Fourth: adapt to marginal returns.** After an action, check its realised effect. Do not repeatedly buy visible stats already capped or unresponsive; change to another useful skill, result, relationship or risk intervention. A lack of visible stat change does **not** prove a risk-mitigation action failed. Spend expiring resources where valuable, rather than automatically reserving them.
 
-**Endgame:** When no meaningful advancement opportunity remains, focus on directly scored outcomes and survival according to the **current official scoring rules**; never assume weights or saturations from development runs.
+**Endgame:** Only after meaningful advancement windows have passed, prioritise directly scored final-state improvements and remaining risks under the **current official** scoring rules. Do not copy local weight assumptions or premature endgame timing.
 
-Use short action reasons, observe before subsequent choices, and avoid repetitive deliberation and commentary. Never inspect hidden implementation or assume predetermined promotion thresholds.
+Use one offered choice at a time, re-observe before acting again, and keep action reasons short. Avoid redundant observations, verbose deliberation and routine log inspection.
