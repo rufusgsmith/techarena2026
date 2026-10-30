@@ -8,11 +8,11 @@
 
 ## 0. Read this before editing anything
 
-This was an intensive, iterative project with many turns, branches, partial simulations, completed evaluations and genuine disappointments. Josh and the assistant spent roughly two days iterating, with Josh estimating about **$25 in testing credits** spent over the process. The objective finally changed from "squeeze out the highest possible single score" to **"retain near-70 quality while avoiding a catastrophic run"**, particularly because the external evaluation may involve **three separate runs**. The team's expressed view is that a slightly lower-scoring but safer candidate is preferable to a spectacular best run paired with failure in another attempt.
+This was an intensive, iterative project with many turns, branches, partial simulations, completed evaluations and genuine disappointments. Josh and the assistant spent roughly two days iterating, with Josh estimating about **$25 in testing credits** spent over the process. The objective finally changed from "squeeze out the highest possible single score" to **"retain near-70 quality while avoiding a catastrophic run"**, because one catastrophic evaluation would be undesirable. **Important official-rule clarification (checked 30 October 2026): TechArena has three SUBMISSION ROUNDS, and the highest officially awarded score across those rounds counts. This does not establish that any individual submission is scored by averaging three simulator runs.** Josh's risk-conscious preference remains valid as a design choice, but should not be mistaken for a verified competition scoring formula.
 
 **What is established:** one complete **68.87/100** run of the final policy reached **L5**, completed all 48 months, ended at **Health 10, Dignity 10, Skill 108, Network 37, Output 30, Wealth 36.8 and final hidden risk 0**, and recorded **no old-landmines explosions**. The agent's logged decisions included **Apply for a key project in all 16 quarters**, **no High-intensity work**, **5 Defuse legacy risk** choices, **6 Health recovery**, **11 Network maintenance**, and **21 Prepare report materials**. This result is excellent evidence that the policy *can* succeed.
 
-**What is not established:** we have **not** observed three independent complete runs of this precise final version, nor established a failure rate or expected score. Treat "probably most consistent" and "realistically near 70" as **Josh's reasoned preference**, supported by its balanced behaviour, **not a guaranteed statistical property**. Early Health *did* reach **2** and later recover; HR *did* issue severe warnings at times. This is a *resilient*, not invulnerable, run.
+**What is not established:** we have **not** observed multiple independent complete runs of this precise final version, nor established a failure rate or expected score. Treat "probably most consistent" and "realistically near 70" as **Josh's reasoned preference**, supported by its balanced behaviour, **not a guaranteed statistical property**. Early Health *did* reach **2** and later recover; HR *did* issue severe warnings at times. This is a *resilient*, not invulnerable, run.
 
 **Non-negotiable preservation rule:** Keep the tested `solution/` tree unchanged on the FINAL branch. Historical `solution/README.md` and `solution/design/` reports document the earlier moment when V4.1 was untested. They are retained as provenance; this `docs/` handover is the current overview. Do not put lengthy background material into any agent SKILL.md.
 
@@ -79,9 +79,9 @@ This was the broadest exploratory family. The recurring question was: *How do we
 - `josh/strategy-v4-1-minimal-risk-guard`: small additive risk wording.
 - `josh/strategy-v4-1-career-persistent-risk`: strengthened the instruction to treat accumulating HR warnings as unresolved even when visible stats look good. The model **still** chose High-intensity work under warnings, chose another key project through escalating danger, and triggered a landmine explosion **by Month 18**; at that point it was only **L2** with a C review. "Prioritise proportionate risk reduction" was too ambiguous for the model as written. The attempt was abandoned.
 
-### Hail Mary: radically simpler, but too defensive
+### Simplified-rules experiment: shorter instructions, but too defensive
 
-Josh correctly challenged whether our long, multi-comma prompts had overcomplicated choices for the actual, relatively small agent model. We made `josh/hail-mary-simple-rules` from the career-focused V4.1 family. Three Skill files went from approximately **1,128 words to 454**, and the manifest became more direct. It issued explicit rules: recover Health at low values, Defuse serious/repeated HR, avoid High-intensity work at low Health or high risk, and choose **Lay low** when danger remained serious.
+Josh correctly challenged whether our long, multi-comma prompts had overcomplicated choices for the actual, relatively small agent model. We made `josh/simplified-rules-experiment` from the career-focused V4.1 family. Three Skill files went from approximately **1,128 words to 454**, and the manifest became more direct. It issued explicit rules: recover Health at low values, Defuse serious/repeated HR, avoid High-intensity work at low Health or high risk, and choose **Lay low** when danger remained serious.
 
 The early result appeared promising: **L3 at Month 18, B review, Health 9, Dignity 9, HR positive**—matching our career-focused benchmark on promotion timing. But a Month 18 High-intensity action was followed by escalating HR at Months 19–21 and an **old-landmines explosion at Month 21**, dropping Output sharply (about **16 → 6**). The agent then appropriately spent Energy on **Defuse**, but **also chose Lay low and reduce risk for its *separate main action***. By Month 24 it had a **D review** and remained L3. It had reduced risk by giving up career progress.
 
@@ -113,7 +113,7 @@ The branch `josh/final-evidence-backed-v4-1` produced a completed **68.87/100** 
 | V6 best | Yes, raw full log reviewed | **70.50**, L5 | Strong Network and Skill, risk 2 |
 | Other completed V6 | Yes | **52.87** / **58.08** | Cost of bad risk/career trade-offs |
 | Various short V6 tests | No | **22.34**, **23.99**, **26.99**, etc. | Health 0 elimination |
-| Hail Mary | Continued to M24, no complete score supplied | L3, D review | Overly defensive after a bomb |
+| Simplified-rules experiment | Continued to M24, no complete score supplied | L3, D review | Overly defensive after a bomb |
 | **Final evidence-backed V4.1** | **Yes, raw full log** | **68.87**, L5 | **Recommended for now**; ending risk 0, no explosion |
 
 Scores are emulator-run observations, **not official competition leaderboard results**. Different event sequences and state histories limit causal inference. Not every branch has a traceable, full score report preserved in the repo.
@@ -149,12 +149,12 @@ Scores are emulator-run observations, **not official competition leaderboard res
 **Keep the agent cognitively light**
 - One agent, three phase-specific Skills, one short decision reason, no repetitive narration.
 - No event-answer memorisation, hidden-mechanics guessing, excessive nested conditions, giant decision ledger, or optional local-memory tool if the environment does not expose one.
-- The **tested final quarterly Skill has ~612 words**, not the 189-word Hail Mary version. The lesson is **clear prioritisation over sheer brevity**.
+- The **tested final quarterly Skill has ~612 words**, not the 189-word simplified-rules experiment version. The lesson is **clear prioritisation over sheer brevity**.
 - Preserve the strategy that generated results rather than moving every time a run has a bad month.
 
 ## 5. Why Josh is handing this off
 
-Josh is travelling to **Warwick** and stepping back from active iteration. Rufus will use Claude to understand the code, rationale and branch history and manage the remaining submission work. **Josh's final preference is the tested `josh/FINAL-RECOMMENDED` branch, even though it scored 68.87 rather than the highest one-off 72.00.** He prefers the observed combination of career progress, controlled risk, lack of HR explosions, and full survival. That preference reflects **a risk-conscious view of a possible three-run evaluation**. The project is not a claim that this agent is provably the most consistent.
+Josh is travelling to **Warwick** and stepping back from active iteration. Rufus will use Claude to understand the code, rationale and branch history and manage the remaining submission work. **Josh's final preference is the tested `josh/FINAL-RECOMMENDED` branch, even though it scored 68.87 rather than the highest one-off 72.00.** He prefers the observed combination of career progress, controlled risk, lack of HR explosions, and full survival. That preference reflects a risk-conscious approach to unseen scenarios, not a claim that official scoring averages three runs. **The actual published leaderboard uses each team's highest officially awarded score across the three submission rounds.** The project is not a claim that this agent is provably the most consistent.
 
 ## 6. What Rufus / Claude should do next — and what NOT to do
 
