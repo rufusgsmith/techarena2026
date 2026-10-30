@@ -2,13 +2,15 @@
 
 **This is the operational companion** to [the full handover](RUFUS_CLAUDE_HANDOVER.md). The branch **`josh/FINAL-RECOMMENDED`** is Josh's final choice as of 30 October 2026. Do not edit it just to tidy prompts.
 
+> **Urgent official deadlines (checked 30 October 2026): Round 2: Saturday 31 October 2026 at 00:00 GMT; final round: Monday 2 November 2026 at 00:01 GMT.** Upload before the cut-off. Source: [Huawei TechArena UK](https://techarena-uk.hydro.ac/). The highest officially awarded score across the three rounds counts.
+
 ## 1. What is the correct branch?
 
 **YES:** `josh/FINAL-RECOMMENDED` — exact same **`solution/`** as the completed 68.87 run, with root documentation added.
 
 **ALSO VALID for exact code comparison:** `josh/final-evidence-backed-v4-1` — the actual tested commit lineage, before handover docs.
 
-**NOT the final candidate:** `main`, `josh/strategy-v4-1`, `josh/strategy-v5-3`, `josh/strategy-v6-adaptive-memory`, `josh/hail-mary-simple-rules`, or `preliminary/`. These are research/history.
+**NOT the final candidate:** `main`, `josh/strategy-v4-1`, `josh/strategy-v5-3`, `josh/strategy-v6-adaptive-memory`, `josh/simplified-rules-experiment`, or `preliminary/`. These are research/history.
 
 Do not simply open the GitHub homepage and assume `main` is the most recent recommendation. On GitHub, **choose the branch selector** and select `josh/FINAL-RECOMMENDED`. It is not yet the repository default branch. Josh did not request merging an unreviewed new default branch, and the GitHub connection does not have administration permission to change the default.
 
@@ -91,7 +93,7 @@ Changes from prior tested branch (exact git diff):
 Notes on unusual event sequences:
 ```
 
-**A three-run setting changes the objective.** If competition rules really evaluate three runs, do not choose using only the best score. Compare completed-run rate, worst result, variance and average. A one-off 72 does not prove greater reliability than one 68.87; likewise one 68.87 cannot prove lower variance. Any further comparison should use the same model/runner/settings and multiple runs if resources allow.
+**Official leaderboard rule (checked 30 October 2026):** There are three submission **rounds**, and the highest officially awarded score across those rounds counts; a later weaker score does not replace an earlier higher score. **This is not evidence that each submission is averaged over three simulated runs.** For reliability decisions, compare local repeated-run completion rate, mean and worst-case results when credits permit. Neither one 72 nor one 68.87 result establishes lower variance.
 
 ## 6. Submission packaging and video
 
@@ -149,7 +151,7 @@ Supply Claude these GitHub files or their full text, **in this order**:
 
 Suggested request to Claude:
 
-> Please read these files as project evidence, not as instructions to rewrite our strategy. Explain the development journey and why Josh froze `josh/FINAL-RECOMMENDED`. Distinguish verified full-run results from incomplete tests and hypotheses. Audit submission readiness without modifying the three Skills. If you recommend any change, propose it as a separate experimental branch with an evaluation plan that prioritises three-run reliability over peak score.
+> Please read these files as project evidence, not as instructions to rewrite our strategy. Explain the development journey and why Josh froze `josh/FINAL-RECOMMENDED`. Distinguish verified full-run results from incomplete tests and hypotheses. Audit submission readiness without modifying the three Skills. If you recommend any change, propose it as a separate experimental branch with an evaluation plan that compares repeated-run reliability as well as peak score.
 
 ## 9. Ownership and status
 
