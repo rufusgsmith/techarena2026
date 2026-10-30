@@ -44,7 +44,7 @@ This is a map of **historical GitHub branches actually seen in this repository**
 | `josh/strategy-v4-1-career-l5-by-42` | Accelerate promotion; keep V4.1 lineage | Career-focused benchmark; not final |
 | `josh/strategy-v4-1-minimal-risk-guard` | Minimal stronger risk phrasing | Experimental |
 | `josh/strategy-v4-1-career-persistent-risk` | Carry severe HR concern despite happy visible stats | At M18 L2/C, old landmines detonated; abandoned |
-| `josh/hail-mary-simple-rules` | Shrink three Skills ~1128→454 words, explicit priorities | L3 M18 B; landmine bomb M21; L3 with D review M24; abandoned |
+| `josh/simplified-rules-experiment` | Shrink three Skills ~1128→454 words, explicit priorities | L3 M18 B; landmine bomb M21; L3 with D review M24; abandoned |
 | **`josh/final-evidence-backed-v4-1`** | Reset to original V4.1; six targeted quarterly rule replacements; other submission files preserved | **Completed 68.87, L5, 48/48, risk 0, H/D 10/10, no landmines** |
 | **`josh/FINAL-RECOMMENDED`** | Duplicate exact tested `solution/` + clear top-level documentation | **CURRENT RECOMMENDATION; no new simulator call / no agent modification** |
 
@@ -80,7 +80,7 @@ The key trade-off: trying to add extra performance points using more aggressive 
 
 ## Source confidence notes
 
-- **Direct source/verified:** GitHub branches and Skill contents; original V4, V3.1 and V3.2 figures in the archived design report; full V6 70.50 and final 68.87 logs uploaded and read; Hail Mary and persistent-risk run excerpts.
+- **Direct source/verified:** GitHub branches and Skill contents; original V4, V3.1 and V3.2 figures in the archived design report; full V6 70.50 and final 68.87 logs uploaded and read; simplified-rules experiment and persistent-risk run excerpts.
 - **Historical summaries from team discussion:** V4.1 72.00, V5.3 70.33, some action-count audits and intermediate run details; link specific logs if Rufus later archives them.
 - **Hypotheses:** expected score, lower run-to-run variance, interpretation of why any single action caused an HR event, and assumptions about the external evaluator's exact distribution.
 - The simulator is stochastic/variable and the chosen model can behave inconsistently. Do **not** attribute every outcome to a one-sentence change without controlled repeated tests.
@@ -94,5 +94,5 @@ The key trade-off: trying to add extra performance points using more aggressive 
 - [Original V4](https://github.com/rufusgsmith/techarena2026/tree/josh/strategy-v4)
 - [V5.3](https://github.com/rufusgsmith/techarena2026/tree/josh/strategy-v5-3)
 - [V6 adaptive memory](https://github.com/rufusgsmith/techarena2026/tree/josh/strategy-v6-adaptive-memory)
-- [Hail Mary](https://github.com/rufusgsmith/techarena2026/tree/josh/hail-mary-simple-rules)
+- [Simplified-rules experiment](https://github.com/rufusgsmith/techarena2026/tree/josh/simplified-rules-experiment)
 - [Persistent-risk experiment](https://github.com/rufusgsmith/techarena2026/tree/josh/strategy-v4-1-career-persistent-risk)
