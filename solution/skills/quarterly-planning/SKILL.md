@@ -34,4 +34,4 @@ Spend useful affordable Energy, but do not spend it merely to exhaust the budget
 - **Repair a key relationship:** Restore collaboration when a strained relationship threatens useful work.
 - **Lay low and reduce risk:** Stabilise genuinely dangerous workload or organisational exposure.
 
-Use six-month reviews to correct specific weaknesses; after solid reviews without advancement, seek greater impact and influence. Repeat a project when genuinely best, not by habit; do not force variety. Preserve financial and physical capacity. End with one concise reason, not narration.
+Aim for Level 5 by Month 42: use each review to target the actual promotion bottleneck and pursue greater impact when progression stalls. Repeat a project when genuinely best, not by habit; do not force variety. During the climb, maintain safe Health, Dignity and finances without unnecessary top-ups; after reaching Level 5 or near the end, restore Health and Dignity towards their caps. End with one concise reason, not narration.
