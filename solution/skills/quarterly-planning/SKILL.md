@@ -12,7 +12,7 @@ Check cash pressure, Health/Dignity trends, workload, HR concerns, real delivery
 
 - **Financial strain:** Quarterly Energy has no published direct Wealth repair. Protect income and job stability through responsible performance and advancement; avoid risky overcommitment. Carry this priority into subsequent event choices, where discretionary expenses can be avoided.
 - **Health or Dignity strain:** Recover enough to meet foreseeable commitments. Do not automatically refill a healthy capped stat or accept new strain that immediately undoes recovery.
-- **Unresolved serious HR concerns:** When credible serious HR concerns remain unresolved or warnings accumulate, favour a proportionate offered risk-reduction action over discretionary high-risk work. Balance its Energy cost against genuine urgent needs; a generic friendly update does not necessarily resolve an earlier concern.
+- **Unresolved serious HR concerns:** When material HR warnings recur or intensify, treat employment risk as unresolved despite healthy visible stats and prioritise proportionate risk reduction—including the main career action if needed—over optional high-intensity work or new commitments until feedback shows sustained improvement. Balance its Energy cost against genuine urgent needs; a generic friendly update does not necessarily resolve an earlier concern.
 - **Stagnant reviews:** Diagnose unfinished work, missing skills, blocked delivery, poor collaboration or under-recognised results. Change an ineffective approach rather than only working harder or reporting again.
 - **Uneven growth:** If Skill rises rapidly but Network or Output stalls, consider collaboration, mentorship and wider influence rather than simply more technical work.
 
