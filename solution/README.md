@@ -1,29 +1,38 @@
-# Career Survival Agent — fins house | V4.1 development
+# Career Survival Agent — fins house | Restored Round 2 baseline
 
-Single JiuwenSwarm 0.2.4b3 agent using the organiser-designated model, the official game tools and three short Skills:
+**Updated 1 November 2026.** This is the **unchanged agent strategy from frozen second official submission**. The current working branch is `josh/FINAL-ROUND-RESTORED-FROM-SUBMISSION-2`. All three Skill files and `manifest.json` are exactly the same as on `josh/OFFICIAL-SUBMISSION-2-FROZEN`. Only supporting documentation was refreshed.
 
-- `career-survival-core`: loop and four priorities — money, capacity, trust, career.
-- `event-decision`: assess workplace choices and their immediate and ongoing costs.
-- `quarterly-planning`: plan Energy and the separate main career action by the actual bottleneck.
+## Architecture
 
-## Why V4
+One JiuwenSwarm agent runs the 48-month career using only the organiser-designated MCP tools:
 
-V4 combines lessons from all accessible Josh and Rufus versions: early versions offered clear survival checks but sometimes rigidly classified stats or chose actions by raw-number comparisons; v2 added flexible survival and resource management; v3 produced promising early promotions; v3.1 completed 48 months but repeatedly worked hard and reported results without strong review grades; v3.2 condensed instructions but overlooked financial vulnerability in a short run.
+- `new_game` and `observe` — start and observe the live game.
+- `take_action` — select an offered choice with a short reason.
+- `check_latest_logs` — clarify consequential warnings or feedback when needed.
+- `show_employee_handbook` — consult the published rules.
 
-Observed development results:
+Three focused Skills define the policy:
 
-| Version | Available local evidence |
-| --- | --- |
-| V2 | Interrupted near month 13: L2, C/C reviews; Health temporarily reached 2 |
-| V3 | Interrupted near month 24: L4, reviews C/B/B/B; notable health and HR warnings |
-| V3.1 | Completed 48/48: **51.95/100**, L4, reviews C/C/B/B/B/B/B/B, Health/Dignity 10/10, 61.35M tokens |
-| V3.2 | Eliminated month 8: **21.68/100**; official message described empty-wallet financial failure; 3.29M tokens |
-| **V4** | **Completed 48/48: 66.02/100**, L5, Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, 48.93M tokens |
+1. `career-survival-core`: tool loop and four checks — money, capacity, trust, career.
+2. `event-decision`: contextual monthly professional and workplace decisions.
+3. `quarterly-planning`: spend up to three Energy points and choose a **separate** quarterly main career action.
 
-Runs differ in workplace events and conditions; no single comparison proves one version superior.
+## Strategy
 
-V4 is our leading completed baseline. It chose a **key project in 15/16 quarters** and spent discretionary money with fragile reserves early on. V4.1 preserves its career/safety strengths but sharpens financial judgement, Network development and comparisons between quarterly main actions. **V4.1 is not yet simulation-tested**; improvements remain hypotheses.
+Protect finances from discretionary spending when reserves are thin; maintain Health and Dignity; take HR risk seriously without automatically surrendering career momentum. The normal quarterly main action is **Apply for a key project** when useful and feasible. Quarterly Energy can be spent on reporting genuine results, recovery, Network maintenance and preventive **Defuse legacy risk**. Treat **High-intensity work** as exceptional and **Lay low** as a response to acute danger, not routine risk management.
 
-## Testing and submission
+Do not hardcode event outcomes, unpublished HR thresholds, static schedules or long internal reasoning loops. Re-observe after actions, use current offered options, and respond to actual review feedback.
 
-Test V4.1 with the official runner, recording full 48-month outcomes and tokens. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.
+## Results and evidence boundaries
+
+The frozen candidate completed one full **local** test at **68.87/100**, 48/48 months survived, L5, Wealth 36.8, Skill 108, Network 37, Output 30, Health 10, Dignity 10 and final hidden risk 0. Its reviewed action record included 16/16 key-project main actions, 5 Defuse choices, 6 Health recovery choices, 11 Network maintenance choices, 21 report-material choices, 0 High-intensity, and no logged old-landmines explosion.
+
+The team's separately reported **official Round 2 leaderboard score is 70.73**. The repository does not prove which exact ZIP was uploaded. A historical V4.1-family run also reported 72.00 as a high single score; no reliable distribution for that strategy is established.
+
+An experimental one-line Network-efficiency variant was subsequently tested locally and ended at Month 24, 21.98/100, following weak reviews and capability dismissal. It was **not adopted**. That run did not prove the one-line adjustment was the cause, but gave no evidence of improvement. This working baseline excludes it entirely.
+
+## Submission readiness
+
+The `design/` reports explain the current baseline and historical experimentation. The repository `presentation.mp4` is still a **0-byte placeholder**, not a valid submission video. Add an authentic playable team recording to the final ZIP and verify the format and archive structure against the official challenge page.
+
+**Deadline: 2 November 2026, 00:01 GMT.** See the project root `docs/RUN_AND_SUBMISSION.md` for the final checklist.
