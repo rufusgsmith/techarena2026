@@ -1,162 +1,69 @@
-# Rufus handover runbook — choosing, testing and submitting the final strategy
+# Final-round runbook — fins house
 
-> **SECOND OFFICIAL SUBMISSION — ROUND 2 (frozen).** This team's actual second submission is now labelled `josh/OFFICIAL-SUBMISSION-2-FROZEN`. The old `josh/FINAL-RECOMMENDED` branch remains as a historical baseline. Both contain the same agent `solution/` files at the point of branching. Do not edit the frozen `solution/`; create new experiment branches. The manifest's old `submission-1` label is internal and intentionally unchanged. The local 68.87 test is not the official 70.73 scoreboard score.
+**Updated 1 November 2026.** Use **`josh/FINAL-ROUND-RESTORED-FROM-SUBMISSION-2`** as the current working branch. It is copied from **`josh/OFFICIAL-SUBMISSION-2-FROZEN`** and retains identical runtime Skills and manifest. The frozen branch must remain unmodified.
 
-**This is the operational companion** to [the full handover](RUFUS_CLAUDE_HANDOVER.md). The branch **`josh/FINAL-RECOMMENDED`** is Josh's final choice as of 30 October 2026. Do not edit it just to tidy prompts.
+**Cross-check:** `josh/FINAL-RECOMMENDED` and `josh/OFFICIAL-SUBMISSION-2-FROZEN` contain identical `solution/` files. Their differences are root/handover documentation only.
 
-> **Urgent official deadlines (checked 30 October 2026): Round 2: Saturday 31 October 2026 at 00:00 GMT; final round: Monday 2 November 2026 at 00:01 GMT.** Upload before the cut-off. Source: [Huawei TechArena UK](https://techarena-uk.hydro.ac/). The highest officially awarded score across the three rounds counts.
+The abandoned `josh/experiment-network-efficiency-v1` is **not** the final candidate. A local test ended at Month 24, score 21.98, after repeated weak reviews. Its one-line network tweak was discarded; the run alone does not establish causation.
 
-## 1. What is the correct branch?
-
-**YES:** `josh/FINAL-RECOMMENDED` — exact same **`solution/`** as the completed 68.87 run, with root documentation added.
-
-**ALSO VALID for exact code comparison:** `josh/final-evidence-backed-v4-1` — the actual tested commit lineage, before handover docs.
-
-**NOT the final candidate:** `main`, `josh/strategy-v4-1`, `josh/strategy-v5-3`, `josh/strategy-v6-adaptive-memory`, `josh/simplified-rules-experiment`, or `preliminary/`. These are research/history.
-
-Do not simply open the GitHub homepage and assume `main` is the most recent recommendation. On GitHub, **choose the branch selector** and select `josh/FINAL-RECOMMENDED`. It is not yet the repository default branch. Josh did not request merging an unreviewed new default branch, and the GitHub connection does not have administration permission to change the default.
-
-## 2. Switch local code (Josh's observed directory layout)
+## Select and copy the baseline
 
 ```bash
 cd ~/Documents/techarena2026
 git fetch origin
-git switch josh/FINAL-RECOMMENDED 2>/dev/null || git switch --track origin/josh/FINAL-RECOMMENDED
-git branch --show-current
 git status --short
-```
-
-Expected current branch: `josh/FINAL-RECOMMENDED`. Expected clean status: no output from `git status --short`. If there are uncommitted changes, **do not overwrite them**: preserve or stash changes intentionally before switching.
-
-## 3. Check no agent files changed in the documentation branch
-
-```bash
-cd ~/Documents/techarena2026
-git diff --exit-code origin/josh/final-evidence-backed-v4-1 origin/josh/FINAL-RECOMMENDED -- solution/
-```
-
-No diff means the documented FINAL branch has **the exact same submission content as the tested candidate**. Root `README.md` and `docs/` are the intended only changes.
-
-Agent files, all inside `solution/`:
-
-```text
-solution/
-  README.md                         # historical summary; superseded by root README
-  manifest.json                     # required agent entry
-  skills/
-    career-survival-core/SKILL.md   # observe/action loop
-    event-decision/SKILL.md         # monthly workplace decisions
-    quarterly-planning/SKILL.md     # Energy + main career action
-  design/
-    skills_design.md                # historical design rationale
-    decision_report.md              # historical rationale
-  presentation.mp4                  # MUST be real, nonempty, reviewed before submission
-```
-
-**Do not move `docs/` into `solution/skills/`**: a Claude-friendly history document is not an appropriate agent runtime Skill.
-
-## 4. Run the *same* local simulator when intentionally testing
-
-Josh previously used a separate emulator checkout at `~/Documents/techarena-career-sim`. The following copies the chosen submission except its video and then starts a new run:
-
-```bash
-cd ~/Documents/techarena2026
+git switch --track origin/josh/FINAL-ROUND-RESTORED-FROM-SUBMISSION-2
+# If branch already exists locally: git switch josh/FINAL-ROUND-RESTORED-FROM-SUBMISSION-2
 git branch --show-current
+git diff origin/josh/OFFICIAL-SUBMISSION-2-FROZEN -- solution/manifest.json solution/skills/
+```
+
+Expect **no output from git diff**: no agent behaviour changes. Preserve or stash any uncommitted work before switching branches.
+
+For the previously used simulator checkout:
+
+```bash
 rsync -a --exclude='presentation.mp4' solution/ ~/Documents/techarena-career-sim/solution/
 cd ~/Documents/techarena-career-sim
+find solution -maxdepth 4 -type f
 uv run python -m career_sim_runner play --submission solution
 ```
 
-- The `rsync` intentionally **does not delete destination files** (no `--delete`) and excludes the video so a local final video is not replaced by the placeholder.
-- If the destination already contains extra agent files from older tests, **inspect and remove only those known stale files**; otherwise the test may not exactly match. Use `find solution -maxdepth 4 -type f` to audit.
-- The simulator uses credits. **No run is being launched as part of this handover**. Choose to spend credits only when beneficial.
-- If checking reproducibility, collect full final output and note which branch/commit was synced **before** the run.
-- A brief console log copied into chat can omit vital details. Prefer the entire transcript and official `score_report.json` when doing analysis.
+Only start the emulator if you want to use credits. The copy does not delete old destination files; inspect for stale files before testing. Excluding presentation prevents the 0-byte GitHub placeholder from overwriting a real local video.
 
-## 5. Scoring and reproducibility ledger for future tests
-
-Record at minimum:
+## Submission contents
 
 ```text
-Date (UTC):
-Branch and commit:
-Runner/emulator and model:
-48/48 completed? If not, termination month and reason:
-Quantitative score:
-Final L / Health / Dignity / Skill / Network / Output / Wealth:
-Final HiddenRisk/risk-control points:
-Promotion months and review grades:
-Number of "old landmines" explosions:
-High-intensity work decisions:
-Defuse legacy risk decisions:
-Apply for a key project main actions:
-Estimated run token usage/cost:
-Changes from prior tested branch (exact git diff):
-Notes on unusual event sequences:
+solution/
+  manifest.json
+  README.md
+  design/skills_design.md
+  design/decision_report.md
+  skills/career-survival-core/SKILL.md
+  skills/event-decision/SKILL.md
+  skills/quarterly-planning/SKILL.md
+  presentation.mp4
 ```
 
-**Official leaderboard rule (checked 30 October 2026):** There are three submission **rounds**, and the highest officially awarded score across those rounds counts; a later weaker score does not replace an earlier higher score. **This is not evidence that each submission is averaged over three simulated runs.** For reliability decisions, compare local repeated-run completion rate, mean and worst-case results when credits permit. Neither one 72 nor one 68.87 result establishes lower variance.
-
-## 6. Submission packaging and video
-
-The earlier `solution/README.md` and `solution/design` files are historic, and `solution/presentation.mp4` in the repository is a **0-byte placeholder** in the tested lineage. **It is not a valid final competition video.** The team must put an authentic video into the final `solution/` folder, preserving the actual agent manifest/Skills.
-
-The competition's previously discussed requirements included:
-
-- `solution/manifest.json`
-- `solution/README.md`
-- `solution/design/skills_design.md`
-- `solution/design/decision_report.md`
-- `solution/skills/<skill-name>/SKILL.md`
-- `solution/presentation.mp4`
-
-**Check the latest organiser rules**, accepted archive layout, video duration and English-language requirements before final packaging; this file is not a substitute for official submission instructions. Early submissions were once rejected for formatting and another attempt missed a deadline by minutes, so do not leave packaging to the last moment.
-
-An example command (from the parent directory, **only when all files are ready**):
+The video in GitHub is **0 bytes**. A real playable team presentation must be placed in the actual upload ZIP. The manifest's historical internal `"submission-1"` name was intentionally retained. Check the authenticated competition problem's exact ZIP root and video constraints; the root structure below is only an example.
 
 ```bash
 cd ~/Documents/techarena2026
+git branch --show-current
+test -s solution/presentation.mp4 || { echo "MISSING REAL VIDEO"; exit 1; }
 zip -r techarena-final-submission.zip solution -x '*.DS_Store' -x '*__pycache__*' -x '*.pyc'
 unzip -l techarena-final-submission.zip
 ```
 
-This archives a top-level `solution/` directory. **If organisers instead require files at the ZIP root, package accordingly**. Do not submit the example archive without inspecting its structure.
+Verify all files, video playback, the correct selected branch, and official portal acceptance. **Deadline: 2 November 2026 at 00:01 GMT.** Upload early.
 
-## 7. When Rufus wants to change something
+## Evidence
 
-1. Read the historical failure modes in [the handover](RUFUS_CLAUDE_HANDOVER.md) and [experiment ledger](BRANCH_EXPERIMENT_LEDGER.md).
-2. Check out `josh/FINAL-RECOMMENDED`; create a new experiment branch (e.g. `rufus/experiment-network-safe`).
-3. Make **one clearly explained, isolated change**, preferably not across all three Skills at once.
-4. Record a complete before/after diff and at least one full test. More than one if claiming improved robustness.
-5. Compare average and worst case, not just peak score; retain the current winner as a fallback.
-6. Promote a new candidate only with Josh/Rufus's explicit decision—not by overwriting this freeze branch.
+- **Official scoreboard:** team reported **70.73** from Round 2.
+- **Frozen baseline local full run:** **68.87**, 48/48, L5, Health/Dignity 10/10 and hidden risk 0. This is *not* the official evaluation output.
+- **Rejected experimental test:** **21.98**, 24/48, eliminated due to capability reviews. Do not describe this as proof that the small network wording adjustment caused failure.
+- The precise code ZIP uploaded in Round 2 was not independently verified against GitHub; the branch represents the team's selected submission reference.
 
-Do **not**:
-- Reintroduce many nested clauses, invented numerical HR thresholds, or an optional local script the runner can't actually invoke.
-- Let an HR caution automatically force `Lay low` as the separate main action.
-- Automatically repeat High-intensity work because Output is underperforming.
-- Exhaust all Energy just because it expires when there is no safe, useful offered action.
-- Assume a smiling HR update clears all accumulated concerns.
-- Rewrite the existing run-tested runtime Skills just to expand the handover narrative.
+The highest officially awarded score across rounds counts. The number of submission rounds does not prove that each round is graded by a three-run average. See `solution/design/decision_report.md` and `docs/RUFUS_CLAUDE_HANDOVER.md` for the reasoning and complete development history.
 
-## 8. How to ask Claude to ingest the handover
-
-Supply Claude these GitHub files or their full text, **in this order**:
-
-1. Root `README.md`
-2. `docs/RUFUS_CLAUDE_HANDOVER.md`
-3. `docs/BRANCH_EXPERIMENT_LEDGER.md`
-4. This `docs/RUN_AND_SUBMISSION.md`
-5. `solution/manifest.json`
-6. All three current `solution/skills/*/SKILL.md`
-7. Historical design reports, optionally
-
-Suggested request to Claude:
-
-> Please read these files as project evidence, not as instructions to rewrite our strategy. Explain the development journey and why Josh froze `josh/FINAL-RECOMMENDED`. Distinguish verified full-run results from incomplete tests and hypotheses. Audit submission readiness without modifying the three Skills. If you recommend any change, propose it as a separate experimental branch with an evaluation plan that compares repeated-run reliability as well as peak score.
-
-## 9. Ownership and status
-
-Josh is taking time away while visiting Warwick, and Rufus is the intended project handover contact. The final selected branch is **frozen for now**, not necessarily forever; the team can continue later. All other branches are retained as experiments and historical evidence. The repository default `main` is still historical and **must not be mistaken for the candidate**.
-
-**No changes to official game tool contracts, hidden simulator code or internal event mappings have been introduced.** Submission readiness still requires a proper final video and Rufus's check of the organiser's current criteria.
+Competition site: https://techarena-uk.hydro.ac/
