@@ -1,48 +1,49 @@
-# V4.1 Skills design — fins house
+# Skills Design — Career Survival Agent | fins house
 
-## Objective and architecture
+**Updated 1 November 2026.** This document covers the current final-round candidate, **josh/experiment-network-efficiency-v1**. It is a one-line experiment based on the **frozen second official submission**, not a newly validated scoring result.
 
-One JiuwenSwarm agent navigates 48 months using the five designated game MCP tools: `new_game`, `observe`, `take_action`, `check_latest_logs`, `show_employee_handbook`. The model makes contextual decisions based on the handbook, current observed options, visible statistics, work obligations and review feedback.
+## Architecture and tool interaction
 
-The solution keeps **three complementary Skills**, rather than one long instruction or multiple agents:
+We use **one agent**, three phase-specific Skills, and the organiser-specified MCP tools: **new_game**, **observe**, **take_action**, **check_latest_logs**, **show_employee_handbook**. The agent reads the handbook when useful, starts one game, observes the live state, chooses an *offered* action, acts with a short reason, re-observes, and continues through the 48-month career. Logs are queried only to resolve consequential uncertainty rather than for repetitive narration.
 
-1. **Core:** owns the tool loop and carries four compact concerns between decisions: money, capacity, trust and career progression.
-2. **Event decision:** applies professional judgement to specific workplace choices, including immediate affordability and continuing obligations.
-3. **Quarterly planning:** uses up to 3 Energy and a separate main action to resolve the most consequential current constraints and develop meaningful work.
+The three Skills are:
 
-This separation reduces repeated rules: event choices do not need the quarterly menu, and quarterly plans do not repeat routine event etiquette.
+| Skill | Responsibility | Deliberate boundary |
+| --- | --- | --- |
+| career-survival-core | Own tool loop and maintain cash, capacity, trust and career context | Does not memorize individual event answers |
+| event-decision | Choose proportionate responses to monthly workplace stories | Does not prescribe a quarterly schedule |
+| quarterly-planning | Spend up to 3 Energy and choose the separate main action | Does not automatically trade the main career action for risk mitigation |
 
-## Lessons inherited from GitHub versions
+Keeping the instructions compact helps the agent attend to the observed choices without an elaborate policy tree or optional scripts it may not be able to run.
 
-The accessible original Rufus v1 three-Skill version established a clear loop, but some strategies treated consecutive declines, raw Skill/Network/Output magnitudes or calendar-based risk mitigation too mechanically. Josh's early two-Skill revisions and v2 three-Skill branch improved contextual trade-offs, especially financial vulnerability, dynamic Energy allocation and recovery without refusing all opportunities.
+## Practical policy
 
-V3 separated **performance feedback** from safety: a healthy employee can still be underperforming. It reached L4 by month 24 in an interrupted local test, but needed better handling of workload and HR warnings. V3.1 strengthened those concerns and completed the entire game. V3.2 shortened the Skills and focused on new achievements rather than repeated reporting. Its early elimination showed that the concise core dropped too much emphasis on financial continuity.
+**Financial safety:** Weigh immediate and ongoing costs; when reserves are fragile, avoid optional spending merely to buy goodwill. Quarterly Energy has no published direct Wealth repair.
 
-V4 retains the compact structure and outcome-led thinking of v3.2 while restoring the full range of long-term viability checks and the performance-feedback continuity of v2/v3.
+**Capacity:** Consider current Health/Dignity *and* workload or commitments already accepted. Recover when genuinely strained; do not waste actions filling already healthy or capped stats.
 
-## How decisions are selected
+**Workplace risk:** Treat repeated or serious HR warnings as relevant even when visible stats look good. **Defuse legacy risk** spends quarterly Energy; it does not consume the separate main career action. Avoid reflexively choosing **Lay low** for ordinary warnings, while retaining it for genuine acute danger.
 
-For each offered choice, assess in order:
+**Career progress:** Prefer feasible key projects where they create real Output, Skill and Network; reconsider after specific review feedback, delivery blockers or changing needs. Reporting completed results matters but cannot replace doing the work. High-intensity work is a rare exception because it may increase hidden risk and strain wellbeing.
 
-1. Is there a serious immediate or accumulated threat to employment, solvency, wellbeing or professional trust?
-2. What are the expected continuing workload and expense consequences?
-3. What tangible contribution, technical capability or relationship improvement can realistically follow?
-4. Does this address actual current needs and formal manager feedback?
+## Energy choice and the single experimental adjustment
 
-Urgent vulnerabilities warrant proportionate intervention; temporary manageable costs are acceptable where the professional benefit is compelling. Wealth is explicitly monitored because quarterly actions do not directly repair it. Skill, Network and Output are evaluated by their separate trajectories and feedback, not compared by raw value.
+Quarterly Energy is limited and unused Energy expires, but using points merely to use them is not beneficial. Available choices can include Health or Mental recovery, Defuse, Skill learning, Network maintenance and Prepare report materials. The main career action remains distinct.
 
-Quarterly decisions first identify the likely *bottleneck*: insufficient delivered results, lacking opportunity or capabilities, resource constraints, insufficient recognition, strained relationships or accumulated risk. Reporting actual achievements is different from creating them. High-intensity work has published Health and Dignity costs and is best reserved for situations where extra output serves a concrete delivery need.
+The **only agent edit from frozen Round 2** is one sentence in **quarterly-planning/SKILL.md**:
 
-## Token discipline and limitations
+> **Prepare report materials (1):** Document meaningful results for reviews; once adequately documented, prefer Network maintenance if Health and HR are stable.
 
-Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months. A short run cannot establish full-horizon token efficiency, and the precise role of accumulated conversation context has not been isolated.
+This replaces a less explicit warning against redundant reporting. It does **not** impose a fixed Network threshold, require networking every quarter, prohibit reporting, or overrule Health/HR safeguards. The purpose is to improve marginal Energy use without adding a complicated rule.
 
-The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4 is a completed-run benchmark; V4.1 remains an untested design hypothesis.
+## Why this design emerged
 
-## Completed V4 evidence and V4.1 refinements
+Earlier versions sometimes over-favoured reporting, spending, or intense work; abbreviated versions could lose financial safeguards. More elaborate risk taxonomies, memory rules and rigid promotion targets added overhead and sometimes caused the agent to abandon opportunities or mis-handle dangerous scenarios. The strong completed runs commonly selected key projects in 15–16 of 16 quarters while handling HR risk through separate Energy choices.
 
-V4 completed 48 months at **L5** and scored **66.02/100**, with Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, risk-control contribution 8/10 and **48,926,209 tokens**. Reviews were C/B/B/B/B/B/A/A. In this run it chose **Apply for a key project in 15/16 quarters** and High-intensity work in ten. Network earned 6.17/10 points while Skill earned 13.5/15. An early optional personal expense with Wealth 1 was followed by Wealth dropping to zero.
+The team preserved a tested **68.87/100** Round 2 baseline local run (48 months, L5, final Health/Dignity 10/10 and hidden risk 0), and later received **70.73** on the competition scoreboard. These are **different observations**, not two evaluations of this new experimental branch.
 
-V4.1 does **not** replace the successful overall strategy. It improves the affordability check for small discretionary costs; recognises that advanced roles also need relationships and collaboration; and explicitly compares another career action before habitually adding a project. Network maintenance costs 1 Energy under the public rules and may usefully complement delivery. No fixed action frequency, score trigger or event-specific answer is prescribed.
+## Validation scope and limitations
 
-The Skills also favour direct tool calls over repeated narrative commentary. V4.1 requires a new full run to judge survival, career progress, Network gains and token savings.
+The current Network-efficiency change **has not yet been run**. It could reduce useful reporting and worsen review timing; higher Network or an improved overall score must be measured, not assumed. The game can produce different event sequences; one favourable run is not proof of robustness. We did not inspect or reverse-engineer private event datasets, internal game code or hidden evaluation thresholds. We deliberately avoid fixed choices for named events.
+
+For detailed observations and the experiment's acceptance criteria, see **decision_report.md**. The actual runtime behaviour comes from **manifest.json** and the three Skills, not these explanatory documents.
