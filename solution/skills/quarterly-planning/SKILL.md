@@ -20,7 +20,7 @@ Check cash pressure, Health/Dignity trends, workload, HR concerns, real delivery
 - **High-intensity work (2):** Rare exception for an urgent, specific deliverable with ample Health/Dignity and no unresolved HR concern. It increases HiddenRisk. Prefer safer Output gains when available; never use it routinely to repair weak reviews.
 - **Skill learning (2):** When useful capability or a new responsibility requires it and Health can absorb the cost.
 - **Network maintenance (1):** Improve relationships and Dignity at modest Energy cost, especially if Network has stalled while Skill grows.
-- **Prepare report materials (1):** To document substantive completed work; repeated preparation is not a replacement for new results.
+- **Prepare report materials (1):** Document meaningful results for reviews; once adequately documented, prefer Network maintenance if Health and HR are stable.
 - **Health recovery / Mental recovery (1):** For actual or foreseeable strain.
 - **Defuse legacy risk (2):** Preventive insurance when HR warnings recur or risk remains unresolved. Its invisible benefit can be worth more than a small visible gain. Still take a separate career main action.
 
