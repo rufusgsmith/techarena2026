@@ -1,5 +1,7 @@
 # Full project handover — Josh → Rufus (and Claude)
 
+> **Status update (1 November 2026):** This strategy is identified by Josh as the **second official TechArena submission (Round 2)**. Its frozen archive branch is `josh/OFFICIAL-SUBMISSION-2-FROZEN`, copied from `josh/FINAL-RECOMMENDED` without changing agent files. The references below to a "final recommendation" describe the 30 October handover, not permission to overwrite this submitted baseline. Future efficiency work requires a new branch.
+
 **Date:** 30 October 2026  
 **Repository:** `rufusgsmith/techarena2026` (private)  
 **Recommended branch:** **`josh/FINAL-RECOMMENDED`**  
