@@ -1,48 +1,37 @@
-# V4.1 Skills design — fins house
+# Skills Design — fins house | Restored Round 2 baseline
 
-## Objective and architecture
+**Updated 1 November 2026.** This describes the exact runtime strategy on frozen official Submission 2, preserved on working branch `josh/FINAL-ROUND-RESTORED-FROM-SUBMISSION-2`. The manifest and all three Skills are unchanged.
 
-One JiuwenSwarm agent navigates 48 months using the five designated game MCP tools: `new_game`, `observe`, `take_action`, `check_latest_logs`, `show_employee_handbook`. The model makes contextual decisions based on the handbook, current observed options, visible statistics, work obligations and review feedback.
+## Agent architecture
 
-The solution keeps **three complementary Skills**, rather than one long instruction or multiple agents:
+One JiuwenSwarm agent completes a 48-month simulated career with the designated MCP tools: `new_game`, `observe`, `take_action`, `check_latest_logs`, `show_employee_handbook`. The agent reads rules as needed, observes live stats and choices, takes an offered action with one concise reason and re-observes. It uses logs only for consequential uncertainty.
 
-1. **Core:** owns the tool loop and carries four compact concerns between decisions: money, capacity, trust and career progression.
-2. **Event decision:** applies professional judgement to specific workplace choices, including immediate affordability and continuing obligations.
-3. **Quarterly planning:** uses up to 3 Energy and a separate main action to resolve the most consequential current constraints and develop meaningful work.
+| Skill | Primary responsibility |
+| --- | --- |
+| `career-survival-core` | Running the tool loop and carrying key information about money, capacity, workplace trust and career development |
+| `event-decision` | Evaluating immediate and ongoing professional, financial, interpersonal and workload consequences of monthly event choices |
+| `quarterly-planning` | Allocating 3 Energy and selecting an independent, productive quarterly main career action |
 
-This separation reduces repeated rules: event choices do not need the quarterly menu, and quarterly plans do not repeat routine event etiquette.
+Short Skills avoid copying the handbook into every decision and avoid costly verbose decision narration. No custom script or local file execution is required inside the agent. The design does not depend on access to hidden simulator data.
 
-## Lessons inherited from GitHub versions
+## Policy logic
 
-The accessible original Rufus v1 three-Skill version established a clear loop, but some strategies treated consecutive declines, raw Skill/Network/Output magnitudes or calendar-based risk mitigation too mechanically. Josh's early two-Skill revisions and v2 three-Skill branch improved contextual trade-offs, especially financial vulnerability, dynamic Energy allocation and recovery without refusing all opportunities.
+**Money:** Check affordability and future obligations, especially when reserves are low. Quarterly Energy is not a direct source of Wealth.
 
-V3 separated **performance feedback** from safety: a healthy employee can still be underperforming. It reached L4 by month 24 in an interrupted local test, but needed better handling of workload and HR warnings. V3.1 strengthened those concerns and completed the entire game. V3.2 shortened the Skills and focused on new achievements rather than repeated reporting. Its early elimination showed that the concise core dropped too much emphasis on financial continuity.
+**Capacity:** Consider Health, Dignity and existing commitments; recover when strained rather than overcommitting.
 
-V4 retains the compact structure and outcome-led thinking of v3.2 while restoring the full range of long-term viability checks and the performance-feedback continuity of v2/v3.
+**Trust:** Track genuine HR warnings, unresolved interpersonal conflict and delivery risks beyond one friendly message. Preventive `Defuse legacy risk` consumes quarterly **Energy**, **not** the main career action. Reserve `Lay low` for genuinely acute employment danger.
 
-## How decisions are selected
+**Progress:** Prioritise real delivered work and advancement rather than recognition without evidence. `Apply for a key project` is a default when offered and feasible because it has produced combined Output, Skill and Network gains in observed runs. Reviews and actual bottlenecks can justify choosing a different main action. Report results when achievements deserve recognition; do not endlessly re-report the same activity.
 
-For each offered choice, assess in order:
+**Risk:** Avoid habitual `High-intensity work`, which can increase hidden organisational risk and drain wellbeing. Respond to observed conditions, not invented thresholds or fixed action schedules.
 
-1. Is there a serious immediate or accumulated threat to employment, solvency, wellbeing or professional trust?
-2. What are the expected continuing workload and expense consequences?
-3. What tangible contribution, technical capability or relationship improvement can realistically follow?
-4. Does this address actual current needs and formal manager feedback?
+## Iterative design choices
 
-Urgent vulnerabilities warrant proportionate intervention; temporary manageable costs are acceptable where the professional benefit is compelling. Wealth is explicitly monitored because quarterly actions do not directly repair it. Skill, Network and Output are evaluated by their separate trajectories and feedback, not compared by raw value.
+Earlier approaches included too much repetitive reporting or high-intensity effort, lacked sufficient cash discipline, or became too complex with nested risk classifications and special-case instructions. Some versions reached strong levels and scores, while others failed early from money or health exhaustion. A critical lesson was that the agent could spend Energy on risk mitigation **and still choose an advancing main action**.
 
-Quarterly decisions first identify the likely *bottleneck*: insufficient delivered results, lacking opportunity or capabilities, resource constraints, insufficient recognition, strained relationships or accumulated risk. Reporting actual achievements is different from creating them. High-intensity work has published Health and Dignity costs and is best reserved for situations where extra output serves a concrete delivery need.
+We froze an evidence-backed policy after a full local **68.87/100** run that survived 48 months, reached L5 and ended with Health/Dignity 10/10 and final hidden risk 0. The team separately reported **70.73** on the official scoreboard; the exact upload archive is not confirmed by GitHub.
 
-## Token discipline and limitations
+A later isolated Network-efficiency wording experiment produced no demonstrated gain in a single local run and was abandoned. This working branch contains **none of that behavioural edit**. Our key limitations remain randomness across simulations and lack of repeated-run evidence for causal comparisons.
 
-Only short decision notes are necessary for the game tool. The agent avoids repeated narration, reloading unchanged Skills, reproducing option menus and revisiting old events without a current need. The completed v3.1 test used 61.35M tokens, 99.76% of them input; the v3.2 short test used 3.29M over eight months; V4 used 48.93M over 48 months. A short run cannot establish full-horizon token efficiency, and the precise role of accumulated conversation context has not been isolated.
-
-The Skills contain no fixed answers to named events or guessed failure thresholds. We consulted public-facing documentation, GitHub strategy revisions and **our own observed run outputs only**. We did not inspect or model internal simulator implementation or private game states. V4 is a completed-run benchmark; V4.1 remains an untested design hypothesis.
-
-## Completed V4 evidence and V4.1 refinements
-
-V4 completed 48 months at **L5** and scored **66.02/100**, with Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, risk-control contribution 8/10 and **48,926,209 tokens**. Reviews were C/B/B/B/B/B/A/A. In this run it chose **Apply for a key project in 15/16 quarters** and High-intensity work in ten. Network earned 6.17/10 points while Skill earned 13.5/15. An early optional personal expense with Wealth 1 was followed by Wealth dropping to zero.
-
-V4.1 does **not** replace the successful overall strategy. It improves the affordability check for small discretionary costs; recognises that advanced roles also need relationships and collaboration; and explicitly compares another career action before habitually adding a project. Network maintenance costs 1 Energy under the public rules and may usefully complement delivery. No fixed action frequency, score trigger or event-specific answer is prescribed.
-
-The Skills also favour direct tool calls over repeated narrative commentary. V4.1 requires a new full run to judge survival, career progress, Network gains and token savings.
+See `decision_report.md` for observations, risks and evidence boundaries. These reports explain the design; runtime instructions remain exclusively in the manifest and Skills.
