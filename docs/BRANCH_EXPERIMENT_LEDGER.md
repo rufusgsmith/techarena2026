@@ -1,5 +1,7 @@
 # Experiment ledger and branch map (for Rufus / Claude)
 
+> **Submission history update (1 November 2026):** `josh/OFFICIAL-SUBMISSION-2-FROZEN` is the team's **second official submission (Round 2)**, created as a preserved copy of `josh/FINAL-RECOMMENDED`. New development should branch separately. The logged 68.87 outcome is a local simulation result; the scoreboard shows 70.73 for the team, not a score from that individual local test.
+
 **Recommendation as of 30 October 2026:** [`josh/FINAL-RECOMMENDED`](https://github.com/rufusgsmith/techarena2026/tree/josh/FINAL-RECOMMENDED), based on [`josh/final-evidence-backed-v4-1`](https://github.com/rufusgsmith/techarena2026/tree/josh/final-evidence-backed-v4-1). **Only the latter was emulator-tested at 68.87; the recommended branch adds documentation and preserves `solution/` exactly.**
 
 This is a map of **historical GitHub branches actually seen in this repository**, plus observed outcomes where the team supplied logs. Branch existence and a clear description **do not imply a completed test**. For a narrative, read [the complete handover](RUFUS_CLAUDE_HANDOVER.md).
