@@ -1,6 +1,7 @@
 # Full project handover — Josh → Rufus (and Claude)
 
 > **Status update (1 November 2026):** This strategy is identified by Josh as the **second official TechArena submission (Round 2)**. Its frozen archive branch is `josh/OFFICIAL-SUBMISSION-2-FROZEN`, copied from `josh/FINAL-RECOMMENDED` without changing agent files. The references below to a "final recommendation" describe the 30 October handover, not permission to overwrite this submitted baseline. Future efficiency work requires a new branch.
+> **Current experiment (1 November 2026):** This branch, `josh/experiment-network-efficiency-v1`, changes one quarterly reporting instruction after the frozen Round 2 baseline. It is **untested**. The current `solution/README.md`, `solution/design/` reports, and `docs/RUN_AND_SUBMISSION.md` supersede this historical handover for final-round candidate selection and packaging. Do not change the frozen submission.
 
 **Date:** 30 October 2026  
 **Repository:** `rufusgsmith/techarena2026` (private)  
