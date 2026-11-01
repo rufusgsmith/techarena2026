@@ -1,46 +1,55 @@
-# V4.1 development decision report — fins house
+# Development Decision Report — fins house | Restored Round 2 baseline
 
-## Evidence reviewed
+**Updated 1 November 2026.** Final-round working branch: `josh/FINAL-ROUND-RESTORED-FROM-SUBMISSION-2`. It restores exactly the frozen Round 2 **runtime agent** from `josh/OFFICIAL-SUBMISSION-2-FROZEN`, with no new behavioural rules.
 
-We reviewed accessible GitHub revisions (`main` original three-Skill v1; Josh's initial two-Skill history; `josh/strategy-v1` three-Skill v2; original v3 commit `5510d761`; v3.1 commit `cb44305a`; and v3.2 commit `02aa18d5`). We also reviewed local development transcripts and official score reports supplied by the team, not simulator implementation.
+## Goal and principal choices
 
-| Version | Observed result | Main lesson |
+The 48-month simulation rewards career progression, Wealth, Health/Dignity, Skill, risk control and professional Network. Our aim is a strong **complete** outcome rather than a single peak run. The design balances real performance with employment, financial and health continuity.
+
+The central strategy is to **separate quarterly Energy use from the main career action**. Preventive `Defuse legacy risk` should not by itself cause the agent to abandon a useful `Apply for a key project` action. `High-intensity work` is rare. The agent is cautious about discretionary spending when Wealth is thin and follows live feedback rather than fixed hidden thresholds.
+
+## Development evidence
+
+| Historical version | Outcome from available records | Lesson |
 | --- | --- | --- |
-| V2 | Interrupted at start of month 13, L2, C/C reviews, Health low of 2 | Recovery and sustained delivery both matter; do not repeat one project action blindly |
-| V3 | Interrupted around month 24, L4, C/B/B/B, Health dipped to 2 | Stronger early progression is possible, but workload and organisational risk require attention |
-| V3.1 | 48 months completed, **quantitative_score 51.95**, L4, two C and six B reviews | Excellent final wellbeing, but career growth, Wealth and risk control remained mediocre |
-| V3.2 | Eliminated at month 8, **quantitative_score 21.68**, explicit empty-wallet failure | Concision alone is not enough; cash vulnerability must survive every decision |
+| V3.1 | 51.95/100, full 48 months, L4 | Safety and publicity without enough career progression can underperform |
+| V3.2 | 21.68/100, eliminated at Month 8 | Short policies must still preserve cash safety |
+| V4 | 66.02/100, 48 months, L5 | Project focus supported promotions, but frequent High-intensity introduced risk |
+| V4.1 family | One local run reported 72.00/100, L5 | Best historical single result; not a measured average |
+| V5.3 | One local run reported 70.33/100, L5 | Different risk management policy could also work |
+| V6 | One completed local run 70.50/100, L5, Network 54 | Higher Network possible, but with some residual risk |
+| **Frozen Round 2 baseline** | **68.87/100, 48/48, L5, Health 10, Dignity 10, final hidden risk 0** | Selected as the evidence-backed fallback |
+| **Official Round 2 leaderboard** | **fins house 70.73** | Separate competition result, not the 68.87 local test |
+| Network-efficiency experiment | **21.98/100, eliminated Month 24, L1** | **Rejected** after one local run; no demonstrated benefit |
 
-The V3.1 ending included Wealth 21.3, Skill 77, Network 36 and final Health/Dignity 10/10. Category contributions in its official score report were Level 12/30, Wealth 5.33/20, Resilience 15/15, Skill 9.62/15, Risk control 4/10 and Network 6/10. Quarterly actions included ten High-intensity work selections and ten Prepare report materials selections, while main actions reported or showcased results eight times. Results and opportunities sometimes stagnated despite continued effort.
+### Selected baseline: detailed local result
 
-The V3.2 run started at L1 with Wealth 1. An early optional expense for team goodwill preceded Wealth falling to 0; the agent continued with limited cash for several months and the game ended with the published empty-wallet message. At the same time, Health and workload came under pressure. That sequence suggests a serious planning gap, **not** a verified single-event cause or any unpublished failure rule.
+| Dimension | Points earned |
+| --- | ---: |
+| Career level | 15 / 30 |
+| Wealth | 9.20 / 20 |
+| Health and Dignity | 15 / 15 |
+| Skill | 13.50 / 15 |
+| Risk control | 10 / 10 |
+| Network | 6.17 / 10 |
+| **Total** | **68.87 / 100** |
 
-## Main V4 changes
+Its final raw values were Wealth 36.8, Skill 108, Network 37, Output 30, Health/Dignity 10/10, final hidden risk 0. Reviewed action counts: **16/16 key-project main actions**, **5 Defuse**, **6 Health recovery**, **11 Network maintenance**, **21 Prepare report materials**, **0 High-intensity**, and no logged landmine explosion. These results describe **one local simulation**. They do not establish that every future run will complete or score similarly.
 
-**1. Financial continuity as a recurring decision priority.** Check cash, its direction and immediate/ongoing costs before discretionary spending. Money cannot be raised directly by a quarterly Energy action; sustain income by avoiding avoidable costs and pursuing results, stronger reviews and advancement. This restores the financial safeguards present in earlier strategy versions that were too faint in v3.2.
+## Why the Network experiment was rejected
 
-**2. Capacity over isolated positive stats.** Evaluate current Health/Dignity *and* already accepted commitments before high-intensity work, learning or additional responsibilities. Seek resources, scope changes and bounded commitments when needed. Avoid repeating a work-hard/recover cycle by habit.
+We changed just one quarterly instruction to favour networking over redundant report preparation. In its subsequent local test, the agent **did not choose Network maintenance in the reviewed quarters**. Instead, early weak Output and performance reviews made it prioritise report materials, recovery and Defuse. It remained **L1** with reviews **C (Month 6), C (Month 12), D (Month 18)**, and was dismissed for capability at **Month 24** after a second weak half-year review.
 
-**3. Meaningful career development.** Distinguish doing work, finishing work and reporting finished work. If review feedback repeatedly cites weak results, prioritise credible new achievements; if opportunities or capability are limiting, consider key projects, rotation, mentorship or support. If results are already delivered but under-recognised, report them. Adapt across review windows instead of repeating a quarterly formula.
+The Month 18 feedback said recent incidents had caused dropped work and missing updates. HR reported rising risk around Months 17–19. The run therefore shows a serious **performance-review and workplace-risk failure**, not evidence that a Network-point adjustment is an effective optimisation. Because the game presents differing workplace scenarios, **we cannot infer that the single wording change caused the failure**. It could have happened with the baseline too.
 
-**4. Risk management without fixed schedules.** Carry material warnings forward, consider defusing credible accumulated problems before extra optional work, and avoid treating generic reassurance as proof of full resolution. Do not turn this into inflexible risk avoidance.
+We rejected the variant rather than layering further rules onto an unvalidated branch. Future investigation should focus on why key-project applications do not always translate into reviewable outcomes, without automatically sacrificing the effective project strategy.
 
-**5. Leaner interaction.** Keep the three phase-specific Skills concise, require direct observe/action tool calls and a one-sentence action note, and suppress repeated conversational status narration. Most recorded v3.1 tokens were inputs, so gains remain uncertain until a full run.
+## Limits and validation
 
-## Validation boundaries
+We used public game documentation, available Git history and our own run outputs, not hidden simulator implementation, private event tables or invented numerical elimination thresholds. Differences between one run of each variant do not establish causation or statistical reliability.
 
-These improvements follow ordinary professional, financial and workload reasoning and observed game feedback. We did not inspect private event datasets, source code, hidden counters or evaluation logic; we did not set inferred numerical elimination triggers or prescribe outcomes for named events. Different runs have different scenarios, so observed differences do not establish causation.
+The team-reported official score **70.73** is independent evidence of competitive performance, but we cannot establish the exact original ZIP bytes from the repository alone. The original frozen Round 2 agent is preserved as an immutable reference; changes should occur only on separate branches and be validated with complete runs.
 
-## Completed V4 evidence and V4.1 rationale
+## Final submission
 
-V4 completed all **48 months** with **quantitative_score 66.02**, L5, Wealth 33.4, Skill 108, Network 37, final Health/Dignity 10/10 and 48,926,209 tokens. Reviews were C/B/B/B/B/B/A/A. Score contributions: Level 15/30, Wealth 8.35/20, Resilience 15/15, Skill 13.5/15, Risk 8/10 and Network 6.17/10.
-
-Quarterly actions included **15 key-project main actions in 16 quarters**, ten High-intensity work choices and eleven report-material choices. An early discretionary personal expense with Wealth 1 preceded Wealth falling to zero. These observations suggest opportunities to improve affordability judgement, Network development and choice among plausible career investments; they do not prove causality.
-
-V4.1 retains V4's broad decisions and adds a clearer affordability check; stronger consideration of mentoring/collaboration when Network stalls despite Skill growth; and explicit comparison between a new project and actions addressing existing career bottlenecks. It also discourages unnecessary narrative between tool calls. We have not yet measured these modifications in a new run.
-
-## Test plan
-
-Test V4.1 through months 12 and 24, watching early Wealth, reviews, commitments and actual relationship growth, then obtain a full month-48 score if stable. Compare with preserved V4 baseline of **66.02/100, L5 and 48.93M tokens**. Prefer multiple full runs if time permits and avoid concluding improvement from differing event sequences alone.
-
-The final submission still requires a genuine English video describing the system and evidence; the placeholder in the development branch is not a valid presentation.
+All three runtime Skills and `manifest.json` are unchanged in this working branch. The repository `presentation.mp4` remains **0 bytes** and must be replaced by the team's real playable recording **in the actual archive**. Check organiser format and video instructions, assemble and inspect the final ZIP, and submit before **2 November 2026, 00:01 GMT**. An invalid upload is not an alternative to a known working submission.
