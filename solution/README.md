@@ -1,29 +1,44 @@
-# Career Survival Agent — fins house | V4.1 development
+# Career Survival Agent — fins house | Current final-round candidate
 
-Single JiuwenSwarm 0.2.4b3 agent using the organiser-designated model, the official game tools and three short Skills:
+**Status: 1 November 2026.** This directory describes the current experimental candidate on branch **josh/experiment-network-efficiency-v1**. The strategy is derived from our frozen **second official submission**, branch **josh/OFFICIAL-SUBMISSION-2-FROZEN**, with **one untested line-level change** to quarterly planning. This branch has NOT yet earned an official score; do not describe its performance as verified.
 
-- `career-survival-core`: loop and four priorities — money, capacity, trust, career.
-- `event-decision`: assess workplace choices and their immediate and ongoing costs.
-- `quarterly-planning`: plan Energy and the separate main career action by the actual bottleneck.
+## Agent overview
 
-## Why V4
+The solution uses one JiuwenSwarm agent, the organiser-approved model/environment and five game MCP tools: **new_game**, **observe**, **take_action**, **check_latest_logs**, and **show_employee_handbook**. The agent makes decisions through the 48-month simulated career, including monthly workplace events and quarterly plans with up to 3 Energy plus a separate main career action.
 
-V4 combines lessons from all accessible Josh and Rufus versions: early versions offered clear survival checks but sometimes rigidly classified stats or chose actions by raw-number comparisons; v2 added flexible survival and resource management; v3 produced promising early promotions; v3.1 completed 48 months but repeatedly worked hard and reported results without strong review grades; v3.2 condensed instructions but overlooked financial vulnerability in a short run.
+Three compact Skills divide responsibility:
 
-Observed development results:
+- **career-survival-core:** tool loop and persistent checks for affordability, capacity, workplace trust, and career progress.
+- **event-decision:** responsible, context-aware responses to individual workplace situations.
+- **quarterly-planning:** allocate quarterly Energy, mitigate HR risk, and select a separate productive main career action.
 
-| Version | Available local evidence |
-| --- | --- |
-| V2 | Interrupted near month 13: L2, C/C reviews; Health temporarily reached 2 |
-| V3 | Interrupted near month 24: L4, reviews C/B/B/B; notable health and HR warnings |
-| V3.1 | Completed 48/48: **51.95/100**, L4, reviews C/C/B/B/B/B/B/B, Health/Dignity 10/10, 61.35M tokens |
-| V3.2 | Eliminated month 8: **21.68/100**; official message described empty-wallet financial failure; 3.29M tokens |
-| **V4** | **Completed 48/48: 66.02/100**, L5, Wealth 33.4, Skill 108, Network 37, Health/Dignity 10/10, 48.93M tokens |
+The design deliberately avoids hardcoded event answers, guessed hidden thresholds, overly rigid schedules and large memory machinery.
 
-Runs differ in workplace events and conditions; no single comparison proves one version superior.
+## Decision principles
 
-V4 is our leading completed baseline. It chose a **key project in 15/16 quarters** and spent discretionary money with fragile reserves early on. V4.1 preserves its career/safety strengths but sharpens financial judgement, Network development and comparisons between quarterly main actions. **V4.1 is not yet simulation-tested**; improvements remain hypotheses.
+1. Protect survival: avoid financial exhaustion, serious Health or Dignity decline, and accumulating workplace risk.
+2. Continue productive work: normally apply for feasible key projects; improve reviews through actual results rather than repeatedly advertising unfinished work.
+3. Manage risk *with quarterly Energy* when credible HR warnings develop; **do not automatically sacrifice the separate main career action**.
+4. Avoid routine High-intensity work; its apparent Output benefit can come with wellbeing and hidden-risk costs.
+5. Reassess current needs from observed feedback rather than comparing different stats by raw scale.
 
-## Testing and submission
+## Evidence and version history
 
-Test V4.1 with the official runner, recording full 48-month outcomes and tokens. Preserve earlier branches for comparison. The included `presentation.mp4` is the existing placeholder, **not** the final competition video; add the team's authentic English recording before submission. See `design/skills_design.md` and `design/decision_report.md` for full development evidence and rationale.
+Our final completed **local test of the Round 2 baseline** achieved **68.87/100**, survived **48/48 months**, reached **L5**, and ended with Health 10, Dignity 10 and hidden risk 0. It selected key projects in all 16 quarters, made 5 Defuse decisions, 6 Health recovery choices, 11 Network maintenance choices and 21 Prepare report materials choices, with no High-intensity work or logged old-landmines explosion. These are observations from **one full local run**, not a measured failure probability.
+
+The team later appeared on the **official Round 2 leaderboard at 70.73**. The exact uploaded ZIP has not been independently verified against this repository; do not imply the official score came from the 68.87 local run. Historical V4.1-family testing also reported a single 72.00 result; that is not this candidate's established average.
+
+**One current experiment:** In quarterly-planning, the Prepare report materials instruction now says to prefer Network maintenance **after meaningful results are already adequately documented, if Health and HR are stable**. Everything else in the agent's Skills and manifest is unchanged relative to the frozen Round 2 branch. This may reduce redundant reporting and increase Network, but **has not been tested**.
+
+Read **design/skills_design.md** for architecture and **design/decision_report.md** for evidence, trade-offs and validation boundaries.
+
+## Submission contents
+
+- **manifest.json** — agent configuration. The historical internal value **submission-1** is not the number of the official round; we preserved it to avoid unnecessary runtime changes.
+- **skills/career-survival-core/SKILL.md**, **skills/event-decision/SKILL.md**, **skills/quarterly-planning/SKILL.md** — runnable agent instructions.
+- **design/skills_design.md** and **design/decision_report.md** — updated supporting documentation.
+- **presentation.mp4** — CURRENTLY EMPTY (0-byte placeholder in GitHub). A genuine English-language team recording must be supplied before final upload.
+
+**Final cut-off: 2 November 2026 at 00:01 GMT.** Check the authenticated competition problem's exact archive layout, file constraints and video instructions. The public website requires a ZIP containing complete source code; the detailed requirements are in the challenge problem description. Ensure the real MP4 is nonempty and playable, test the exact files to be uploaded, and submit well ahead of the deadline. A later lower score does not replace the higher score from an earlier round.
+
+Public competition information: https://techarena-uk.hydro.ac/
