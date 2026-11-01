@@ -12,8 +12,8 @@ Check cash pressure, Health/Dignity trends, workload, HR concerns, real delivery
 
 - **Financial strain:** Quarterly Energy has no published direct Wealth repair. Protect income and job stability through responsible performance and advancement; avoid risky overcommitment. Carry this priority into subsequent event choices, where discretionary expenses can be avoided.
 - **Health or Dignity strain:** Recover enough to meet foreseeable commitments. Do not automatically refill a healthy capped stat or accept new strain that immediately undoes recovery.
-- **HR risk insurance:** Repeated mild warnings, serious HR concern, or unresolved promotion friction: use **Defuse legacy risk** with quarterly Energy when offered and affordable. Act *before* a crisis. One friendly update does not erase prior unresolved warnings. A weak performance review alone is not an HR crisis.
-- **Stagnant reviews:** Diagnose unfinished work, missing skills, blocked delivery, poor collaboration or under-recognised results. Change an ineffective approach rather than only working harder or reporting again.
+- **HR risk insurance:** Repeated mild or serious HR warnings call for **Defuse legacy risk** when affordable; retain unresolved warnings across months, even after a friendly update. A renewed serious warning after Defuse is fresh evidence to reassess risk. When both risk and Health matter, consider Defuse (2) plus Health recovery (1); protect immediately dangerous Health first. A C review alone is not an HR crisis.
+- **Stagnant reviews:** After repeated C reviews or a manager asking for clearer wins, address the stated gap: prioritise completing tangible deliverables and removing blockers; if substantive results already exist but are not recognised, use **Report results** or **Showcase results** instead of reflexively taking another key project. Do not repeat reports without new evidence of delivery.
 - **Uneven growth:** If Skill rises rapidly but Network or Output stalls, consider collaboration, mentorship and wider influence rather than simply more technical work.
 
 ## Spend Energy deliberately
