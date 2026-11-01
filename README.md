@@ -1,12 +1,16 @@
-# Career Survival Agent — FINAL RECOMMENDED (Josh handover to Rufus)
+# Career Survival Agent — OFFICIAL SUBMISSION #2 (FROZEN)
 
-> **START HERE — 30 October 2026.** This branch, **`josh/FINAL-RECOMMENDED`**, is **Josh's final recommended candidate for now**. It is based on `josh/final-evidence-backed-v4-1` and carries the **same tested submission files**. Work on other branches is historic experimentation, not the current recommendation.
+> **OFFICIAL SUBMISSION #2 — ROUND 2.** This is the team's **second officially submitted TechArena strategy**, identified by Josh on 1 November 2026. The frozen branch is **`josh/OFFICIAL-SUBMISSION-2-FROZEN`**. Preserve `solution/` exactly; use a *new branch* for future career-efficiency experiments.
+>
+> **History:** This branch was copied from `josh/FINAL-RECOMMENDED`, the version Josh selected on 30 October 2026 from `josh/final-evidence-backed-v4-1`. The earlier name remains available for historical links. All agent files were copied unchanged.
+>
+> **Score/provenance:** The **68.87/100** result below was obtained in a local test; do not confuse it with the team's **70.73 official scoreboard result**. The repository alone cannot verify the precise uploaded archive or video. `solution/manifest.json` retains its historical internal name `submission-1`; this is **not the official submission number**, and we deliberately leave runtime files unmodified.
 >
 > **Observed full-run result:** **68.87/100**, **48/48 months survived**, **L5**, final **Health 10, Dignity 10, hidden risk 0**, with **no recorded "old landmines" explosion** in that run. This is not the highest *single-run* score (an older V4.1 run scored 72.00), but Josh prefers it as a lower-risk, more dependable-looking candidate. **Consistency across multiple independent simulations has not been established**; this recommendation is an informed judgment, not a statistical guarantee.
 
 **For Rufus or Claude:** Read [`docs/RUFUS_CLAUDE_HANDOVER.md`](docs/RUFUS_CLAUDE_HANDOVER.md) **first**, then [`docs/BRANCH_EXPERIMENT_LEDGER.md`](docs/BRANCH_EXPERIMENT_LEDGER.md) and [`docs/RUN_AND_SUBMISSION.md`](docs/RUN_AND_SUBMISSION.md). They explain the complete development journey, tests, discarded ideas, what worked, and how to hand the project over safely.
 
-## The actual recommended code
+## Frozen submission code
 
 All runnable content is in **`solution/`**:
 
