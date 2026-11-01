@@ -19,6 +19,8 @@
 | Evidence-backed V4.1 / restored Round 2 runtime | **68.87** | L5 | Reviewed complete local test: 48/48, H/D 10/10, Skill 108, Network 37, Output 30, Wealth 36.8, risk-control 10/10; no recorded landmine explosion |
 | **Adaptive Network V2** (`josh/experiment-adaptive-network-v2`) | **67.38** | **L5** | **User-supplied full final result on 1 Nov 2026:** 48/48, H/D 10/10, Skill 130, Network 54, Output 33, Wealth 33.5, risk-control 5/10; experienced an old-landmines event around Month 28 |
 
+| **Adaptive Network + Risk V3** (`josh/experiment-adaptive-network-risk-v3`, narrowed Defuse rule) | **69.72** | **L5** | **User-supplied full transcript and final score on 1 Nov 2026:** 48/48, L5 by M42, Health 9, Dignity 10, Skill 130, Network 54, Output 38, Wealth 33.9, final risk raw 2 (8/10 risk points); no old-landmine explosion found in supplied transcript |
+
 **Adaptive Network V2 score breakdown (direct final simulator output):**
 Career 15/30; Wealth 8.38/20; Health and Dignity 15/15; Skill 15/15; Risk Control 5/10; Network 9/10. **Total 67.38/100.**
 The ending report printed `competition_partial_score: 47.16` separately; **67.38** was its reported **quantitative_score**, so do not confuse the two.
@@ -58,16 +60,23 @@ These are **observed failures, costly setbacks or abandoned tests**, not proof t
 
 **Reporting cautions:** Distinguish *eliminated* (ended before Month 48), *completed with a weak score*, *partial/abandoned*, and *created but untested*. Logs and changing event sequences do not isolate causality. Report the exact score only where actually recorded, and never label an interrupted run as a 48-month result.
 
-## Latest ongoing test — **not a final score**
-- **Current experimental branch:** `josh/experiment-adaptive-network-risk-v3`, with a **narrowed** evidence-based Defuse instruction and the adaptive Network instruction carried over from V2.
-- Latest result supplied as of preparing this note: **Month 31 / 48**, **L4**, Health 10, Dignity 10, Skill 73, Network 36, Output 26, Wealth 18. **No final V3 score yet.**
-- At Month 30, the agent used **Defuse legacy risk (2 Energy)** in response to repeated HR warnings, **Network maintenance (1 Energy)** and **Apply for a key project** as its independent main career action. This is an observed decision pattern, **not proof** of a higher final score.
-- V2's earlier risk-loss episode motivated a narrower V3 Defuse policy. Different event histories mean a single run cannot establish that one line of Skill text caused a different outcome.
+## Completed Adaptive Network + Risk V3: detailed audit
+
+- **Strategy branch:** `josh/experiment-adaptive-network-risk-v3` (narrow, evidence-based HR Defuse condition; adaptive Network wording retained). **Local quantitative score: 69.72/100; completed all 48 months, L5 by Month 42.**
+- **Final raw values:** Health **9**, Dignity **10**, Skill **130**, Network **54**, Output **38**, Wealth **33.9** (the final printed stat rounds this to 33), ending hidden-risk raw **2**.
+- **Weighted score contributions:** Career **15/30**; Wealth **8.47/20**; Health+Dignity **14.25/15**; Skill **15/15**; Risk Control **8/10**; Network **9/10**. Total **69.72/100**. The separate `competition_partial_score: 48.81` is **not** the final quantitative score.
+- **Quarterly action audit from the supplied 4,386-line transcript:** **16/16** main actions were `Apply for a key project`; **3** `Defuse legacy risk` choices (Months **15, 24, 30**); **15** Network maintenance; **6** Health recovery; **9** Prepare report materials; **0** High-intensity work; **0** Lay low. The transcript does **not** show an old-landmines explosion. These counts refer to this one run, not all V3 executions.
+- **Concrete debug evidence:** At Month 24 the HR partner said risks had piled up; the agent used two Energy on Defuse and its remaining Energy on Network maintenance, then still applied for a key project. At Month 30 repeated HR warnings prompted the same Defuse + Network + project pattern. This demonstrates the intended separation of risk insurance from career advancement, although later ending risk **2** shows mitigation was incomplete.
+- **V3 against V2 (one completed run each):** V3 **69.72** versus V2 **67.38** (**+2.34 points**). Risk Control improved from **5 to 8** (**+3.00**); Wealth contribution **8.38 to 8.47** (**+0.09**); Health/Dignity contribution **15 to 14.25** (**-0.75**); Career, Skill, and Network contributions stayed at **15, 15, and 9**, respectively. These shifts sum to **+2.34**. Different scenario sequences prevent a causal claim for the Skill edit.
+- **Other benchmarks:** V3 is **0.85 above** the standalone local **68.87** restored Round-2-baseline run, but **1.01 below** the separately reported official Round 2 **70.73** score; local-versus-official results are not directly controlled comparisons.
+- **Run identifiers from actual terminal output:** `career-sim-runner-73d4616b6807`; local output directory suffix `20261101T205144Z`; session `a859090b739b4712b82413d7ef5ac0a3`; model `deepseek-v4-flash`; recorded model cost **$1.205342**.
+- **Evidence:** Complete transcript and final score were supplied in conversation as `Pasted text(20261101-213921).txt`; the machine's `transcript-20261101T205144Z.log`, events JSONL, and `score_report.json` remain **on Josh's Mac**, not in GitHub. This report is a derived audit, not a raw-log archive.
+- **Headroom (counterfactual only):** Final risk raw 0 rather than 2 would have added **2 points**, and Health 10 rather than 9 another **0.75**, all else equal. There is no guarantee an altered policy can achieve both without losing other points.
 
 ## Suggested report interpretation
 1. **Design:** Three concise Skills split tool control, individual events and quarterly planning. Core priorities: solvency, capacity, workplace trust and productive career progression.
 2. **Debugging evidence:** Financial/Health eliminations showed that over-simplification can remove safeguards. Over-defensive versions missed promotions. A V2 Month-28 landmine setback reduced its final risk-control score to 5/10 despite high Skill and Network.
-3. **Iteration:** V3 narrows Defuse to specific unresolved organisational risks or serious/repeated concerns while keeping networking and the independent career action. The Month-30 choice demonstrates intended behaviour, but final performance remains unverified.
+3. **Iteration:** V3 narrows Defuse to specific unresolved organisational risks or serious/repeated concerns while keeping networking and the independent career action. The completed V3 test scored **69.72** with three proportionate Defuse choices, 16/16 project main actions and no observed landmine explosion; ending risk was still 2.
 4. **Generalisation:** Do not claim superiority or a statistical success rate from one run per version. Simulator scenarios vary. No fixed level triggers, unseen mechanics or static event-answer mapping are needed for the latest V3 change.
 
 ## Sources within this repository
