@@ -1,62 +1,43 @@
-# Career Survival Agent — OFFICIAL SUBMISSION #2 (FROZEN)
+# fins house — TechArena 2026 Career Survival Agent
 
-> **OFFICIAL SUBMISSION #2 — ROUND 2.** This is the team's **second officially submitted TechArena strategy**, identified by Josh on 1 November 2026. The frozen branch is **`josh/OFFICIAL-SUBMISSION-2-FROZEN`**. Preserve `solution/` exactly; use a *new branch* for future career-efficiency experiments.
->
-> **History:** This branch was copied from `josh/FINAL-RECOMMENDED`, the version Josh selected on 30 October 2026 from `josh/final-evidence-backed-v4-1`. The earlier name remains available for historical links. All agent files were copied unchanged.
->
-> **Score/provenance:** The **68.87/100** result below was obtained in a local test; do not confuse it with the team's **70.73 official scoreboard result**. The repository alone cannot verify the precise uploaded archive or video. `solution/manifest.json` retains its historical internal name `submission-1`; this is **not the official submission number**, and we deliberately leave runtime files unmodified.
->
-> **Observed full-run result:** **68.87/100**, **48/48 months survived**, **L5**, final **Health 10, Dignity 10, hidden risk 0**, with **no recorded "old landmines" explosion** in that run. This is not the highest *single-run* score (an older V4.1 run scored 72.00), but Josh prefers it as a lower-risk, more dependable-looking candidate. **Consistency across multiple independent simulations has not been established**; this recommendation is an informed judgment, not a statistical guarantee.
+**Working status — 1 November 2026:** This branch, **josh/experiment-network-efficiency-v1**, is the team's **one-line, untested optimisation candidate** for the final round. It is **NOT** the frozen second official submission.
 
-**For Rufus or Claude:** Read [`docs/RUFUS_CLAUDE_HANDOVER.md`](docs/RUFUS_CLAUDE_HANDOVER.md) **first**, then [`docs/BRANCH_EXPERIMENT_LEDGER.md`](docs/BRANCH_EXPERIMENT_LEDGER.md) and [`docs/RUN_AND_SUBMISSION.md`](docs/RUN_AND_SUBMISSION.md). They explain the complete development journey, tests, discarded ideas, what worked, and how to hand the project over safely.
+## Which branch is which?
 
-## Frozen submission code
+| Branch | Status |
+| --- | --- |
+| **josh/OFFICIAL-SUBMISSION-2-FROZEN** | Preserved Round 2 baseline; no new runtime changes |
+| **josh/FINAL-RECOMMENDED** | Earlier documentation/handover snapshot of the same tested baseline |
+| **josh/final-evidence-backed-v4-1** | Original completed local-test lineage |
+| **josh/experiment-network-efficiency-v1** | Current candidate: one line changed, **not yet tested or officially scored** |
 
-All runnable content is in **`solution/`**:
+The team has **70.73 on the official Round 2 leaderboard**. The closest completed baseline **local test** scored **68.87**, survived 48/48 months and reached L5, with Health/Dignity 10/10, final hidden risk 0 and no observed old-landmines explosion. These results must not be conflated. One historical V4.1-family local run reached 72.00, but its scoring distribution is not established.
 
-- `solution/manifest.json`: single-agent entry point.
-- `solution/skills/career-survival-core/SKILL.md`: official tool loop, cash/health/trust/career checks.
-- `solution/skills/event-decision/SKILL.md`: contextual monthly event judgment.
-- `solution/skills/quarterly-planning/SKILL.md`: **the only Skill modified** relative to the original `josh/strategy-v4-1` baseline; preventive HR mitigation **without surrendering the separate key-project main action**.
-- `solution/design/`: historical design reports from before the final tests. **They are snapshots; they say "V4.1 is untested" because that was true when they were written. This root README and `docs/` supersede them for current status.**
-- `solution/README.md`: also an original V4.1-era description. Read this root README and `docs/` for current recommendations instead.
-- `solution/presentation.mp4`: **not a verified competition-ready presentation**. Replace/verify the genuine team video before final submission.
+## The strategy
 
-**Do not confuse these paths with the historical `preliminary/` prototype or `preliminary.zip`.**
+One JiuwenSwarm agent uses the five approved MCP game tools and **three concise Skills**: career-survival-core, event-decision and quarterly-planning. It protects money, wellbeing and workplace trust; seeks useful career progress through feasible projects; and uses separate quarterly Energy for recovery, reporting, relationships and preventative HR Defuse where warranted. High-intensity work is exceptional, not automatic. Avoiding the opposite extreme is equally important: ordinary HR warnings do not routinely justify forfeiting the separate key-project main action.
 
-## The central lesson, in one paragraph
+**The sole experiment:** after completing adequate report materials, prefer Network maintenance over redundant additional reporting **if Health and HR are stable**. We have not run this variant yet. All other agent instructions and the manifest remain exactly the same as Round 2.
 
-At the end of each quarter the simulator offers **three Energy points and a separate main career action**. Our successful runs repeatedly chose **Apply for a key project**—often 15–16 of 16 quarters—because it grew Output, Skill and Network and supported promotions. Meanwhile Energy could be spent on **Defuse legacy risk** when warnings accumulated, plus **Prepare report materials**, **Network maintenance**, or **Health recovery**. Earlier aggressive policies sometimes caused Health=0 elimination or HR setbacks; later over-defensive policies protected HR by choosing **Lay low** at the expense of progression. The final policy separates the two decisions: *spend Energy on risk control when appropriate, but keep the main career action productive unless danger truly requires otherwise*. It also makes **High-intensity work an exception rather than a default**.
+## Submission package
 
-## Upcoming official competition deadlines (checked 30 October 2026)
+The actual upload content lives under **solution/**:
 
-- **Round 2 cut-off:** **Saturday 31 October 2026, 00:00 GMT** (midnight at the start of Saturday).
-- **Final round cut-off:** **Monday 2 November 2026, 00:01 GMT**.
-- **Leaderboard rule:** the highest officially awarded score across the three submission rounds counts; a lower score in a later round does not replace a higher earlier score. The official page does **not** establish that each individual submission score is an average of exactly three simulated runs.
+- **manifest.json** — agent metadata/instructions. Historical internal identifier **submission-1**, not a statement of official submission round.
+- **skills/career-survival-core/SKILL.md**
+- **skills/event-decision/SKILL.md**
+- **skills/quarterly-planning/SKILL.md**
+- **README.md**
+- **design/skills_design.md**
+- **design/decision_report.md**
+- **presentation.mp4** — **0-byte placeholder in GitHub; MUST replace with a genuine playable recording before uploading**.
 
-Source: [Huawei TechArena UK official website](https://techarena-uk.hydro.ac/). Submit well before each cut-off. **The final video in the repository is still a placeholder.**
+The documentation under **solution/** is updated for the current candidate. Outside it, **docs/RUFUS_CLAUDE_HANDOVER.md** and **docs/BRANCH_EXPERIMENT_LEDGER.md** preserve experimental history. **docs/RUN_AND_SUBMISSION.md** gives a practical validation and packing checklist.
 
-## Quick start
+## Final-round readiness
 
-```bash
-cd ~/Documents/techarena2026
-git fetch origin
-git switch josh/FINAL-RECOMMENDED 2>/dev/null || git switch --track origin/josh/FINAL-RECOMMENDED
-git status --short
-# Confirm which local files will actually be submitted/tested:
-rsync -a --exclude='presentation.mp4' solution/ ~/Documents/techarena-career-sim/solution/
-cd ~/Documents/techarena-career-sim
-uv run python -m career_sim_runner play --submission solution
-```
+**Official deadline: 2 November 2026, 00:01 GMT.** The public site requires a ZIP with complete source code; use the authenticated challenge's exact format and video instructions. The organisers evaluate only the latest valid upload before the final cutoff; the highest awarded score across all three rounds counts, so a weaker last-round result does not erase 70.73.
 
-**Important:** the commands above assume the same local folder layout Josh used. Rufus should inspect paths before running, preserve any existing final video, and test the simulator only when he intends to spend a run's credits. See the full [runbook](docs/RUN_AND_SUBMISSION.md).
+**Before submission:** (1) decide whether to use this untested experiment or the frozen baseline; (2) verify the required problem-specific format; (3) supply and play-test the **real MP4**; (4) package the chosen **solution/** tree as required; (5) inspect the archive contents, and upload early. Do not risk a valid prior score by submitting an invalid final archive.
 
-## Do not break what worked
-
-1. **Keep this branch intact as a reproducible snapshot.** Experiment on a *new branch*, not by rewriting these Skills in place.
-2. **Do not automatically interpret one HR "old landmines" event as elimination**, but do treat it as an expensive setback. **Do not confuse a friendly HR sentence with proof hidden risk has cleared.**
-3. **Do not reintroduce elaborate multi-stage priority systems** unless several full tests demonstrate an improvement.
-4. **Do not claim the 68.87 score guarantees 70 every run.** The official leaderboard keeps a team's highest awarded score across the three submission rounds; the score distribution across new simulations is not yet measured. Repeated evidence is needed to quantify reliability.
-5. **Do not merge this branch to `main` or submit its placeholder video without Rufus checking.** We intentionally left the repository default branch unchanged.
-
-**Owner/handover:** Josh's final recommended project state as of 2026-10-30; Rufus takes over subsequent decisions. Prior experimental branches and their full git history are retained.
+Official site: https://techarena-uk.hydro.ac/
