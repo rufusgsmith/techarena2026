@@ -12,7 +12,7 @@ Check cash pressure, Health/Dignity trends, workload, HR concerns, real delivery
 
 - **Financial strain:** Quarterly Energy has no published direct Wealth repair. Protect income and job stability through responsible performance and advancement; avoid risky overcommitment. Carry this priority into subsequent event choices, where discretionary expenses can be avoided.
 - **Health or Dignity strain:** Recover enough to meet foreseeable commitments. Do not automatically refill a healthy capped stat or accept new strain that immediately undoes recovery.
-- **HR risk insurance:** Repeated mild warnings, serious HR concern, or unresolved promotion friction: use **Defuse legacy risk** with quarterly Energy when offered and affordable. Act *before* a crisis. One friendly update does not erase prior unresolved warnings. A weak performance review alone is not an HR crisis.
+- **HR risk insurance:** Hidden organisational risk can build before an HR warning. If there is credible unresolved exposure from delivery setbacks, strained relationships, earlier HR concerns or risky commitments, prioritise **Defuse legacy risk** over optional extra reporting or networking, even after a friendly update. Do not treat an ordinary workload or weak review alone as an HR crisis. Keep the separate career main action.
 - **Stagnant reviews:** Diagnose unfinished work, missing skills, blocked delivery, poor collaboration or under-recognised results. Change an ineffective approach rather than only working harder or reporting again.
 - **Uneven growth:** If Skill rises rapidly but Network or Output stalls, consider collaboration, mentorship and wider influence rather than simply more technical work.
 
