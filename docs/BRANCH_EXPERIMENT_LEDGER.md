@@ -1,6 +1,7 @@
 # Experiment ledger and branch map (for Rufus / Claude)
 
 > **Submission history update (1 November 2026):** `josh/OFFICIAL-SUBMISSION-2-FROZEN` is the team's **second official submission (Round 2)**, created as a preserved copy of `josh/FINAL-RECOMMENDED`. New development should branch separately. The logged 68.87 outcome is a local simulation result; the scoreboard shows 70.73 for the team, not a score from that individual local test.
+> **Current experiment (1 November 2026):** `josh/experiment-network-efficiency-v1` is an **untested**, one-line quarterly Energy-choice change from frozen official Submission 2: prefer Network maintenance to redundant additional reporting once work is documented and Health/HR are stable. The repository's current design reports and runbook contain its evaluation and submission instructions. No final-round score is claimed.
 
 **Recommendation as of 30 October 2026:** [`josh/FINAL-RECOMMENDED`](https://github.com/rufusgsmith/techarena2026/tree/josh/FINAL-RECOMMENDED), based on [`josh/final-evidence-backed-v4-1`](https://github.com/rufusgsmith/techarena2026/tree/josh/final-evidence-backed-v4-1). **Only the latter was emulator-tested at 68.87; the recommended branch adds documentation and preserves `solution/` exactly.**
 
