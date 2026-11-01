@@ -1,5 +1,7 @@
 # Rufus handover runbook — choosing, testing and submitting the final strategy
 
+> **SECOND OFFICIAL SUBMISSION — ROUND 2 (frozen).** This team's actual second submission is now labelled `josh/OFFICIAL-SUBMISSION-2-FROZEN`. The old `josh/FINAL-RECOMMENDED` branch remains as a historical baseline. Both contain the same agent `solution/` files at the point of branching. Do not edit the frozen `solution/`; create new experiment branches. The manifest's old `submission-1` label is internal and intentionally unchanged. The local 68.87 test is not the official 70.73 scoreboard score.
+
 **This is the operational companion** to [the full handover](RUFUS_CLAUDE_HANDOVER.md). The branch **`josh/FINAL-RECOMMENDED`** is Josh's final choice as of 30 October 2026. Do not edit it just to tidy prompts.
 
 > **Urgent official deadlines (checked 30 October 2026): Round 2: Saturday 31 October 2026 at 00:00 GMT; final round: Monday 2 November 2026 at 00:01 GMT.** Upload before the cut-off. Source: [Huawei TechArena UK](https://techarena-uk.hydro.ac/). The highest officially awarded score across the three rounds counts.
